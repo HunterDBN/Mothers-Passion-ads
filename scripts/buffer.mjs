@@ -4,7 +4,7 @@
 // Commands:
 //   node scripts/buffer.mjs discover            List the Buffer channels this token can post to.
 //   node scripts/buffer.mjs check               Fail (exit 1) if any channel has fewer than MIN_QUEUED posts scheduled.
-//   node scripts/buffer.mjs fill [days]         Queue 5 ads/day from today through N days ahead (default 14),
+//   node scripts/buffer.mjs fill [days]         Queue 5 posts/day (2 single, 2 carousel, 1 educational) from today through N days ahead (default 14),
 //                                               stopping at Buffer's queue limit. Safe to run repeatedly.
 //
 // Env:
@@ -21,6 +21,8 @@ const TZ = "America/Vancouver";
 // Peak phone-use times (Vancouver local): morning scroll, lunch, after work, evening wind-down.
 // 15:30 is school pickup / afternoon break, added Dec 2026 for 5 posts a day.
 const SLOTS = ["07:30", "12:15", "15:30", "17:30", "20:30"];
+// What runs in each slot (Hunter, Dec 2026): 2 regular single-image posts, 2 carousels, 1 educational.
+const SLOT_KIND = { "07:30": "single", "12:15": "carousel", "15:30": "info", "17:30": "single", "20:30": "carousel" };
 
 const TOKEN = process.env.BUFFER_ACCESS_TOKEN || "";
 const DRY = process.env.DRY_RUN === "1";
@@ -112,7 +114,9 @@ async function listChannels() {
   return profiles.map((p) => ({ id: p.id, name: p.formatted_username || p.service_username, service: String(p.service).toLowerCase() }));
 }
 
-async function createPost(channel, text, imageUrl, dueAt) {
+async function createPost(channel, text, imageUrls, dueAt) {
+  const urls = [].concat(imageUrls);
+  const imageUrl = urls[0];
   if (apiMode === "v1") {
     const form = {
       "profile_ids[]": channel.id,
@@ -132,7 +136,7 @@ async function createPost(channel, text, imageUrl, dueAt) {
     needsApproval: false,
     mode: "customScheduled",
     dueAt: dueAt.toISOString(),
-    assets: [{ image: { url: imageUrl } }],
+    assets: urls.slice(0, 10).map((url) => ({ image: { url } })), // carousel: up to 10 images, in order
   };
   if (channel.service === "facebook") input.metadata = { facebook: { type: "post" } };
   // TikTok photo posts reject the isAiGenerated flag, so only the title is sent.
@@ -211,6 +215,9 @@ async function fill(daysArg) {
   const generated = fs.existsSync(genPath) ? readJson("ads/generated.json").ads : [];
   const ads = [...generated, ...legacy];
   const state = loadState();
+  // Per-kind position in generated.json (older state had one gen_next counter for singles only).
+  const nextKind = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
+  if (!state.gen_next_by_kind && state.gen_next) nextKind.single = generated.slice(0, state.gen_next).filter((a) => (a.slot || "single") === "single").length;
   const channels = DRY
     ? SERVICES.map((s) => ({ service: s, name: "dry-run", id: "-" }))
     : (await listChannels()).filter((c) => SERVICES.includes(c.service));
@@ -234,10 +241,16 @@ async function fill(daysArg) {
       if (due.getTime() < now + 10 * 60 * 1000) continue;
       const entry = rec || { ad: null, done: [] };
       if (!entry.ad) {
-        const gi = state.gen_next || 0;
-        if (gi < generated.length) {
-          entry.ad = generated[gi].id;
-          state.gen_next = gi + 1;
+        // Next generated ad of this slot's kind; a single if none of that kind is ready.
+        let picked = null;
+        for (const kind of [SLOT_KIND[slot] || "single", "single"]) {
+          const list = generated.filter((a) => (a.slot || "single") === kind);
+          const gi = nextKind[kind] || 0;
+          if (gi < list.length) { picked = list[gi]; nextKind[kind] = gi + 1; break; }
+        }
+        state.gen_next_by_kind = nextKind;
+        if (picked) {
+          entry.ad = picked.id;
         } else {
           entry.ad = legacy[state.next_index % legacy.length].id;
           state.next_index = (state.next_index + 1) % legacy.length;
@@ -246,9 +259,12 @@ async function fill(daysArg) {
       state.slots[key] = entry;
       const ad = ads.find((a) => a.id === entry.ad) || ads[0];
       const text = `${ad.caption}\n\n${hashtags} ${ad.tags || ""}`.trim();
-      const imageUrl = ad.image
-        ? `${IMAGE_BASE.replace(/\/images\/?$/, "")}/${ad.image}`
-        : `${IMAGE_BASE}/${ad.id}.jpg`;
+      const base = IMAGE_BASE.replace(/\/images\/?$/, "");
+      const imageUrl = ad.images
+        ? ad.images.map((im) => `${base}/${im}`)
+        : ad.image
+          ? `${base}/${ad.image}`
+          : `${IMAGE_BASE}/${ad.id}.jpg`;
       for (const ch of pending) {
         const label = `${key} ${TZ} -> ${ch.service}:${ch.name} :: ${ad.id}`;
         if (DRY) { console.log(`[dry] ${label}`); entry.done.push(ch.service); continue; }

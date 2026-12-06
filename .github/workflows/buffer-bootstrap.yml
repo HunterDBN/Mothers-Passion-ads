@@ -53,7 +53,7 @@ jobs:
         if: (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         run: |
           node scripts/generate.mjs ensure 24
-          git pull --rebase || true
+          git pull --rebase --autostash || true
           git add ads/gen ads/generated.json ads/gen-state.json site
           git diff --cached --quiet || (git commit -m "Generate catalog ads" && git push)
 
@@ -67,7 +67,7 @@ jobs:
       - name: Save rotation state
         if: always() && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         run: |
-          git pull --rebase || true
+          git pull --rebase --autostash || true
           git add ads/state.json
           git diff --cached --quiet || (git commit -m "Update ad rotation state" && git push)
 

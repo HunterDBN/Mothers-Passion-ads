@@ -1,5 +1,5 @@
 {
-  "_note": "Per-category wording for generated ads. theme: blush or sage. quotes rotate on 'frame' product ads.",
+  "_note": "Per-category wording for generated ads. theme: blush or sage. quotes rotate on 'frame' product ads. tips: how-to cards for educational posts (keep advice general; no medical claims).",
   "default": {
     "eyebrow": "MADE FOR MOMS",
     "theme": "blush",
@@ -26,7 +26,25 @@
       ],
       "line": "A little everyday glow, just for you.",
       "tags": "#CleanBeauty #SelfCareRoutine",
-      "prefer": "serum|cream|skin|face|lip|oil|mask|lotion|bath|bomb"
+      "prefer": "serum|cream|skin|face|lip|oil|mask|lotion|bath|bomb",
+      "tips": [
+        {
+          "headline": "A Simple 3-Step Skin Routine",
+          "steps": [
+            "Cleanse gently, morning and night.",
+            "Treat with a serum or oil while skin is still slightly damp.",
+            "Seal it in with a moisturizer, and SPF in the morning."
+          ]
+        },
+        {
+          "headline": "How to Get More From Your Face Oil",
+          "steps": [
+            "Warm 2 to 3 drops between your palms.",
+            "Press, don't rub, into damp skin.",
+            "Use it last at night so it locks everything in."
+          ]
+        }
+      ]
     },
     "candles-self-care": {
       "eyebrow": "CANDLES & SELF-CARE",
@@ -40,7 +58,25 @@
       ],
       "line": "Slow down, light a candle, take a breath.",
       "tags": "#SelfCareSunday #CandleLover",
-      "prefer": "candle|bath|soak|bomb|bubble|salt|soap|diffuser|wax"
+      "prefer": "candle|bath|soak|bomb|bubble|salt|soap|diffuser|wax",
+      "tips": [
+        {
+          "headline": "Candle Care 101",
+          "steps": [
+            "On the first burn, let the top melt all the way to the edges.",
+            "Trim the wick to about 1/4 inch before each light.",
+            "Burn no more than 3 to 4 hours at a time."
+          ]
+        },
+        {
+          "headline": "The 20-Minute Bath Reset",
+          "steps": [
+            "Run the bath warm, not hot.",
+            "Add a bath bomb or salts and dim the lights.",
+            "Breathe slowly and let your shoulders drop."
+          ]
+        }
+      ]
     },
     "dogs-cats": {
       "eyebrow": "DOGS & CATS",
@@ -54,7 +90,17 @@
       ],
       "line": "Because the fur babies are family too.",
       "tags": "#DogsAndCats #FurBabies #PetLovers",
-      "prefer": "cat|dog|pet"
+      "prefer": "cat|dog|pet",
+      "tips": [
+        {
+          "headline": "Help Your Cat Love a New Cat Tree",
+          "steps": [
+            "Place it near a window, where your cat already likes to sit.",
+            "Rub a little catnip or a favourite toy on the platforms.",
+            "Reward every climb with praise or a treat."
+          ]
+        }
+      ]
     },
     "fur-baby-fits": {
       "eyebrow": "FUR BABY FITS",
@@ -67,7 +113,17 @@
         "“Made for photo day.”"
       ],
       "line": "The cutest outfits for your fur baby.",
-      "tags": "#DogFashion #FurBabyFits #DogMom"
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "tips": [
+        {
+          "headline": "Getting Your Pet Comfortable in Clothes",
+          "steps": [
+            "Measure neck, chest and back length before ordering.",
+            "Start with a few minutes at a time, with treats.",
+            "Always check they can move, sit and breathe freely."
+          ]
+        }
+      ]
     },
     "garden-outdoor": {
       "eyebrow": "GARDEN & OUTDOOR",
@@ -81,7 +137,17 @@
       ],
       "line": "Bring a little green into your days.",
       "tags": "#GardenLife #PlantMom",
-      "prefer": "plant|garden|tree|seed|pot"
+      "prefer": "plant|garden|tree|seed|pot",
+      "tips": [
+        {
+          "headline": "Keep Your Plants Happy",
+          "steps": [
+            "Check the soil: water only when the top inch is dry.",
+            "Give them bright light, and turn the pot every week or so.",
+            "Feed gently in spring and summer, rest them in winter."
+          ]
+        }
+      ]
     },
     "frontpage": {
       "eyebrow": "GREEN HOME",
@@ -95,7 +161,17 @@
       ],
       "line": "Natural, low-tox living for your family.",
       "tags": "#GreenHome #HealthyHome #LowTox",
-      "prefer": "plant|soap|natural|bamboo|reusable|organic"
+      "prefer": "plant|soap|natural|bamboo|reusable|organic",
+      "tips": [
+        {
+          "headline": "3 Easy Swaps for a Greener Home",
+          "steps": [
+            "Swap paper towels for washable cloths.",
+            "Choose refillable or plastic-free cleaners.",
+            "Open windows daily for fresh air."
+          ]
+        }
+      ]
     },
     "herbs": {
       "eyebrow": "HERBS, TEAS & OILS",
@@ -109,7 +185,25 @@
       ],
       "line": "Steep, sip and slow down.",
       "tags": "#HerbalTea #NaturalWellness",
-      "prefer": "tea|herb|oil"
+      "prefer": "tea|herb|oil",
+      "tips": [
+        {
+          "headline": "How to Brew Loose-Leaf Herbal Tea",
+          "steps": [
+            "Use about 1 teaspoon of dried herbs per cup.",
+            "Pour just-boiled water over and cover the cup to keep the aroma in.",
+            "Steep 5 to 10 minutes, strain, and sip slowly."
+          ]
+        },
+        {
+          "headline": "Build a Calm Evening Tea Ritual",
+          "steps": [
+            "Choose a caffeine-free blend after dinner.",
+            "Put your phone away while it steeps.",
+            "Take ten quiet minutes just for you."
+          ]
+        }
+      ]
     },
     "home-outdoor": {
       "eyebrow": "HOME & OUTDOOR",
@@ -135,7 +229,17 @@
         "“Rest well, live well.”"
       ],
       "line": "For a home that feels like a hug.",
-      "tags": "#CozyHome #HomeDecor"
+      "tags": "#CozyHome #HomeDecor",
+      "tips": [
+        {
+          "headline": "Create a Calmer Bedroom",
+          "steps": [
+            "Use warm, low lighting in the evening.",
+            "Keep surfaces clear: less clutter, calmer mind.",
+            "Choose soft, breathable bedding."
+          ]
+        }
+      ]
     },
     "jewelry-1": {
       "eyebrow": "JEWELRY",
@@ -148,7 +252,17 @@
         "“Everyday elegance.”"
       ],
       "line": "A little sparkle for every day.",
-      "tags": "#JewelryLover #GiftsForHer"
+      "tags": "#JewelryLover #GiftsForHer",
+      "tips": [
+        {
+          "headline": "Keep Your Jewelry Shining",
+          "steps": [
+            "Put it on last, after lotion and perfume.",
+            "Take it off before showering, swimming or cleaning.",
+            "Store pieces separately so they don't scratch."
+          ]
+        }
+      ]
     },
     "kitchen-1": {
       "eyebrow": "KITCHEN",
@@ -161,7 +275,17 @@
         "“Family meals, made beautiful.”"
       ],
       "line": "Beautiful pieces for the heart of your home.",
-      "tags": "#KitchenEssentials #HomeCooking"
+      "tags": "#KitchenEssentials #HomeCooking",
+      "tips": [
+        {
+          "headline": "Caring for a Wooden Cutting Board",
+          "steps": [
+            "Hand wash with warm, soapy water. Never the dishwasher.",
+            "Dry it standing up so both sides get air.",
+            "Rub in food-safe oil once a month."
+          ]
+        }
+      ]
     },
     "men-s-clothing": {
       "eyebrow": "FOR HIM",
@@ -187,7 +311,17 @@
         "“Self-care, upgraded.”"
       ],
       "line": "Spa-level self-care, right at home.",
-      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa"
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "tips": [
+        {
+          "headline": "Getting Started With At-Home Beauty Tech",
+          "steps": [
+            "Start on clean, dry skin.",
+            "Begin on the lowest setting and follow the device's guide.",
+            "Be consistent: a few minutes, a few times a week."
+          ]
+        }
+      ]
     },
     "partner-promo-check-out-digital-book-library": {
       "eyebrow": "DIGITAL BOOK LIBRARY",
@@ -227,7 +361,17 @@
         "“Wellness, upgraded.”"
       ],
       "line": "Smart tools for recovery and calm.",
-      "tags": "#WellnessTech #Sauna #Recovery"
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "tips": [
+        {
+          "headline": "Make Wellness Tech a Daily Habit",
+          "steps": [
+            "Keep it where you'll see it, like your nightstand.",
+            "Pair it with something you already do daily.",
+            "Start with short sessions and build up."
+          ]
+        }
+      ]
     },
     "trending-deals-1": {
       "eyebrow": "TRENDING DEALS",
@@ -279,7 +423,17 @@
         "“Your time, your strength.”"
       ],
       "line": "Activewear for strong, happy moms.",
-      "tags": "#FitMom #Activewear"
+      "tags": "#FitMom #Activewear",
+      "tips": [
+        {
+          "headline": "Move More on a Busy Mom Schedule",
+          "steps": [
+            "Try 10-minute workouts while the kettle boils or during nap time.",
+            "Walk with the stroller or the kids after dinner.",
+            "Stretch for 5 minutes before bed."
+          ]
+        }
+      ]
     }
   }
 }
