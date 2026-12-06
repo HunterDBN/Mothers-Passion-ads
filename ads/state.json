@@ -73,8 +73,20 @@
     },
     "2026-12-08 07:30": {
       "ad": "g0021-vanilla-eclipse-bath-bomb",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-08 12:15": {
+      "ad": "g0046-car-candles-self-care",
       "done": []
     }
   },
-  "gen_next": 22
+  "gen_next": 22,
+  "gen_next_by_kind": {
+    "single": 22,
+    "carousel": 1,
+    "info": 0
+  }
 }
