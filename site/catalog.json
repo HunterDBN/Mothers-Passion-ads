@@ -1,19 +1,19 @@
 {
- "fetched": "2026-11-25T02:31:26.547Z",
+ "fetched": "2026-12-06T09:21:05.929Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 106,
+   "count": 102,
    "sample": [
+    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "birthday-cake-bath-bomb",
-    "solstice-bath-bomb",
+    "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
-    "bergamot-chamomile-magnesium-bath-soak",
     "grapefruit-spearmint-bath-bomb",
-    "books-bath-bomb",
+    "unicorn-poop-bath-dust",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 211,
+   "count": 206,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -36,11 +36,11 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
-    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
     "sultan-herbal-tea-cubes",
-    "valerian-root-100-natural-pure-dried-herb-loose-tea"
+    "valerian-root-100-natural-pure-dried-herb-loose-tea",
+    "chamomile-herbal-tea-rayhana"
    ]
   },
   {
@@ -48,8 +48,9 @@
    "title": "Dogs & Cats",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/dogs-logo_eafd37fb-cf64-4ada-9c0c-61cf81a2d30f.png?v=1788232717",
    "description": "",
-   "count": 35,
+   "count": 36,
    "sample": [
+    "wall-mounted-scratchable-cat-hammock",
     "teepee-hideout-deluxe-2-level-cat-tree",
     "noba-modern-plywood-3-level-cat-tree",
     "hut-hideout-2-level-deluxe-cat-tree",
@@ -60,8 +61,7 @@
     "noba-supreme-81-tower-6-level-cat-tree",
     "the-hut-scratchable-cat-hideout",
     "relaxation-2-level-cat-tree-white-faux-fur",
-    "the-urban-teepee-pet-house",
-    "felt-carpet-replacement-post-with-screw-15-inch"
+    "the-urban-teepee-pet-house"
    ]
   },
   {
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 58,
+   "count": 56,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 58,
+   "count": 56,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 179,
+   "count": 178,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -141,11 +141,11 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
-    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "bergamot-chamomile-bubble-bath",
     "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
-    "sultan-herbal-tea-cubes"
+    "sultan-herbal-tea-cubes",
+    "valerian-root-100-natural-pure-dried-herb-loose-tea"
    ]
   },
   {
@@ -153,20 +153,20 @@
    "title": "Home & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-outdoor-collection-icon.png?v=1788241023",
    "description": "",
-   "count": 41,
+   "count": 36,
    "sample": [
     "modern-2-panel-folding-adirondack-chair",
-    "trillium-ottoman-with-sunbrella®-cushion",
-    "oasis-sectional",
-    "pine-sling-loveseat",
-    "jasmine-end-table-with-tempered-glass-top",
-    "modern-3-panel-polymer-muskoka-chair",
-    "tulip-coffee-table-with-tempered-glass-top",
     "regatta-umbrella-br-200-cm-square-br-upf50",
     "jardin-italian-umbrella-br-210-cm-diameter-br-upf50",
     "freds-armchair",
     "luxury-umbrella-br-190-cm-diameter-br-upf50",
-    "bean-bag-br-indoor-outdoor-use"
+    "bean-bag-br-indoor-outdoor-use",
+    "slim-olefin-bean-bag-br-indoor-outdoor-use",
+    "throw-cushion-50x30cm-br-indoor-outdoor-use",
+    "slim-bean-bag-br-indoor-use",
+    "transloetje",
+    "the-cover-up",
+    "love-rugs"
    ]
   },
   {
@@ -174,8 +174,9 @@
    "title": "Home Furniture & Bed",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trendy-gadgets-logo_030d8e8a-e0dd-4014-90ff-8c61bdf98013.png?v=1788233206",
    "description": "",
-   "count": 124,
+   "count": 119,
    "sample": [
+    "wall-mounted-scratchable-cat-hammock",
     "teepee-hideout-deluxe-2-level-cat-tree",
     "noba-modern-plywood-3-level-cat-tree",
     "hut-hideout-2-level-deluxe-cat-tree",
@@ -186,8 +187,7 @@
     "noba-supreme-81-tower-6-level-cat-tree",
     "the-hut-scratchable-cat-hideout",
     "relaxation-2-level-cat-tree-white-faux-fur",
-    "the-urban-teepee-pet-house",
-    "felt-carpet-replacement-post-with-screw-15-inch"
+    "the-urban-teepee-pet-house"
    ]
   },
   {
@@ -195,7 +195,7 @@
    "title": "Jewelry",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/jewelry-logo_8c6e3fee-4070-47ce-9462-aca5d0bbc20f.png?v=1788232635",
    "description": "",
-   "count": 223,
+   "count": 222,
    "sample": [
     "bark-elegance-jewelry-set",
     "seashell-radiance-jewelry-set",
@@ -236,7 +236,7 @@
    "title": "Men’s Clothing",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/men-s-clothing-cartoon-image-for-collection-thumbnail.png?v=1788233455",
    "description": "",
-   "count": 94,
+   "count": 93,
    "sample": [
     "united-by-blue-mens-selby-organic-cotton-shorts",
     "royal-robbins-mens-classic-billy-goat-shorts-size-30",
@@ -245,11 +245,11 @@
     "columbia-mens-silver-ridge-cargo-shorts",
     "united-by-blue-mens-trailblaze-board-shorts",
     "salomon-mens-pulse-running-shorts",
-    "craft-mens-active-gore-windstopper-gunde-boxer-shorts-made-in-canada",
     "united-by-blue-mens-midstream-board-shorts",
     "the-north-face-mens-board-walk-water-shorts-size-30",
     "salomon-mens-trail-runner-shorts-size-xxl",
-    "odyssey-marxman-stroke-lab-35-putter"
+    "odyssey-marxman-stroke-lab-35-putter",
+    "quarter-zip-long-sleeve-sweater-style-ogkse004"
    ]
   },
   {
@@ -259,6 +259,7 @@
    "description": "",
    "count": 35,
    "sample": [
+    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
     "pro-2400",
     "pro-3600",
@@ -269,8 +270,7 @@
     "pro-3000",
     "pro-300",
     "one-plus-floor-stand",
-    "orion-one-plus",
-    "orion-gift-card"
+    "orion-one-plus"
    ]
   },
   {
@@ -299,10 +299,8 @@
    "title": "Supplements & Vitamins",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/supplements-cartoon-image-for-collection-thumbnail.png?v=1788169334",
    "description": "",
-   "count": 1,
-   "sample": [
-    "perfect-sports-creatine-400g"
-   ]
+   "count": 0,
+   "sample": []
   },
   {
    "handle": "technology",
@@ -311,6 +309,7 @@
    "description": "",
    "count": 79,
    "sample": [
+    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
     "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
     "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
@@ -321,8 +320,7 @@
     "pro-3600",
     "orion-edge-2",
     "pro-600",
-    "pro-1500",
-    "two-way-stand-1"
+    "pro-1500"
    ]
   },
   {
@@ -330,18 +328,18 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 659,
+   "count": 654,
    "sample": [
     "birthday-cake-bath-bomb",
-    "solstice-bath-bomb",
+    "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
-    "bergamot-chamomile-magnesium-bath-soak",
     "grapefruit-spearmint-bath-bomb",
-    "books-bath-bomb",
+    "unicorn-poop-bath-dust",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
+    "wall-mounted-scratchable-cat-hammock",
     "teepee-hideout-deluxe-2-level-cat-tree",
     "noba-modern-plywood-3-level-cat-tree"
    ]
@@ -372,7 +370,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 326,
+   "count": 314,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -593,7 +591,7 @@
     "Rayhana Organics",
     "Shopify Collective"
    ],
-   "price": "3.49",
+   "price": "8.49",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea02.jpg?v=1788443723",
    "images": [
@@ -603,29 +601,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/winter-tea-SM.jpg?v=1788443723"
    ],
    "blurb": "A warm, comforting herbal blend crafted with whole flowers, leaves, and citrus elements to support wellness during the cold season. Rayhana Organics’ Winter Tea offers a soothing, aromatic experience that’s perfect for cozy evenings and seasonal rituals. Ingredients: Linden, Sage, Marshmallow Root, Calendula, Mallow Flower, Chamomile, Lemon Balm, Thyme, Apple, Cinnamon, Hibiscus, Rose Petals, Drie",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
-   "handle": "red-rose-tea-whole-rose-buds-herbal-tea-by-rayhana",
-   "title": "Red Rose Tea – Whole Rose Buds Herbal Tea by Rayhana",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "11.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/red-rose-buds-tea.jpg?v=1788443723",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/red-rose-buds-tea.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/red-rose-tea-rayhana2.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/red-rose-SM.jpg?v=1788443723"
-   ],
-   "blurb": "Red Rose Tea by Rayhana features naturally dried whole rose buds with a vibrant red hue and a delicate floral aroma. This soothing herbal infusion is ideal for moments of calm and reflection, offering gentle floral notes in every sip. Enjoy on its own or blended with other herbal teas for added fragrance and flavor. Naturally caffeine-free. Ingredients: 100% Dried Red Rose Buds Preparation: Steep ",
    "collections": [
     "candles-self-care",
     "herbs"
@@ -829,30 +804,6 @@
    ]
   },
   {
-   "handle": "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
-   "title": "Wild Mallow Herbal Tea – Whole Purple Mallow Flowers by Rayhana Organics",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "3.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana3.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana2.jpg?v=1788443722",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana4.jpg?v=1788443722"
-   ],
-   "blurb": "Vibrant purple wild mallow flowers, delicately handpicked and naturally dried to preserve their soft floral aroma and soothing character. This caffeine-free herbal tea brews into a beautiful violet infusion that’s gentle on the palate and calming to the senses. Ideal on its own or blended with other herbs for a peaceful cup. Ingredients: 100% Wild Mallow Flowers (Malva sylvestris) Preparation: Use",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
    "handle": "relaxing-tea-floral-herbal-comfort-blend",
    "title": "Relaxing Tea – Floral Herbal Comfort Blend",
    "type": "",
@@ -963,28 +914,6 @@
    ]
   },
   {
-   "handle": "solstice-bath-bomb",
-   "title": "Solstice Bath Bomb",
-   "type": "Bath Bomb",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "7.50",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_8422f345-67d1-4d89-bc58-ccc1145e2685.jpg?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_8422f345-67d1-4d89-bc58-ccc1145e2685.jpg?v=1788443484"
-   ],
-   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "eucalytpus-peppermint-bubble-bath",
    "title": "Eucalytpus + Peppermint Bubble Bath",
    "type": "Bubble Bath",
@@ -1001,6 +930,28 @@
    ],
    "blurb": "CLEANSE + HYDRATE + PROTECT Bubble bath · Gentle cleanse · Skin-softening formula A gentle bubble bath designed to cleanse while helping maintain skin hydration. Formulated with cucumber extract and glycerin, this skin-softening formula creates rich, long-lasting bubbles while leaving skin feeling clean, smooth, and comfortable. Chamomile helps soothe and support a calm, balanced skin feel, making",
    "collections": []
+  },
+  {
+   "handle": "sand-sol-bath-bomb",
+   "title": "Sand + Sol Bath Bomb",
+   "type": "Bath Bomb",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "7.50",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sand_Sol_Bath_Bomb.jpg?v=1788443484",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sand_Sol_Bath_Bomb.jpg?v=1788443484"
+   ],
+   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
+   "collections": [
+    "beauty-1",
+    "candles-self-care",
+    "trending-deals-1"
+   ]
   },
   {
    "handle": "eucalyptus-peppermint-magnesium-bath-bomb",
@@ -1043,28 +994,6 @@
    ]
   },
   {
-   "handle": "bergamot-chamomile-magnesium-bath-soak",
-   "title": "Bergamot + Chamomile Magnesium Bath Soak",
-   "type": "Bath Soak",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "19.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3.png?v=1788443485",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3.png?v=1788443485"
-   ],
-   "blurb": "A mineral-rich magnesium bath soak designed to support relaxation and leave skin feeling soft, smooth, and refreshed. Formulated with magnesium chloride, Dead Sea Salt, and Epsom Salt, this blend transforms your bath into a calming, spa-like ritual you can enjoy any day of the week. Perfect for winding down, this fast-dissolving soak helps create a soothing bath experience while gently conditionin",
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "grapefruit-spearmint-bath-bomb",
    "title": "Grapefruit + Spearmint Bath Bomb",
    "type": "Bath Bomb",
@@ -1080,28 +1009,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_b61c1801-6c98-4650-ad42-5bbbfee81078.jpg?v=1788443484"
    ],
    "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A refreshing bath bomb designed to help you reset, recharge, and unwind. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a revitalizing, spa-like experience while leaving skin feeling soft, smooth, and comfortably hydrated. Made to dissolve beautifully in warm water, it o",
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "books-bath-bomb",
-   "title": "Books Bath Bomb",
-   "type": "Bath Bomb",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "7.50",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_1821bf82-c957-43fe-a394-a3c05df2a1b6.jpg?v=1788443483",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_1821bf82-c957-43fe-a394-a3c05df2a1b6.jpg?v=1788443483"
-   ],
-   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
    "collections": [
     "beauty-1",
     "candles-self-care",
@@ -1125,6 +1032,28 @@
    ],
    "blurb": "CLEANSE + HYDRATE + PROTECT Bubble bath · Gentle cleanse · Skin-softening formula A gentle bubble bath designed to cleanse while helping maintain skin hydration. Formulated with cucumber extract and vegetable glycerin, this skin-softening formula creates rich, long-lasting bubbles while leaving skin feeling clean, smooth, and comfortable. Chamomile helps soothe and support a calm, balanced skin fe",
    "collections": []
+  },
+  {
+   "handle": "unicorn-poop-bath-dust",
+   "title": "Unicorn Poop Bath Dust",
+   "type": "Foaming Bath Dust",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "13.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484"
+   ],
+   "blurb": "SOFTEN + HYDRATE + RELAX Foaming bath dust · Multi-use soak · Bubble + fizz Our famous Foaming Bath Dust... also known as Unicorn Poop Magical, chaotic, and questionably sourced (don’t ask... his name is Fredrick), this fizzy little situation turns your bath into a full-blown experience. Sprinkle it into warm water and watch it erupt into bubbles, foam, colour, and the sweetest candy-like scent. A",
+   "collections": [
+    "beauty-1",
+    "candles-self-care",
+    "trending-deals-1"
+   ]
   },
   {
    "handle": "unicorn-farts-bubble-bath",
@@ -4898,6 +4827,31 @@
    ]
   },
   {
+   "handle": "wall-mounted-scratchable-cat-hammock",
+   "title": "Wall Mounted Scratchable Cat Hammock",
+   "type": "Cat Tree",
+   "vendor": "Noba Animal Co.",
+   "tags": [
+    "Noba Animal Co.",
+    "Shopify Collective"
+   ],
+   "price": "69.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHA-BLK_LS01.jpg?v=1788285221",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHA-BLK_LS01.jpg?v=1788285221",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tablette_1500_02.webp?v=1788285221",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tablette_1500_01.webp?v=1788285221",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHA-BLK_03.jpg?v=1788285222"
+   ],
+   "blurb": "Let your cat lounge in style with The Hammock from The Mural Collection. This wall-mounted hammock provides a soft, secure place for your cat to curl up and nap. Crafted from high-grade plywood and felt carpet, The Hammock is comfortable, scratchable and durable. Dimensions: 28 x 45.4 x 15.24 cm (11 x 17.9 x 6 inches) Made in Canada",
+   "collections": [
+    "dogs-cats",
+    "home-furniture-bed-light",
+    "trending-deals-1"
+   ]
+  },
+  {
    "handle": "loona-xtreme-cleaner-and-sanitizer-500-ml",
    "title": "Loona - XTreme Cleaner and Sanitizer - 500 ml",
    "type": "Cleaning",
@@ -5373,6 +5327,27 @@
    "collections": []
   },
   {
+   "handle": "noba-led-nail-clipper-for-cats-dogs",
+   "title": "Noba LED Nail Clipper for Cats & Dogs",
+   "type": "Well-Being",
+   "vendor": "Noba Animal Co.",
+   "tags": [
+    "Noba Animal Co.",
+    "Shopify Collective"
+   ],
+   "price": "29.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/NOBA-NAIL-CLIP-01-PRODUCT-01_1704ab29-ac92-493e-b3df-5046ef9c6083.png?v=1788285216",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/NOBA-NAIL-CLIP-01-PRODUCT-01_1704ab29-ac92-493e-b3df-5046ef9c6083.png?v=1788285216",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/NOBA-NAIL-CLIP-01-PRODUCT-02_03e25abb-fdd2-474c-a88e-dea2b82ae16d.png?v=1788285216",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/NOBA-NAIL-CLIP-01-PRODUCT-03_da771bcc-9cdd-4032-a373-769091798025.png?v=1788285216",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Image_2.png?v=1788285216"
+   ],
+   "blurb": "Safer, Cleaner, Stress-Free Nail Trimming at Home Trim your pet’s nails with confidence. Our LED Nail Clipper for Cats and Dogs is designed to make nail grooming safer, easier, and cleaner — whether you’re a first-time pet parent or an experienced groomer. The built-in LED light illuminates the bloodline (quick) inside the nail, helping reduce the risk of over-cutting and making each trim more pre",
+   "collections": []
+  },
+  {
    "handle": "noba-bliss-catnip-100-natural-entertainment-and-relaxation-for-your-cat",
    "title": "Noba Bliss Catnip - 100% Natural Entertainment and Relaxation for Your Cat",
    "type": "Well-Being",
@@ -5436,9 +5411,9 @@
    ]
   },
   {
-   "handle": "the-urban-hut-pet-house",
-   "title": "The Urban Hut Pet House",
-   "type": "Pet House",
+   "handle": "wall-mounted-double-hammock-cat-hidedout",
+   "title": "Wall Mounted, Double Hammock Cat Hidedout",
+   "type": "Cat Tree",
    "vendor": "Noba Animal Co.",
    "tags": [
     "Noba Animal Co.",
@@ -5446,14 +5421,14 @@
    ],
    "price": "99.99",
    "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cube_hut_square_03.jpg?v=1788285209",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHI-SQ-BLK_LS01.png?v=1788285208",
    "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cube_hut_square_03.jpg?v=1788285209",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cube_hut_square_04.jpg?v=1788285209",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cube_hut_square_02.jpg?v=1788285209",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cube_hut_square_01.jpg?v=1788285209"
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHI-SQ-BLK_LS01.png?v=1788285208",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHI-SQ-BLK_LS02.png?v=1788285208",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHI-SQ-BLK_01.jpg?v=1788285208",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-MHI-SQ-BLK_02.jpg?v=1788285208"
    ],
-   "blurb": "The Urban Hut Pet House is the ultimate favorite spot for your pet. Made of sturdy Canadian wood, it offers a modern and minimalist design, and comes in 2 neutral colours. Its ultra resistant carpet is not only scratchable for an elegant alternative to cat trees and scratching posts, but also provides a cozy and comfortable resting place for your furry friend. Measuring 15 x 15 x 15 in / 38 x 38 x",
+   "blurb": "Create a cozy retreat for your cat with The HideoutSquare from The Mural Collection. This compact yet comfortable hideout provides the perfect nook for your cat to relax and unwind. Made with 2 Hammocks on top of each other, the high-grade plywood construction ensures durability, while the sturdy felt carpet interior offers comfort and 2 scratchable surfaces for your furry friend. Dimensions: 38 x",
    "collections": [
     "dogs-cats",
     "home-furniture-bed-light",
@@ -5632,31 +5607,6 @@
    ]
   },
   {
-   "handle": "the-urban-condo-pet-house",
-   "title": "The Urban Condo Pet House",
-   "type": "Pet House",
-   "vendor": "Noba Animal Co.",
-   "tags": [
-    "Noba Animal Co.",
-    "Shopify Collective"
-   ],
-   "price": "99.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Urban_Condo_Square_03.jpg?v=1788285208",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Urban_Condo_Square_03.jpg?v=1788285208",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Urban_Condo_Square_02.jpg?v=1788285208",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Urban_Condo_Square_01.jpg?v=1788285208",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ORI-URB-CON-BLK.jpg?v=1788285208"
-   ],
-   "blurb": "The Urban Condo Pet House is the ultimate favorite spot for your pet. Made of sturdy Canadian wood, it offers a modern and minimalist design, and comes in 2 neutral colours. Its ultra resistant carpet is not only scratchable for an elegant alternative to cat trees and scratching posts, but also provides a cozy and comfortable resting place for your furry friend. Measuring 40.6 X 40.6 x 38 cm / 16 ",
-   "collections": [
-    "dogs-cats",
-    "home-furniture-bed-light",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "noba-classic-28-scratching-post-brown-faux-fur",
    "title": "Noba Classic 28\" Scratching Post - Brown Faux Fur",
    "type": "Scratching posts",
@@ -5823,6 +5773,28 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RP-MHA-BLK-3000x3000_01.png?v=1788285204"
    ],
    "blurb": "Wall-Mounted Cat Hammock Felt Replacement – Durable & Scratchable Refresh your Noba wall-mounted scratchable cat hammock (single and or double) with this premium felt replacement. Made from strong, scratch-friendly material, it’s perfect for when your original felt is worn out from daily use. Quick to install and built to last, this replacement felt keeps your cat's favorite perch looking clean, c",
+   "collections": [
+    "dogs-cats",
+    "home-furniture-bed-light",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "loona-allergens-neutralizer-500-ml",
+   "title": "Loona - Allergens Neutralizer - 500 ml",
+   "type": "Cleaning",
+   "vendor": "Noba Animal Co.",
+   "tags": [
+    "Noba Animal Co.",
+    "Shopify Collective"
+   ],
+   "price": "29.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Allergies.png?v=1788285202",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Allergies.png?v=1788285202"
+   ],
+   "blurb": "DESCRIPTION: When Loona Allergens Neutralizer is sprayed into the air, its specialized molecules capture allergens and bring them to the ground, where they can be easily removed through vacuuming. MADE FOR: Loona Allergens Neutralizer is specifically formulated to help reduce allergic reactions caused by: Pets, Dander, Hair, Dust mites, Pollen",
    "collections": [
     "dogs-cats",
     "home-furniture-bed-light",
@@ -6178,8 +6150,8 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "649.99",
-   "compare_at": "1299.99",
+   "price": "619.99",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
@@ -6323,7 +6295,7 @@
     "Shopify Collective"
    ],
    "price": "496.39",
-   "compare_at": null,
+   "compare_at": "869.57",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frida_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frida_Walnut.png?v=1788285014",
@@ -6419,7 +6391,7 @@
     "Shopify Collective"
    ],
    "price": "269.99",
-   "compare_at": "326.80",
+   "compare_at": "389.99",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Laden-Walnut_dad8f7e1-8239-4091-a109-b40e96e4c932.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Laden-Walnut_dad8f7e1-8239-4091-a109-b40e96e4c932.png?v=1788285013",
@@ -6491,7 +6463,7 @@
     "Shopify Collective"
    ],
    "price": "599.99",
-   "compare_at": "909.99",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
@@ -6530,30 +6502,6 @@
    ]
   },
   {
-   "handle": "trillium-ottoman-with-sunbrella®-cushion",
-   "title": "Trillium Ottoman with Sunbrella® Cushion",
-   "type": "ottomans",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "1140.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Trillium-OM-front-Sunbrella_Spectrum_Carbon.jpg?v=1788284875",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Trillium-OM-front-Sunbrella_Spectrum_Carbon.jpg?v=1788284875",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Trillium-OM_CT-front.jpg?v=1788284875",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Trillium_Loveseat_side2_withOttoman.jpg?v=1788284875",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Trillium_Conversational_front_sofa_loveseat_clubchair_ottoman_be942731-b743-45dc-aa5d-fd512000ef23.jpg?v=1788284875"
-   ],
-   "blurb": "A versatile piece that's designed to multitask. Use the plush, extra-large Sunbrella® cushion when you want to lay out and bask, or swap it out for the tempered glass tabletop for a roomy coffee table that's perfectly fit for a lunch spread or a board game. With a timeless, subtly modern style, this piece instantly rounds out any patio setup.",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
    "handle": "modern-2-panel-folding-adirondack-chair",
    "title": "Modern 2-Panel Folding Adirondack Chair",
    "type": "chairs",
@@ -6572,118 +6520,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Adirondack-CH-34-GR.jpg?v=1788284874"
    ],
    "blurb": "Our update on a timeless outdoor staple. We’ve added small touches to our Adirondack Chair, like a foldout cupholder, unique 2-panel backrest, and a folding chair design to elevate your comfort in the outdoors. Constructed from recycled HIPS plastic for a highly durable chair that’s made to last. Resists fading, warping, and cracking with low maintenance.",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
-   "handle": "pine-sling-loveseat",
-   "title": "Pine Sling Loveseat",
-   "type": "loveseats",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "1933.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pine-LS-front.jpg?v=1788284874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pine-LS-front.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pine-LS-34.jpg?v=1788284874"
-   ],
-   "blurb": "Ultra-sleek, the Pine sling chair has a slim, minimal profile. The stainless steel frame is inset with teak wood details to add a touch of organic warmth. Sling seating is roomy and ergonomically angled so it feels supportive, while the Textilene and quick-dry foam wicks moisture and resists the elements. Style into your outdoor living space for a cool refresh.",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
-   "handle": "jasmine-end-table-with-tempered-glass-top",
-   "title": "Jasmine End Table with Tempered Glass Top",
-   "type": "end tables",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "450.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Jasmine-ET-front.jpg?v=1788284874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Jasmine-ET-front.jpg?v=1788284874"
-   ],
-   "blurb": "The Jasmine collection’s contemporary, architectural silhouettes are crafted with all-weather wicker made from premium HDPE. The chunky, flat wicker has slightly varied hues and a gently textured finish that adds dimension to the overall look for an organic feel. Coupled with luxuriously plush Sunbrella® cushions, this is a collection that provides unrivaled style and comfort.",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
-   "handle": "oasis-sectional",
-   "title": "Oasis Sectional",
-   "type": "sectional",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "1400.00",
-   "compare_at": "2900.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Oasis_sectional_front2_clear-background_3pcs.jpg?v=1788284874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Oasis_sectional_front2_clear-background_3pcs.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Oasis_sectional_front_3pcs.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Oasis_sectional_detail_3pcs.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Oasis_sectional_Detail5_1.jpg?v=1788284874"
-   ],
-   "blurb": "Product Details Structure made in Powder-Coated Aluminum Frame with Dark Grey Finish Armrest with Teak Wood Insert Coffee Table with Frosted Tempered Glass Cushions are made in industry leading outdoor fabric Sunproof ® VENAO 167 What other customers like this set Scandinavian style Indoor or outdoor use perfect for small area, such as condo or small patio Dimensions Minimum Space for this set is ",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
-   "handle": "modern-3-panel-polymer-muskoka-chair",
-   "title": "Modern 3-Panel Polymer Muskoka Chair",
-   "type": "chair",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "315.00",
-   "compare_at": "500.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Muskoka_001-Oak-front.jpg?v=1788284874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Muskoka_001-Oak-front.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Muskoka_001-Oak-34.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Muskoka_001-Oak-side.jpg?v=1788284874",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Muskoka_001-Oak-back.jpg?v=1788284874"
-   ],
-   "blurb": "With ergonomic curves and clean, bold lines, the Muskoka Chair is our update on an outdoor classic. The horizontally slatted back has a 3-panel design with a gentle reclined angle for a modern and minimal style that looks as good as it feels. Constructed from recycled HIPS plastic for a highly durable chair that's made to last.",
-   "collections": [
-    "home-outdoor",
-    "home-furniture-bed-light"
-   ]
-  },
-  {
-   "handle": "tulip-coffee-table-with-tempered-glass-top",
-   "title": "Tulip Coffee Table with Tempered Glass Top",
-   "type": "coffee tables",
-   "vendor": "Enclover",
-   "tags": [
-    "Enclover",
-    "Shopify Collective"
-   ],
-   "price": "750.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tulip-CT-front.jpg?v=1788284874",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tulip-CT-front.jpg?v=1788284874"
-   ],
-   "blurb": "A flagship style with softly sloping silhouettes, the Tulip collection is woven in a radiant driftwood-coloured wicker that instantly brightens up any space. These pieces are crafted with time-tested materials to guarantee an outdoor living experience that’s as effortless as it is elegant. Ready to relax when you are, explore the Tulip Collection.",
    "collections": [
     "home-outdoor",
     "home-furniture-bed-light"
@@ -9683,6 +9519,30 @@
    ]
   },
   {
+   "handle": "slim-cord-bean-bag-br-indoor-use",
+   "title": "Slim Cord Bean Bag<br> Indoor Use",
+   "type": "Bean Bag Chairs",
+   "vendor": "Nüline Distribution",
+   "tags": [
+    "Nuline Distribution",
+    "Shopify Collective"
+   ],
+   "price": "319.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SLIM_CORD_TeddyBear_Lifestyle_00_SLM-CORD-TDYB.jpg?v=1788239726",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SLIM_CORD_TeddyBear_Lifestyle_00_SLM-CORD-TDYB.jpg?v=1788239726",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SLIM_CORD_Cream_Lifestyle_00_SLM-CORD-CRM.jpg?v=1788239726",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SLIM_CORD_Cream_Lifestyle_01_SLM-CORD-CRM.jpg?v=1788239726",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SLIM_CORD_TeddyBear_Lifestyle_02_SLM-CORD-TDYB.jpg?v=1788239726"
+   ],
+   "blurb": "Slim Cord, 100% quality and 100% style. Discover the exclusive indoor collection by Fatboy, showcasing the exceptional Slim Recycled Cord beanbag. Crafted from eco-friendly materials, this remarkable beanbag harmonizes style and sustainability effortlessly. Boasting a robust ribbed woven cover, the Slim Recycled Cord is made from 100% post-consumer polyester (rPET), exemplifying a truly eco-consci",
+   "collections": [
+    "home-outdoor",
+    "trending-deals-1"
+   ]
+  },
+  {
    "handle": "umbrella-base-br-galvanised-35kg",
    "title": "Umbrella Base<br> Galvanised 35kg",
    "type": "Outdoor Umbrella Bases",
@@ -12494,25 +12354,6 @@
    ]
   },
   {
-   "handle": "alpha-grip-weight-lifting-straps-pair",
-   "title": "Alpha Grip Weight Lifting Straps (Pair)",
-   "type": "Lifting Accessories",
-   "vendor": "Apexwolf",
-   "tags": [
-    "Apexwolf",
-    "Shopify Collective"
-   ],
-   "price": "11.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Weight_Lifting_Straps_3.jpg?v=1788239440",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Weight_Lifting_Straps_3.jpg?v=1788239440",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Weight_Lifting_Straps_2_18ae1487-f1ce-4ba8-ac14-3a32878a815c.jpg?v=1788239440"
-   ],
-   "blurb": "Wrap. Grip. Lift beyond your limits. The Alpha Grip Lifting Straps extend your grip endurance so your back and legs can work to failure, not your forearms. Premium cotton construction wraps securely around any bar, transferring load from your grip directly to your wrists. Extra-long strap length allows multiple wraps for maximum security on heavy deadlifts, rows, and shrugs. Soft cotton feels comf",
-   "collections": []
-  },
-  {
    "handle": "united-by-blue-mens-selby-organic-cotton-shorts",
    "title": "United By Blue Mens Selby Organic Cotton Shorts",
    "type": "Clothing, Shoes & Accessories > Men > Men's Clothing > Shorts",
@@ -12671,28 +12512,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/pbk2.jpg?v=1788238546"
    ],
    "blurb": "The PULSE 7” SHORT for men has a relaxed fit and a longer cut plus all the functional benefits of a running short. Multiple pockets mean you can stow essentials and hit the trail hands free. No backpack required! Details: AdvancedSkin ActiveDry UPF50 4-Way Stretch Plain Weave Relaxed Fit POCKETS: 1 back pocket 1 front pocket 2 side pockets",
-   "collections": [
-    "men-s-clothing",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "craft-mens-active-gore-windstopper-gunde-boxer-shorts-made-in-canada",
-   "title": "Craft Men's Active GORE Windstopper Gunde Boxer Shorts - Made In Canada",
-   "type": "",
-   "vendor": "ScoutTech",
-   "tags": [
-    "ScoutTech",
-    "Shopify Collective"
-   ],
-   "price": "44.99",
-   "compare_at": "59.99",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CraftCoreWindStopperBlack197662-1999-XS.jpg?v=1788238546",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CraftCoreWindStopperBlack197662-1999-XS.jpg?v=1788238546",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Craft_Mens_Size_Chart_a6f22f0b-a3ae-4643-aafd-8a9619832c1b.png?v=1788238546"
-   ],
-   "blurb": "The Craft's Active Windstopper Boxer Shorts are the ultimate base layer for cold and windy conditions. They feature a 4-way stretch fabric panel to keep you warm and dry. Details: Gore Wind Stop Piuma Panel Pro Zero Fabric Chafe-free waistband Flatlock stitching Excellent moisture transfer Machine washable and dryable Sizing: Please reference size guide in photos which uses CM",
    "collections": [
     "men-s-clothing",
     "trending-deals-1"
@@ -18225,30 +18044,6 @@
    ]
   },
   {
-   "handle": "epicutis-luxury-skincare-set-discovery",
-   "title": "Epicutis Luxury Skincare Set Discovery",
-   "type": "Travel Size",
-   "vendor": "wedoskin",
-   "tags": [
-    "Shopify Collective",
-    "wedoskin"
-   ],
-   "price": "69.00",
-   "compare_at": "85.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Epicutis_Mini_Luxury_Sample_Set.png?v=1788236561",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Epicutis_Mini_Luxury_Sample_Set.png?v=1788236561",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Epicutis_Mini_Luxury_Sample_with_bag.png?v=1788236561",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Epicutis_Recovery_Care_Set.jpg?v=1788236559"
-   ],
-   "blurb": "Size: Liquid Serum 10ml Hyvia Crème 5ml Oil Cleanser 15ml The Epicutis Luxury Skincare Sample Set is a clinically curated, medical grade skincare system designed to restore barrier integrity, improve skin resilience, and support long term skin health. Featuring Epicutis’ most advanced formulations, this set targets compromised, sensitive, and post procedure skin by replenishing essential lipids an",
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "alastin-silkshield-all-mineral-broad-spectrum-sunscreen-spf-30",
    "title": "Alastin SilkSHIELD All Mineral Broad Spectrum Sunscreen SPF 30",
    "type": "Non-Tinted Mineral Sunscreens",
@@ -18614,31 +18409,6 @@
    ]
   },
   {
-   "handle": "skinceuticals-eye-balm",
-   "title": "SkinCeuticals Eye Balm",
-   "type": "Eyes, Neck & Lips",
-   "vendor": "wedoskin",
-   "tags": [
-    "Shopify Collective",
-    "wedoskin"
-   ],
-   "price": "115.00",
-   "compare_at": "116.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EyeBalm_8eed7c3f-7cdb-47ce-b9a1-66922c65f495.jpg?v=1788236556",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EyeBalm_8eed7c3f-7cdb-47ce-b9a1-66922c65f495.jpg?v=1788236556",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Skinceuticals_Eye_Balm_benefits_67314a8f-b3c7-4202-9d43-25e5331745be.jpg?v=1788236557",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/How_to_apply_Skinceuticals_Eye_Balm_bef22352-855f-4bb0-ba06-96b162f6ff68.jpg?v=1788236557",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Skinceuticals_Eye_Balm_review_db820de2-4e49-4fa1-a435-f159d97fe594.jpg?v=1788236556"
-   ],
-   "blurb": "Size: 15 g / 0.5 fl. oz. Suitable for: Dry, mature skin Targeted concerns: Fine lines, wrinkles, under-eye puffiness, skin laxity, dryness SkinCeuticals Eye Balm is a rich, corrective eye cream formulated to address the complex needs of aging skin around the eyes. Specifically designed for dry, mature skin, this nourishing formula helps restore lost moisture, smooth fine lines and crow’s feet, and",
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "epicutis-cleansing-essentials-set",
    "title": "Epicutis Cleansing Essentials Set",
    "type": "Programs & Kits",
@@ -18868,6 +18638,26 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/chaste-tree-berry-vitex.jpg?v=1788236118"
    ],
    "blurb": "Premium whole, dried Chaste Tree Berries (Vitex Agnus-Castus) with a natural peppery aroma and mild, earthy flavor. These versatile berries can be steeped into a warming herbal infusion or blended with other botanicals. Carefully sourced for quality, they bring authentic character to teas, blends, and traditional herbal use. Distinct Flavor : Soft peppery aroma with a mild herbal taste. Premium Qu",
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "rayhana-premium-frankincense-gum-luban-dhikr-لبان-الذكر",
+   "title": "Rayhana Premium Frankincense Gum (Lubān Dhikr) لبان الذكر",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "10.99",
+   "compare_at": "11.99",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frankincense-Luban-Yemen.jpg?v=1788236115",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frankincense-Luban-Yemen.jpg?v=1788236115"
+   ],
+   "blurb": "Rayhana Premium Frankincense Gum, known as Lubān Dhikr , is the first-grade natural resin collected from Boswellia sacra trees in Yemen. This variety is highly valued for its purity — light in color (white to pale green), crystal-like, and free from bark impurities. Traditionally, Lubān Dhikr has been used for its refreshing taste and aroma. It is commonly chewed as a natural gum , producing a sha",
    "collections": [
     "herbs"
    ]
@@ -19741,6 +19531,26 @@
    ]
   },
   {
+   "handle": "indian-costus-root-qust-al-hindi-dried-roots",
+   "title": "Indian Costus Root – Qust al-Hindi Dried Roots",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "14.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/costus-root_6d28851a-2c40-4364-8722-5b28d145b331.jpg?v=1788236076",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/costus-root_6d28851a-2c40-4364-8722-5b28d145b331.jpg?v=1788236076"
+   ],
+   "blurb": "Indian Costus Root, known as Qust al-Hindi, is a traditional herbal root valued for centuries in Unani and Ayurvedic practices. These aromatic dried roots are appreciated for their warm, earthy character and their use in teas, infusions, and personal care rituals. Ways it is traditionally enjoyed: Tea/Infusion: Boil pieces in water for 5–10 minutes and enjoy warm. Powder: Grind and mix with honey ",
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
    "handle": "paksa-natural-tea-tree-soap-125g",
    "title": "Paksa Natural Tea Tree Soap – 125g",
    "type": "Natural Soap",
@@ -19798,26 +19608,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/pure-ceylon-cinnamon3.jpg?v=1788236077"
    ],
    "blurb": "Experience the rich aroma and authentic taste of Pure Ceylon Cinnamon Sticks, known worldwide as “true cinnamon.” Carefully harvested and hand-rolled from the inner bark of Ceylon cinnamon trees, this spice delivers a naturally sweet, warm, and delicate flavor that sets it apart from ordinary cassia. Perfect for baking, cooking, and tea blends, it brings both fragrance and depth to every recipe. R",
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "dried-safflower-flower-false-saffron-carthamus-tinctorius",
-   "title": "Dried Safflower Flower – False Saffron (Carthamus Tinctorius)",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "8.99",
-   "compare_at": "10.99",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/dried-safflower-flower-false-saffron-carthamus-tinctorius.jpg?v=1788236077",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/dried-safflower-flower-false-saffron-carthamus-tinctorius.jpg?v=1788236077"
-   ],
-   "blurb": "Rayhana Dried Safflower Flowers bring a natural burst of orange-red petals, carefully handpicked and naturally dried to preserve their vibrant color and delicate aroma. Known as “false saffron,” safflower is a versatile herb that enhances both culinary and creative uses. Perfect for herbal teas, adding rich color to dishes, or crafting potpourri and soaps, these petals offer beauty and practicalit",
    "collections": [
     "herbs"
    ]
@@ -20011,6 +19801,28 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/coffret-spa-nordique-floem-836706.jpg?v=1788235896"
    ],
    "blurb": "Une expérience sensorielle complète, pour une évasion totale Imaginez-vous plongé dans un bain chaud aux effluves nordiques, la lueur douce de la bougie sapin & épinette dansant sur les murs, une tasse de tisane rose & camomille fumante à vos côtés. Vous êtes transporté dans un cocon de bien-être, au cœur de la forêt. Que contient le Coffret Spa? 1 sac Infusion Rose & Camomille (10 poches de thé) ",
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "bougie-de-soja-sapin-epinette",
+   "title": "Bougie de soja Sapin & Épinette",
+   "type": "",
+   "vendor": "Floèm",
+   "tags": [
+    "Floem",
+    "Shopify Collective"
+   ],
+   "price": "22.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/bougie-de-soja-sapin-epinette-floem-370075.jpg?v=1788235896",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/bougie-de-soja-sapin-epinette-floem-370075.jpg?v=1788235896",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/bougie-de-soja-sapin-epinette-floem-922665.jpg?v=1788235896",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/bougie-de-soja-sapin-epinette-floem-679573.jpg?v=1788235896"
+   ],
+   "blurb": "Évadez-vous dans la sérénité d'une forêt boréale grâce à cette bougie naturelle aux senteurs vivifiantes de sapin et d'épinette. Sa fragrance chaleureuse et réconfortante crée l'ambiance idéale pour se détendre après une longue journée ou pour partager un moment de convivialité. Un choix naturel et responsable Cire de soja 100% naturelle : Notre cire de soja est entièrement fabriquée à partir de p",
    "collections": [
     "herbs"
    ]
@@ -20252,8 +20064,8 @@
     "Floem",
     "Shopify Collective"
    ],
-   "price": "7.95",
-   "compare_at": "9.95",
+   "price": "200.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/myrique-baumier-chaton-floem-833251.jpg?v=1788235847",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/myrique-baumier-chaton-floem-833251.jpg?v=1788235847",
@@ -20420,29 +20232,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-rose-camomille-feuilles-du-labrador-floem-909540.jpg?v=1788235844"
    ],
    "blurb": "Un équilibre parfait entre la douceur de la rose et la richesse rustique du thé du Labrador. Chaque gorgée vous transporte au cœur d'un pré sauvage en pleine floraison. Excellente chaude en soirée ou glacée l'été, cette synergie botanique aide à relâcher les tensions quotidiennes. Le rituel parfait pour finir votre journée et glisser vers une nuit profondément reposante.",
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "fleur-de-the-du-labrador",
-   "title": "Fleur de thé du Labrador",
-   "type": "Ingrédients",
-   "vendor": "Floèm",
-   "tags": [
-    "Floem",
-    "Shopify Collective"
-   ],
-   "price": "9.95",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/fleur-de-the-du-labrador-floem-737684.jpg?v=1788235843",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/fleur-de-the-du-labrador-floem-737684.jpg?v=1788235843",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/fleur-de-the-du-labrador-floem-257065.png?v=1788235843",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/fleur-de-the-du-labrador-floem-530485.jpg?v=1788235843",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/fleur-de-the-du-labrador-floem-456034.png?v=1788235843"
-   ],
-   "blurb": "Qu'est-ce que la fleur de thé du labrador ? Le Lédon du Groenland, aussi nommé thé du Labrador, est un arbuste à fleur très robuste qui survit bien dans les régions froides du nord du Canada, même dans la toundra. Est-ce qu’il contient de la caféine ? Malgré son nom confondant, il ne contient pas de théine ni de caféine et pousse en grande quantité dans la forêt boréale du Québec. Cette plante aid",
    "collections": [
     "herbs"
    ]
@@ -21379,7 +21168,7 @@
     "Kootenay Woman",
     "Shopify Collective"
    ],
-   "price": "25.00",
+   "price": "48.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/warm-earth-chaga-turmeric-tea-8749782.png?v=1788235760",
    "images": [
@@ -22164,29 +21953,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_6747.jpg?v=1788235568"
    ],
    "blurb": "Boucles d'oreilles en anneaux en acier inoxydable. Ces petites dormeuses sont confortables, légères et parfaites pour les 2e et 3e trous. Disponibles en deux couleurs: or (plaqué or 18k) ou argent. Matériaux Or: Acier inoxydable plaqué or 18k Argent: Acier inoxydable Dimensions Diamètre interne: 7mm Épaisseur: 2mm Entretien Ce bijou est résistant à l'eau. Même si l'acier inoxydable est très robust",
-   "collections": [
-    "jewelry-1"
-   ]
-  },
-  {
-   "handle": "satio",
-   "title": "Satio",
-   "type": "Colliers",
-   "vendor": "HoraceJewelry",
-   "tags": [
-    "HoraceJewelry",
-    "Shopify Collective"
-   ],
-   "price": "32.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7829_fdbfdba9-11eb-49c9-956e-7f4ef201b7c9.jpg?v=1788235568",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7829_fdbfdba9-11eb-49c9-956e-7f4ef201b7c9.jpg?v=1788235568",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7822_e9fc3b18-05b5-46d6-99a5-f1a308eaa4a9.jpg?v=1788235568",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie2_8939d386-a3b8-4b6b-a8b1-fa9ebec46a3b.png?v=1788235568",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie_38d39319-e50a-4f12-bac0-6db455693a57.png?v=1788235568"
-   ],
-   "blurb": "Collier près du cou composé d'une chaîne à petites billes doubles. Un basic original qui se porte seul ou avec d'autres colliers. Matériaux Acier inoxydable plaqué or 18k Dimensions Longueur minimum: 39cm Longueur maximum: 44cm Entretien Ce bijou est résistant à l'eau. Même si l'acier inoxydable est très robuste, voici quelques conseils pour prendre soin de votre bijou: Enlevez votre bijou lors d’",
    "collections": [
     "jewelry-1"
    ]
@@ -32043,27 +31809,6 @@
    ]
   },
   {
-   "handle": "perfect-sports-creatine-400g",
-   "title": "Perfect Sports CREATINE, 400g",
-   "type": "Creatine",
-   "vendor": "SupplementSource.ca",
-   "tags": [
-    "Shopify Collective",
-    "SupplementSource.ca"
-   ],
-   "price": "24.99",
-   "compare_at": "34.95",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/PerfectSportsCreatineMonohydrate400g-270866.jpg?v=1788173658",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/PerfectSportsCreatineMonohydrate400g-270866.jpg?v=1788173658",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/PerfectSportsCreatineMonohydrate400g_2.jpg?v=1788173658"
-   ],
-   "blurb": "Perfect Sports Creatine delivers pure, micronized creatine monohydrate—the gold standard for increasing strength, power, and training capacity. With an unflavoured profile and fine particle size, it blends smoothly into your favourite drink without gritty texture. Creatine supports the regeneration of ATP, your muscles’ primary energy source for short, explosive efforts. Consistent daily use helps",
-   "collections": [
-    "supplements-vitamins"
-   ]
-  },
-  {
    "handle": "gg1168bb-jk",
    "title": "GG1168BB-JK",
    "type": "",
@@ -32586,273 +32331,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChatGPT_Image_May_21_2026_08_06_59_PM.png?v=1788166193"
    ],
    "blurb": "The Breakfast Ball Snapback is inspired by one of golf’s most relatable moments — the do-over off the first tee. Featuring bold embroidery, a structured crown, and adjustable snapback closure, this hat blends humor, comfort, and everyday golf style. Designed for the course, range, clubhouse, and casual wear, it’s a clean and playful nod to golf culture that fits seamlessly into any rotation.",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "this-is-our-game-womens-t-shirt-canada-maple-leaf-tee",
-   "title": "This Is Our Game Women's T-Shirt – Canada Maple Leaf Tee",
-   "type": "T-Shirt",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "30.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250908145729-1f08cc42-4369-640a-a59b-b289859b3f59.png?v=1788166129",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250908145729-1f08cc42-4369-640a-a59b-b289859b3f59.png?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/12985832817864701927_2048.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3798529689506833566_2048.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4395354664837123719_2048.jpg?v=1788166129"
-   ],
-   "blurb": "Raise your game-day style with This Is Our Game Women's T-Shirt – the Canada Maple Leaf Tee. This Bella + Canvas tee features a bold “This Is Our Game” design paired with a striking maple leaf emblem, perfect for the fierce woman who owns her space on the ice, in the stands, or anywhere life takes her. A must-have for hockey lovers and empowered women alike, this shirt blends attitude with everyda",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "maple-leaf-hockey-stick-womens-t-shirt-canadian-hockey-pride-maple-stick-hockey-co-ladies-fit",
-   "title": "Maple Leaf Hockey Stick Women's T-Shirt - Canadian Hockey Pride - Maple Stick Hockey Co. - Ladies Fit",
-   "type": "T-Shirt",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "18.73",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250827125325-1f08344d-22e6-64fe-8421-8effd8358467.jpg?v=1788166129",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250827125325-1f08344d-22e6-64fe-8421-8effd8358467.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16123941870025517558_2048.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16123941870025517558_2048_fae27597-09fe-4d2c-b56d-ee483bf6b7f7.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16123941870025517558_2048_a6fda89e-8f23-4c7d-be28-d5262c8fd3f3.jpg?v=1788166129"
-   ],
-   "blurb": "Celebrate authentic Canadian hockey culture with the Maple Leaf Hockey Stick Women's T-Shirt from Maple Stick Hockey Co. This isn’t just another tee—it’s your statement that you understand hockey culture runs deep, and you wear it with pride in a comfortable, feminine fit. Key features for true hockey women Premium women’s fitted t‑shirt crafted for a flattering silhouette Soft cotton blend for al",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "maple-leaf-hockey-sticks-womens-t-shirt-canadian-hockey-pride-tee",
-   "title": "Maple Leaf Hockey Sticks Women's T-Shirt – Canadian Hockey Pride Tee",
-   "type": "T-Shirt",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "30.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250827134403-1f0834be-4f00-6eb0-b281-92a277dc35bc.png?v=1788166129",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250827134403-1f0834be-4f00-6eb0-b281-92a277dc35bc.png?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/363147528542761392_2048.jpg?v=1788166128",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10307641349991485252_2048.jpg?v=1788166129",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/363147528542761392_2048_34a0d124-de77-4ecf-b6a5-dbb18cce3db9.jpg?v=1788166128"
-   ],
-   "blurb": "Maple Leaf Hockey Sticks Women's T-Shirt — the ultimate expression of Canadian hockey pride for women who live the culture on and off the ice. Featuring a vintage-inspired maple leaf paired with a hockey stick, this tee is more than a shirt: it's a statement of authentic hockey heritage and feminine style. Designed for real hockey women who know that hockey isn't just a man's sport, this premium w",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "this-is-our-game-youth-t-shirt-canadian-maple-leaf-tee",
-   "title": "This Is Our Game Youth T-Shirt – Canadian Maple Leaf Tee",
-   "type": "Kids clothes",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "20.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250908151020-1f08cc5e-f81d-640c-ab5f-1e81e2711c45.png?v=1788166130",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250908151020-1f08cc5e-f81d-640c-ab5f-1e81e2711c45.png?v=1788166130",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16146767297379406133_2048.jpg?v=1788166128",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/18407223324216857079_2048.jpg?v=1788166128",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/15902192569095458300_2048.jpg?v=1788166128"
-   ],
-   "blurb": "Empower your young athlete with This Is Our Game Youth T-Shirt — a Canadian maple leaf tee designed for ice time, cheering in the stands, and big dreams. This bold, sporty tee pairs a standout graphic with everyday comfort, so your child can shine on and off the ice. Unisex Fit: Perfect for boys and girls — comfortable, modern cut. Premium Comfort: Bella + Canvas 3001Y — soft, lightweight, and bre",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "goalie-mom-crewneck-sweatshirt-rustic-girls",
-   "title": "Goalie Mom Crewneck Sweatshirt – Rustic Girls",
-   "type": "T-Shirt",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "35.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/42f591fc1e9c932c3b0c8126e7c6750801e080e96576b624dbc10102283072c2.jpg?v=1788166127",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/42f591fc1e9c932c3b0c8126e7c6750801e080e96576b624dbc10102283072c2.jpg?v=1788166127",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/a14140c6e2e57c5318e25d727a3e625f9ae4aaeb832027d960578fe0371a55c1.jpg?v=1788166127",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/0805aa6abdad4c6a841f6df100219633913c7f896ff431d820a631f049591ee3.jpg?v=1788166127"
-   ],
-   "blurb": "Celebrate game day with confidence in the Goalie Mom Crewneck Sweatshirt – Rustic Girls. Designed for everyday comfort and sideline style, this unisex, light grey sweatshirt embraces a relaxed fit that works for everyone on the team—parents, coaches, and supporters alike. Featuring a bold DTF print that stands up to wear and wash, the graphics are heat pressed using an industrial heat press to ens",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "beauty-eh-canadian-hoodie-maple-leaf-pride-pullover-sweatshirt-womens-canada-day-apparel-cozy-fleece-lined-hooded-sweatshirt",
-   "title": "Beauty Eh Canadian Hoodie - Maple Leaf Pride Pullover Sweatshirt - Womens Canada Day Apparel - Cozy Fleece Lined Hooded Sweatshirt",
-   "type": "Hoodie",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "50.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250929162531-1f09d50e-acdd-697e-ac94-9acdb33548f0.png?v=1788166125",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250929162531-1f09d50e-acdd-697e-ac94-9acdb33548f0.png?v=1788166125",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/6744852971762321799_2048.jpg?v=1788166123",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/14156170981160025114_2048.jpg?v=1788166123",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/8606213817440295028_2048.jpg?v=1788166124"
-   ],
-   "blurb": "Stay warm in Canadian style with the Beauty Eh Canadian Hoodie, a Maple Leaf Pride pullover sweatshirt designed for women who appreciate cozy, casual wear. This fleece-lined hoodie seamlessly blends comfort with a touch of Canadiana, making it the perfect layer for winter days, Canada Day celebrations, or relaxed weekends with friends and family. Crafted to celebrate Canadian culture while ensurin",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "maple-stick-distressed-hockey-cap-retro-canadian-style",
-   "title": "Maple Stick Distressed Hockey Cap – Retro Canadian Style",
-   "type": "Hats",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "25.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3323702690368904790_2048.jpg?v=1788166122",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3323702690368904790_2048.jpg?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/1354152796848079715_2048.jpg?v=1788166123",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/11996319266913946169_2048.jpg?v=1788166123",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16592998572321262253_2048.jpg?v=1788166123"
-   ],
-   "blurb": "Celebrate Canada’s national pastime with the Maple Stick Distressed Hockey Cap — Retro Canadian Style. This isn’t just a hat; it’s a badge of hockey heritage, finished in a vintage, distressed look that pairs effortlessly with any casual outfit. Built for everyday comfort, the unstructured fit keeps you feeling relaxed whether you’re at the rink, a festival, or on the streets. Made from 100% cotto",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "maple-stick-youth-crewneck-sweatshirt-maple-leaf-pride",
-   "title": "Maple Stick Youth Crewneck Sweatshirt – Maple Leaf Pride",
-   "type": "Kids clothes",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "30.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250929175354-1f09d5d4-3fa3-643c-8cc7-72b9f7a2ea30.png?v=1788166126",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250929175354-1f09d5d4-3fa3-643c-8cc7-72b9f7a2ea30.png?v=1788166126",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/20250929175346-1f09d5d3-ee97-6b74-bd90-fe9810a8fd2c.jpg?v=1788166123",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10106514540859519703_2048.jpg?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4710350886964850771_2048.jpg?v=1788166122"
-   ],
-   "blurb": "Keep your young hockey fan cozy and proud with our Maple Stick Youth Crewneck Sweatshirt. This stylish piece features a bold Maple Leaf graphic, celebrating Canada’s rich hockey heritage while ensuring everyday comfort. Crafted from soft, medium-weight fleece, this unisex sweatshirt is perfect for layering on game days, school days, or outdoor play. With ribbed cuffs and hem, it offers a classic c",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "hockey-mama-shirt-crewneck-sweatshirt-hoodie-rustic-girls",
-   "title": "Hockey Mama Shirt, Crewneck Sweatshirt & Hoodie – Rustic Girls",
-   "type": "",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "50.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/7752d65190d05ec742834b157a3b2ed08973a61308bd3fa72a5dd0a150ae27f2.jpg?v=1788166122",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/7752d65190d05ec742834b157a3b2ed08973a61308bd3fa72a5dd0a150ae27f2.jpg?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/d25b10f3c1dba1c1e7fdf0f97bae89ea209c8be5b7210c117e12ff9d3f0d4927.jpg?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/954f7d00accbdbb5a468b9a5ec9a87a82e428265494257815316153d0f15369d.png?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/d3c8c538f8e631b63ea30172cb0e4677c4f61b6986143449438ada417f1fd2a1_d3e14172-34c2-46ff-b47f-5d447435f39e.png?v=1788166122"
-   ],
-   "blurb": "Hockey Mama Shirt, Crewneck Sweatshirt & Hoodie – Rustic Girls is the perfect trio for hockey families who love comfort, durability, and a touch of rustic charm on game day. Designed with unisex sizing to fit with ease, these pieces offer a versatile, all-sport look that mothers and supporters can wear with pride. Fabric details you can feel: the T-shirt in this collection is crafted from 100% rin",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "hockey-game-socks-for-fans-rustic-girls",
-   "title": "Hockey Game Socks for Fans – Rustic Girls",
-   "type": "",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "15.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/816866989bab2a844ed06fc83a87b2f905aae11e5ff038497d6fe5f28ffa992a.jpg?v=1788166123",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/816866989bab2a844ed06fc83a87b2f905aae11e5ff038497d6fe5f28ffa992a.jpg?v=1788166123"
-   ],
-   "blurb": "Hockey Game Socks for Fans – Rustic Girls bring stadium-ready style to your game-day kit. These faux wool-looking socks are crafted from polyester so the design can be directly printed onto the fabric—with no vinyl involved—giving you bold, vibrant graphics that stay put through every cheer and victory dance. Soft, comfy, and built for long hours on your feet, these socks let you focus on the game",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "hockey-mama-crewneck-sweatshirt-rustic-girls",
-   "title": "Hockey Mama Crewneck Sweatshirt – Rustic Girls",
-   "type": "",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "60.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/d3c8c538f8e631b63ea30172cb0e4677c4f61b6986143449438ada417f1fd2a1.png?v=1788166122",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/d3c8c538f8e631b63ea30172cb0e4677c4f61b6986143449438ada417f1fd2a1.png?v=1788166122",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/11c03c082e0138136042313367a48fdd82dccd76cffa54aeb4b7c72077317ae7.png?v=1788166122"
-   ],
-   "blurb": "Step into the rink-side spotlight with the Hockey Mama Crewneck Sweatshirt – Rustic Girls. Crafted for comfort with unisex sizing and a durable 50/50 cotton-poly blend, this cozy crewneck keeps you warm whether you're cheering from the bleachers or heading to practice. Unisex sizing for a versatile, inclusive fit that flatters a range of shapes and sizes. 50/50 cotton-poly blend delivers a soft to",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "weekend-coffee-hockey-mug-rustic-girls",
-   "title": "Weekend Coffee & Hockey Mug – Rustic Girls",
-   "type": "",
-   "vendor": "Maple Stick Hockey Co.",
-   "tags": [
-    "Maple Stick Hockey Co.",
-    "Shopify Collective"
-   ],
-   "price": "18.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/665d2d67a3228825edd00825388da86af88e7b80f9204bb355a569cbfa7bc6f0.jpg?v=1788166122",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/665d2d67a3228825edd00825388da86af88e7b80f9204bb355a569cbfa7bc6f0.jpg?v=1788166122"
-   ],
-   "blurb": "Weekend Coffee & Hockey Mug – Rustic Girls Kick off the weekend or fuel game-day energy with a mug that blends comfort and rink-side charm. The Weekend Coffee & Hockey Mug – Rustic Girls is crafted for hockey lovers who savor a perfect cup before or after skating, with a design that brings warm, rustic vibes to every sip. Designed for daily use, this 15 oz ceramic mug is the ideal size for your fa",
    "collections": [
     "fashion"
    ]
@@ -33471,6 +32949,52 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/robe-longue-tube-cest-elle-rose_bc2605dd-5b2b-4fd5-aecf-e37a0af79c7e.jpg?v=1788166015"
    ],
    "blurb": "C'est Elle robe tube longue en dentelle 🌹 Découvrez l'élégance unique de la robe tube longue en dentelle signée C'est Elle . Cette pièce incontournable sublime votre silhouette avec une coupe parfaitement étudiée. Que ce soit pour un mariage 💍, une soirée chic 🌟 ou un bal de fin d’études 🎓, cette robe longue est conçue pour vous faire briller en toute occasion. Fabriquée avec une dentelle déli",
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
+   "handle": "pochette-de-soiree-dina",
+   "title": "Pochette de soirée Dina",
+   "type": "Sacs de soirée",
+   "vendor": "C'est Elle",
+   "tags": [
+    "C'est Elle",
+    "Shopify Collective"
+   ],
+   "price": "39.99",
+   "compare_at": "140.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pochette_de_soir_e_Dina_femme.jpg?v=1788166015",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pochette_de_soir_e_Dina_femme.jpg?v=1788166015",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-dina-argent_658d64eb-39b8-49e4-8ea9-1095dafb8d03.jpg?v=1788166014",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-dina-noir.jpg?v=1788166014",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-dina-or-et-argent.jpg?v=1788166015"
+   ],
+   "blurb": "Pochette de soirée Dina élégante pour femme Ajoutez une touche de glamour et de sophistication à toutes vos tenues avec la pochette de soirée Dina. Ce modèle allie élégance et fonctionnalité pour sublimer votre apparence lors de chaque événement spécial. Que vous assistiez à un dîner élégant, une soirée chic ou une soiree celibataire, cette pochette deviendra rapidement votre alliée de style incon",
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
+   "handle": "sac-de-soiree-brillant-avec-poignee",
+   "title": "Sac de soirée brillant avec poignée",
+   "type": "Sacs de soirée",
+   "vendor": "C'est Elle",
+   "tags": [
+    "C'est Elle",
+    "Shopify Collective"
+   ],
+   "price": "31.99",
+   "compare_at": "125.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sac_de_soir_e_brillant_avec_poign_e_femme.jpg?v=1788166015",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sac_de_soir_e_brillant_avec_poign_e_femme.jpg?v=1788166015",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-poignee-or.jpg?v=1788166014",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-avec-poignee-charcoal.jpg?v=1788166014",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sac-de-soiree-avec-poignee-argent.jpg?v=1788166015"
+   ],
+   "blurb": "C'est Elle sac de soirée brillant avec poignée et bandoulière chaîne Le sac de soirée brillant avec poignée de C'est Elle incarne parfaitement l'alliance de l'élégance et de la modernité. Ce sac a été spécialement conçu pour illuminer toutes vos soirées, en apportant une touche sophistiquée à vos tenues glamour. Il s'adresse aux femmes qui recherchent un équilibre parfait entre raffinement et fonc",
    "collections": [
     "fashion"
    ]
@@ -34696,6 +34220,29 @@
    ]
   },
   {
+   "handle": "manteau-avec-ceinture",
+   "title": "Manteau avec ceinture",
+   "type": "Manteaux",
+   "vendor": "C'est Elle",
+   "tags": [
+    "C'est Elle",
+    "Shopify Collective"
+   ],
+   "price": "129.99",
+   "compare_at": "295.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_bleu.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R_femme.png?v=1788165950"
+   ],
+   "blurb": "Manteau avec ceinture 3R Arctic Wear – Élégance et Chaleur Préparez-vous à l’hiver québécois avec ce Manteau avec ceinture signé 3R Arctic Wear. Ce modèle allie performance thermique et style raffiné. Il vous protège contre les grands froids tout en sublimant votre silhouette. Choisissez parmi les teintes bleu marine, olive, brun, rouge ou noir. La coupe s’adapte à votre style avec une grande poly",
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
    "handle": "pantalon-en-serge",
    "title": "Pantalon en sergé",
    "type": "Pantalons",
@@ -35425,26 +34972,6 @@
    ]
   },
   {
-   "handle": "jupe-motif-losange",
-   "title": "Jupe motif losange",
-   "type": "Jupes",
-   "vendor": "C'est Elle",
-   "tags": [
-    "C'est Elle",
-    "Shopify Collective"
-   ],
-   "price": "21.99",
-   "compare_at": "50.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/jupe-motif-losange.jpg?v=1788165936",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/jupe-motif-losange.jpg?v=1788165936"
-   ],
-   "blurb": "C'est Elle jupe motif losange au genou : Élégance et modernité Apportez une touche sophistiquée et tendance à votre dressing avec la jupe motif losange de la marque C'est Elle . Cette jupe élégante se distingue par un motif géométrique en losange, un design intemporel qui traverse les époques. Il fascine toujours les passionnés de mode avec son esthétique raffinée. La jupe est parfaite pour celles",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "jupe-droite-motif-fleurs",
    "title": "Jupe droite motif fleurs",
    "type": "Jupes",
@@ -35919,29 +35446,6 @@
    ]
   },
   {
-   "handle": "heartfull-pj-silky-printed-pajama-set-2pc-in-blush-hearts",
-   "title": "Heartfull PJ – Silky Printed Pajama Set 2PC In Blush Hearts",
-   "type": "lounge",
-   "vendor": "PRIV the Brand",
-   "tags": [
-    "PRIV the Brand",
-    "Shopify Collective"
-   ],
-   "price": "109.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16FF9733-D08F-4C6C-B79D-B5CB1A62912C.jpg?v=1788165898",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16FF9733-D08F-4C6C-B79D-B5CB1A62912C.jpg?v=1788165898",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/heartfull91.jpg?v=1788165898",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2828581F-A28F-4932-B0CF-182FE3594BF1.png?v=1788165899",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/B98BCFAD-1CA6-435E-9B26-4B1907EA7152.jpg?v=1788165898"
-   ],
-   "blurb": "Indulge in luxury with our Heartfull Silky PJ's in Blush. Made from the softest material, a short sleeve top and matching pants adorned with hearts, these pajamas will wrap you in pure comfort. Embrace the feeling of elegance and sophistication as you drift off to sleep. Treat yourself to the ultimate indulgence in sleepwear.",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "posie-luxeflow-soft-everyday-leisure-set-2pc-in-floral",
    "title": "Posie Luxeflow - Soft Everyday Leisure Set 2PC In Floral",
    "type": "",
@@ -36052,6 +35556,29 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/58_65c00f5d-8efe-4647-b428-ede79e9f1338.jpg?v=1788165893"
    ],
    "blurb": "Easy, flattering, and quietly elevated, the Fay Jersey Dress is your wear-anywhere staple. Made from silky soft jersey , it drapes beautifully while staying comfortable all day. The bra-friendly silhouette and hidden pockets make it as practical as it is chic. Casual enough for daytime plans, yet effortless to dress up for dinner or events. Details: Silky soft jersey fabric with fluid movement Bra",
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
+   "handle": "merlot-tie-back-one-piece-training-swimsuit-by-norca",
+   "title": "Merlot Tie-Back One-Piece Training Swimsuit by Norca",
+   "type": "One Piece Swimsuit",
+   "vendor": "Norca Athletic Swimwear | Norca Natation Inc.",
+   "tags": [
+    "Norca Athletic Swimwear | Norca Natation Inc.",
+    "Shopify Collective"
+   ],
+   "price": "65.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Merlot_Tie-Back_Swimsuit.png?v=1788165694",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Merlot_Tie-Back_Swimsuit.png?v=1788165694",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/merlot-tie-back-one-piece-training-swimsuit-by-norca-3092349.jpg?v=1788165693",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/merlot-tie-back-one-piece-training-swimsuit-by-norca-2850572.jpg?v=1788165694",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/merlot-tie-back-one-piece-training-swimsuit-by-norca-5172646.jpg?v=1788165694"
+   ],
+   "blurb": "Experience elite performance and timeless style with the Merlot Tie-Back One-Piece Training Swimsuit by Norca Crafted from chlorine-resistant, quick-drying fabric , the Merlot Tie-Back One-Piece Training Swimsuit by Norca withstands the toughest pool conditions while maintaining its shape, compression, and bold color. The customizable tie-back design offers a secure yet flexible fit, allowing full",
    "collections": [
     "fashion"
    ]
@@ -36181,7 +35708,7 @@
     "Shopify Collective"
    ],
    "price": "70.00",
-   "compare_at": "75.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Reef_Tie-Back_Swimsuit_by_Norca.png?v=1788165680",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Reef_Tie-Back_Swimsuit_by_Norca.png?v=1788165680",
@@ -36250,7 +35777,7 @@
     "Shopify Collective"
    ],
    "price": "65.00",
-   "compare_at": "75.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sunset_Open-Back_Performance_Training_Swimsuit_6.jpg?v=1788165680",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sunset_Open-Back_Performance_Training_Swimsuit_6.jpg?v=1788165680",
@@ -36273,7 +35800,7 @@
     "Shopify Collective"
    ],
    "price": "45.00",
-   "compare_at": "55.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Reef_Men_s_Jammers_by_Norca_4.png?v=1788165680",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Reef_Men_s_Jammers_by_Norca_4.png?v=1788165680",
@@ -36526,7 +36053,7 @@
     "Shopify Collective"
    ],
    "price": "45.00",
-   "compare_at": "55.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/indigo-stealthline-mens-training-jammer-by-norca-4401391.jpg?v=1788165680",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/indigo-stealthline-mens-training-jammer-by-norca-4401391.jpg?v=1788165680",
@@ -36710,7 +36237,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": null,
+   "compare_at": "88.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/58155FDD-AEDB-4342-A315-F47D701C1307.jpg?v=1788165653",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/58155FDD-AEDB-4342-A315-F47D701C1307.jpg?v=1788165653",
@@ -36802,7 +36329,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": null,
+   "compare_at": "64.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/E1D4D270-90C0-4D8A-BE30-7FE405A5A4F3.jpg?v=1788165650",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/E1D4D270-90C0-4D8A-BE30-7FE405A5A4F3.jpg?v=1788165650",
@@ -36862,29 +36389,6 @@
    ]
   },
   {
-   "handle": "cargo-pant",
-   "title": "Cargo Pant",
-   "type": "Pants",
-   "vendor": "bäre activewear",
-   "tags": [
-    "bare activewear",
-    "Shopify Collective"
-   ],
-   "price": "118.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/31C488A1-67DC-4958-9D5B-26D7EDC575B8.png?v=1788165648",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/31C488A1-67DC-4958-9D5B-26D7EDC575B8.png?v=1788165648",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/33D77FA2-68EF-42EB-8272-1CCE52DB18D6.jpg?v=1788165648",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2CFD915F-6096-4C80-A784-BD1283E32D64.jpg?v=1788165648",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/9F5E1308-5812-48FA-8DF2-011756D97FC2.jpg?v=1788165648"
-   ],
-   "blurb": "Introducing the Cargo Pant - perfect for those in search of superior comfort and style. With a wide leg design, these lightweight pants offer unrivaled comfort and an effortlessly chic look. Upgrade your wardrobe now.",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "ace-skirt",
    "title": "Ace Skirt",
    "type": "Dresses",
@@ -36894,7 +36398,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": null,
+   "compare_at": "86.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CE54930F-613F-4BC9-AA24-8E15059BAD45.jpg?v=1788165648",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CE54930F-613F-4BC9-AA24-8E15059BAD45.jpg?v=1788165648",
@@ -36963,7 +36467,7 @@
     "Shopify Collective"
    ],
    "price": "30.00",
-   "compare_at": null,
+   "compare_at": "58.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/97DA8C62-BE43-4744-898F-DC0EB16B7E2C.jpg?v=1788165645",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/97DA8C62-BE43-4744-898F-DC0EB16B7E2C.jpg?v=1788165645",
@@ -37009,7 +36513,7 @@
     "Shopify Collective"
    ],
    "price": "30.00",
-   "compare_at": null,
+   "compare_at": "68.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/5EA49E0E-30BE-41C8-9ABC-83A99E4F56CC.jpg?v=1788165643",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/5EA49E0E-30BE-41C8-9ABC-83A99E4F56CC.jpg?v=1788165643",
@@ -37078,7 +36582,7 @@
     "Shopify Collective"
    ],
    "price": "30.00",
-   "compare_at": null,
+   "compare_at": "56.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/A2DB8A45-CD33-4354-BCEA-2892B3E1FB1D.jpg?v=1788165644",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/A2DB8A45-CD33-4354-BCEA-2892B3E1FB1D.jpg?v=1788165644",
@@ -37138,29 +36642,6 @@
    ]
   },
   {
-   "handle": "downtown-pant",
-   "title": "Downtown Pant",
-   "type": "Pants",
-   "vendor": "bäre activewear",
-   "tags": [
-    "bare activewear",
-    "Shopify Collective"
-   ],
-   "price": "90.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/F0D8374A-D3DC-4C55-A43D-6BB37E0F211A.jpg?v=1788165643",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/F0D8374A-D3DC-4C55-A43D-6BB37E0F211A.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/81AD54E6-1B71-4B2D-8675-80D5FDCCFF33.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/62C2C839-6C4D-4EFD-A48D-0DDEF70BFC9E.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/5CD964FA-12CC-45CA-98A2-FAEB771304DA.jpg?v=1788165644"
-   ],
-   "blurb": "For work or play this mid rise pant is the perfect match. Complete with an adjustable drawstring waist you won't want to take these off! 4 way stretch 7/8 Length Fit true to size, take your normal size 87% Nylon 13% Spandex",
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "rodeo-skirt",
    "title": "Rodeo Skirt",
    "type": "Dresses",
@@ -37170,7 +36651,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": null,
+   "compare_at": "88.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/image_66dfe389-7e08-44d9-aec5-5e22f4d31648.jpg?v=1788165644",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/image_66dfe389-7e08-44d9-aec5-5e22f4d31648.jpg?v=1788165644",
@@ -37193,7 +36674,7 @@
     "Shopify Collective"
    ],
    "price": "99.00",
-   "compare_at": "120.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/054984BE-9F02-4F45-89A0-0E033CE87A2C.png?v=1788165644",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/054984BE-9F02-4F45-89A0-0E033CE87A2C.png?v=1788165644",
@@ -37205,6 +36686,27 @@
    "collections": [
     "fashion"
    ]
+  },
+  {
+   "handle": "1-4-zip-long-sleeve-m",
+   "title": "1/4 Zip Long Sleeve (M)",
+   "type": "Men's",
+   "vendor": "bäre activewear",
+   "tags": [
+    "bare activewear",
+    "Shopify Collective"
+   ],
+   "price": "39.00",
+   "compare_at": "78.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3D310A11-F36A-4DB5-9BBD-2D65B412CB5D.jpg?v=1788165643",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3D310A11-F36A-4DB5-9BBD-2D65B412CB5D.jpg?v=1788165643",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/50A39EF1-A45B-4B46-A43B-09877078ED63.jpg?v=1788165643",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/06C8587B-3F84-43E6-AB7C-64F656CFE35C.jpg?v=1788165643",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/63476A62-5C4D-4248-8674-E5752A301A2C.jpg?v=1788165643"
+   ],
+   "blurb": "This 1/4 zip long sleeve is your universal go-to, perfect for any occasion. Its light weight design ensures comfort and flexibility, making it ideal for transitioning from court to course. Experience versatility and style with this essential piece.",
+   "collections": []
   },
   {
    "handle": "cascade-anorak",
@@ -39201,29 +38703,6 @@
    ]
   },
   {
-   "handle": "zero-waste-solid-dish-soap-bar-lemon-vegan",
-   "title": "Zero-Waste Solid Dish Soap Bar | Lemon & Vegan",
-   "type": "",
-   "vendor": "Eco Haven",
-   "tags": [
-    "Eco Haven",
-    "Shopify Collective"
-   ],
-   "price": "13.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/DishBarSoapLemon.png?v=1788164367",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/DishBarSoapLemon.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Dish_Soap-4.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/DishSoapforKitchen.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BarSoapLemon.png?v=1788164366"
-   ],
-   "blurb": "Practical, effective, and plastic-free, this zero waste dish soap bar is designed to cut through grease and food residue while supporting an eco-conscious kitchen routine. Formulated with powerful plant-derived cleansing ingredients, it creates a rich, foamy lather that removes oils and buildup from dishes without leaving residue or overpowering scents. Weight: 150 grams Key Cleaning Benefits Effe",
-   "collections": [
-    "beauty-1"
-   ]
-  },
-  {
    "handle": "lavender-rosemary-conditioner-bar-smooth-strengthen",
    "title": "Lavender + Rosemary Conditioner Bar | Smooth & Strengthen",
    "type": "",
@@ -39742,29 +39221,6 @@
    "blurb": "Blade Length 215 mm Total Length 365 mm Steel Aogami (Blue #2) Handle Stabilized Birch Ferrule Stabilized Birch (G10 liner) Rockwell 61-63 Height Spine to heel 50 mm Width at Spine 2.8 mm Weight 189 grams Bevel Double (50/50) The Blacksmith Hatsukokoro brings in masters of smithing, sharpening, and handle making to ensure quality, and a high attention to detail on their knives, so you know that yo",
    "collections": [
     "kitchen-1"
-   ]
-  },
-  {
-   "handle": "slate-mid-century-modern-wide-dome-pendant-light-for-kitchen-island-dining-table",
-   "title": "SLATE Mid-Century Modern Wide Dome Pendant Light for Kitchen Island & Dining Table",
-   "type": "Pendant Light Fixtures",
-   "vendor": "LumoCrafts",
-   "tags": [
-    "LumoCrafts",
-    "Shopify Collective"
-   ],
-   "price": "399.97",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SlateImageApr23_2026_02_33_10PM.png?v=1788162907",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SlateImageApr23_2026_02_33_10PM.png?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10911_SLATE_BRICK_A.jpg?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10637_SLATE_BLACK_B1.jpg?v=1788162908",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10637_SLATE_BLACK_A.jpg?v=1788162908"
-   ],
-   "blurb": "A wide, sculptural pendant designed to define the space. The SLATE pendant features a low-profile dome shape that spreads light evenly and creates a strong visual presence. Its wide form makes it ideal for kitchen islands and dining tables where you want both function and a clean, modern statement. A central glass globe softens the light, reducing glare but still providing enough brightness for ev",
-   "collections": [
-    "trending-deals-1"
    ]
   },
   {
@@ -40493,31 +39949,6 @@
    ]
   },
   {
-   "handle": "monstera-deliciosa-swiss-cheese-plant-deliciosa",
-   "title": "Monstera Deliciosa - Swiss Cheese Plant Deliciosa",
-   "type": "Monstera",
-   "vendor": "Mygreenscape | Buy Plants Online",
-   "tags": [
-    "Mygreenscape | Buy Plants Online",
-    "Shopify Collective"
-   ],
-   "price": "12.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_small_1a694ecb-4889-47e3-a173-9afd007d137b.jpg?v=1788162526",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_small_1a694ecb-4889-47e3-a173-9afd007d137b.jpg?v=1788162526",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_Closeup.jpg?v=1788162526",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron.jpg?v=1788162526",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Monstera_Deliciosa_Philodendron_medium5.jpg?v=1788162526"
-   ],
-   "blurb": "Level: Easy / Classic Split Leaves ☀️ Bright Indirect 💧 Let Soil Dry 🌿 Split Fenestrated Leaves 🧗 Climbing Vine Monstera Deliciosa Monstera Deliciosa, also known as the Swiss Cheese Plant, is a tropical favorite with large, glossy leaves and the natural splits and perforations it's famous for. It's an easy, rewarding grower that turns any room into a mini indoor jungle. Why People Like Monstera",
-   "collections": [
-    "garden-outdoor",
-    "frontpage",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "bird-of-paradise",
    "title": "Bird of Paradise",
    "type": "Indoor Plants",
@@ -40526,7 +39957,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "45.00",
+   "price": "18.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BirdOfParadise_Small_8bea2b3a-723a-416e-9511-1a149b307a85.jpg?v=1788162525",
    "images": [
@@ -40617,30 +40048,6 @@
    ]
   },
   {
-   "handle": "bios-diatomaceous-earth-ultimate-pesticide",
-   "title": "Bios Diatomaceous Earth - Ultimate Pesticide 🦟",
-   "type": "Natural Fertilizer",
-   "vendor": "Mygreenscape | Buy Plants Online",
-   "tags": [
-    "Mygreenscape | Buy Plants Online",
-    "Shopify Collective"
-   ],
-   "price": "19.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BiosDiatomaceousEarth.jpg?v=1788162525",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BiosDiatomaceousEarth.jpg?v=1788162525",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BiosDiatomaceousEarth_powder.jpg?v=1788162526",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BiosDiatomaceousEarth_Back.jpg?v=1788162526"
-   ],
-   "blurb": "Bios Diatomaceous Earth is the natural bio pesticides from the fossils of small water creatures called diatoms. These fossils turn into a powder that effectively controls pests. This product is popular in Canada because it is effective and safe to use. How Does It Work? Diatomaceous earth works by physically harming pests: Sharp Edges: The powder has tiny sharp edges that slice through insects' ou",
-   "collections": [
-    "garden-outdoor",
-    "frontpage",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "bios-natural-plant-fertilizer",
    "title": "Bios Natural Plant Fertilizer",
    "type": "Natural Fertilizer",
@@ -40697,7 +40104,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "12.00",
+   "price": "29.95",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pothos_Golden_Small_ef5de61c-daaf-4769-9926-434541f5cd6e.jpg?v=1788162525",
    "images": [
