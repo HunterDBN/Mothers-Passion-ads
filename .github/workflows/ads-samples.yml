@@ -3,7 +3,7 @@ name: Render sample ads
 # Renders a batch of sample ads from the live catalog into ads/samples/ for review.
 on:
   push:
-    branches: [claude/project-thread-7spy7t]
+    branches: [main]
     paths: [templates/**, scripts/generate.mjs, ads/copy.json, assets/**, .github/workflows/ads-samples.yml]
   workflow_dispatch:
 

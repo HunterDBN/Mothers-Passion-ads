@@ -4,7 +4,7 @@ name: Site catalog snapshot
 # can rotate through every product and collection. Runs on demand and weekly.
 on:
   push:
-    branches: [claude/project-thread-7spy7t]
+    branches: [main]
     paths: [.github/workflows/site-catalog.yml, scripts/catalog.mjs]
   workflow_dispatch:
   schedule:

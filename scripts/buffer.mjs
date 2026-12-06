@@ -3,7 +3,8 @@
 //
 // Commands:
 //   node scripts/buffer.mjs discover            List the Buffer channels this token can post to.
-//   node scripts/buffer.mjs fill [days]         Queue 4 ads/day from today through N days ahead (default 14),
+//   node scripts/buffer.mjs check               Fail (exit 1) if any channel has fewer than MIN_QUEUED posts scheduled.
+//   node scripts/buffer.mjs fill [days]         Queue 5 ads/day from today through N days ahead (default 14),
 //                                               stopping at Buffer's queue limit. Safe to run repeatedly.
 //
 // Env:
@@ -18,7 +19,8 @@ import path from "node:path";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const TZ = "America/Vancouver";
 // Peak phone-use times (Vancouver local): morning scroll, lunch, after work, evening wind-down.
-const SLOTS = ["07:30", "12:15", "17:30", "20:30"];
+// 15:30 is school pickup / afternoon break, added Dec 2026 for 5 posts a day.
+const SLOTS = ["07:30", "12:15", "15:30", "17:30", "20:30"];
 
 const TOKEN = process.env.BUFFER_ACCESS_TOKEN || "";
 const DRY = process.env.DRY_RUN === "1";
@@ -279,8 +281,58 @@ async function fill(daysArg) {
   if (failures.length) { console.log(`${failures.length} failure(s).`); process.exitCode = 1; }
 }
 
+// Health check: ask Buffer how many posts are actually scheduled per channel and
+// fail loudly (non-zero exit, so the GitHub run goes red and emails) if any channel
+// is running low. Falls back to ads/state.json if the posts query is unavailable.
+async function check() {
+  const min = Number(process.env.MIN_QUEUED || 5);
+  const channels = (await listChannels()).filter((c) => SERVICES.includes(c.service));
+  if (channels.length < SERVICES.length) {
+    console.log(`::error::Only found ${channels.map((c) => c.service).join(",") || "no"} channel(s) in Buffer; expected ${SERVICES.join(",")}. Reconnect the missing channel in Buffer.`);
+    process.exitCode = 1;
+  }
+  const counts = {};
+  let source = "buffer";
+  try {
+    const data = await gql(`query { account { organizations { id } } }`);
+    for (const org of data.account.organizations || []) {
+      const d = await gql(
+        `query Q($input: PostsInput!) { posts(input: $input) { edges { node { id channelId dueAt } } } }`,
+        { input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
+      );
+      for (const e of d.posts?.edges || []) {
+        const c = counts[e.node.channelId] ||= { n: 0, last: null };
+        c.n += 1;
+        if (!c.last || e.node.dueAt > c.last) c.last = e.node.dueAt;
+      }
+    }
+  } catch (e) {
+    source = "state.json";
+    console.log(`::warning::Could not read scheduled posts from Buffer (${e.message.slice(0, 300)}). Using ads/state.json instead.`);
+    const st = loadState();
+    const now = Date.now();
+    for (const [k, rec] of Object.entries(st.slots)) {
+      const due = vancouverToUtc(k.slice(0, 10), k.slice(11));
+      if (due.getTime() <= now) continue;
+      for (const ch of channels) if ((rec.done || []).includes(ch.service)) {
+        const c = counts[ch.id] ||= { n: 0, last: null };
+        c.n += 1;
+        if (!c.last || due.toISOString() > c.last) c.last = due.toISOString();
+      }
+    }
+  }
+  for (const ch of channels) {
+    const c = counts[ch.id] || { n: 0, last: null };
+    const until = c.last ? new Date(c.last).toLocaleString("en-CA", { timeZone: TZ, dateStyle: "medium", timeStyle: "short" }) : "nothing";
+    const line = `${ch.service}:${ch.name.trim()} has ${c.n} post(s) scheduled, last one ${until} (${TZ}) [source: ${source}]`;
+    if (c.n < min) { console.log(`::error::LOW QUEUE ${line}. Need at least ${min}.`); process.exitCode = 1; }
+    else console.log(`OK ${line}`);
+  }
+}
+
 const [cmd, arg] = process.argv.slice(2);
 if (!TOKEN && !DRY) { console.error("BUFFER_ACCESS_TOKEN is not set"); process.exit(1); }
 if (cmd === "discover") await discover();
 else if (cmd === "fill" || cmd === "schedule-day") await fill(arg);
-else { console.error("usage: buffer.mjs discover | fill [days]"); process.exit(2); }
+else if (cmd === "check") await check();
+else { console.error("usage: buffer.mjs discover | fill [days] | check"); process.exit(2); }

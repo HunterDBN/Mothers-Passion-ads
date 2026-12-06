@@ -4,8 +4,6 @@ name: Buffer bootstrap (branch)
 # lists Buffer channels, and (when the commit message contains [schedule])
 # fills the Buffer queue as far ahead as Buffer allows, using images served from this branch.
 on:
-  push:
-    branches: [claude/project-thread-7spy7t]
   workflow_dispatch:
 
 permissions:
