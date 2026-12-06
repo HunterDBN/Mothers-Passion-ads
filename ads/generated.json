@@ -413,6 +413,236 @@
       "kind": "product",
       "ref": "unicorn-poop-bath-dust",
       "template": "arch"
+    },
+    {
+      "id": "g0046-car-candles-self-care",
+      "slot": "carousel",
+      "image": "gen/g0046-car-candles-self-care-1.jpg",
+      "images": [
+        "gen/g0046-car-candles-self-care-1.jpg",
+        "gen/g0046-car-candles-self-care-2.jpg",
+        "gen/g0046-car-candles-self-care-3.jpg",
+        "gen/g0046-car-candles-self-care-4.jpg",
+        "gen/g0046-car-candles-self-care-5.jpg",
+        "gen/g0046-car-candles-self-care-6.jpg"
+      ],
+      "caption": "Light a Candle. Take a Breath. 💗 Swipe through our picks, from $7.50 to $118.89 CAD:\n\n• Birthday Cake Bath Bomb: $7.50 CAD\n• Event Bulk Classic Taper Beeswax Candle: $118.89 CAD\n• Sand + Sol Bath Bomb: $7.50 CAD\n• Ribbed Ball Candle: $39.49 CAD\n\nShop them all at amotherspassion.ca/collections/candles-self-care",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "carousel",
+      "ref": "candles-self-care",
+      "template": "carousel"
+    },
+    {
+      "id": "g0047-car-dogs-cats",
+      "slot": "carousel",
+      "image": "gen/g0047-car-dogs-cats-1.jpg",
+      "images": [
+        "gen/g0047-car-dogs-cats-1.jpg",
+        "gen/g0047-car-dogs-cats-2.jpg",
+        "gen/g0047-car-dogs-cats-3.jpg",
+        "gen/g0047-car-dogs-cats-4.jpg",
+        "gen/g0047-car-dogs-cats-5.jpg",
+        "gen/g0047-car-dogs-cats-6.jpg"
+      ],
+      "caption": "For the Fur Babies You Love 💗 Swipe through our picks, from $9.99 to $219.99 CAD:\n\n• Felt Carpet Replacement Post with Screw: $19.99 CAD\n• Wall Mounted Scratchable Cat Hammock: $69.99 CAD\n• Noba Scoop Premium Cat Litter Scoop: $9.99 CAD\n• Teepee Hideout: $219.99 CAD\n\nShop them all at amotherspassion.ca/collections/dogs-cats",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "carousel",
+      "ref": "dogs-cats",
+      "template": "carousel"
+    },
+    {
+      "id": "g0048-car-fur-baby-fits",
+      "slot": "carousel",
+      "image": "gen/g0048-car-fur-baby-fits-1.jpg",
+      "images": [
+        "gen/g0048-car-fur-baby-fits-1.jpg",
+        "gen/g0048-car-fur-baby-fits-2.jpg",
+        "gen/g0048-car-fur-baby-fits-3.jpg",
+        "gen/g0048-car-fur-baby-fits-4.jpg",
+        "gen/g0048-car-fur-baby-fits-5.jpg",
+        "gen/g0048-car-fur-baby-fits-6.jpg"
+      ],
+      "caption": "Dressed Up & Adorable 💗 Swipe through our picks, from $29.00 to $55.00 CAD:\n\n• Easter Egg Dress: $32.00 CAD\n• Lavender Dream Dress: $52.00 CAD\n• Saint Patrick’s Day Collar: $29.00 CAD\n• Cindirella Dress & Hat Set: $55.00 CAD\n\nShop them all at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "carousel",
+      "ref": "fur-baby-fits",
+      "template": "carousel"
+    },
+    {
+      "id": "g0049-car-garden-outdoor",
+      "slot": "carousel",
+      "image": "gen/g0049-car-garden-outdoor-1.jpg",
+      "images": [
+        "gen/g0049-car-garden-outdoor-1.jpg",
+        "gen/g0049-car-garden-outdoor-2.jpg",
+        "gen/g0049-car-garden-outdoor-3.jpg",
+        "gen/g0049-car-garden-outdoor-4.jpg",
+        "gen/g0049-car-garden-outdoor-5.jpg",
+        "gen/g0049-car-garden-outdoor-6.jpg"
+      ],
+      "caption": "Grow Something Beautiful 💗 Swipe through our picks, from $12.00 to $275.00 CAD:\n\n• Coffee Plant: $12.00 CAD\n• 17\" Tall Garden Bed Kit 9 in 1: $275.00 CAD\n• Dracaena Reflexa 'Song of India' Indoor Plant: $30.00 CAD\n• 17\" Tall Round Garden Bed Kit: $169.00 CAD\n\nShop them all at amotherspassion.ca/collections/garden-outdoor",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "carousel",
+      "ref": "garden-outdoor",
+      "template": "carousel"
+    },
+    {
+      "id": "g0050-car-frontpage",
+      "slot": "carousel",
+      "image": "gen/g0050-car-frontpage-1.jpg",
+      "images": [
+        "gen/g0050-car-frontpage-1.jpg",
+        "gen/g0050-car-frontpage-2.jpg",
+        "gen/g0050-car-frontpage-3.jpg",
+        "gen/g0050-car-frontpage-4.jpg",
+        "gen/g0050-car-frontpage-5.jpg",
+        "gen/g0050-car-frontpage-6.jpg"
+      ],
+      "caption": "A Healthier, Greener Home 💗 Swipe through our picks, from $12.00 to $55.00 CAD:\n\n• Coffee Plant: $12.00 CAD\n• Citrus Calamondin Orange: $55.00 CAD\n• Bios Herbal Soap: $29.95 CAD\n• Begonia Maculata: $40.00 CAD\n\nShop them all at amotherspassion.ca/collections/frontpage",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "carousel",
+      "ref": "frontpage",
+      "template": "carousel"
+    },
+    {
+      "id": "g0051-car-herbs",
+      "slot": "carousel",
+      "image": "gen/g0051-car-herbs-1.jpg",
+      "images": [
+        "gen/g0051-car-herbs-1.jpg",
+        "gen/g0051-car-herbs-2.jpg",
+        "gen/g0051-car-herbs-3.jpg",
+        "gen/g0051-car-herbs-4.jpg",
+        "gen/g0051-car-herbs-5.jpg",
+        "gen/g0051-car-herbs-6.jpg"
+      ],
+      "caption": "Herbs, Teas & Oils for Calm 💗 Swipe through our picks, from $4.99 to $249.99 CAD:\n\n• Sage Crown Herbal Tea: $4.99 CAD\n• Premium Matcha JAS-Certified Organic Japanese: $39.99 CAD\n• Sultan Herbal Tea Cubes: $14.99 CAD\n• Extra Virgin Olive Oil: $249.99 CAD\n\nShop them all at amotherspassion.ca/collections/herbs",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "carousel",
+      "ref": "herbs",
+      "template": "carousel"
+    },
+    {
+      "id": "g0052-car-home-outdoor",
+      "slot": "carousel",
+      "image": "gen/g0052-car-home-outdoor-1.jpg",
+      "images": [
+        "gen/g0052-car-home-outdoor-1.jpg",
+        "gen/g0052-car-home-outdoor-2.jpg",
+        "gen/g0052-car-home-outdoor-3.jpg",
+        "gen/g0052-car-home-outdoor-4.jpg",
+        "gen/g0052-car-home-outdoor-5.jpg",
+        "gen/g0052-car-home-outdoor-6.jpg"
+      ],
+      "caption": "Make Home Your Happy Place 💗 Swipe through our picks, from $299.00 to $1,399.00 CAD:\n\n• Modern 2-Panel Folding Adirondack Chair: $299.00 CAD\n• Regatta Umbrella<br> 200 cm square<br> UPF50+: $1,399.00 CAD\n• Jardin 'Italian' Umbrella<br> 210 cm: $799.00 CAD\n• Fred's Armchair: $419.00 CAD\n\nShop them all at amotherspassion.ca/collections/home-outdoor",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "carousel",
+      "ref": "home-outdoor",
+      "template": "carousel"
+    },
+    {
+      "id": "g0053-car-home-furniture-bed-light",
+      "slot": "carousel",
+      "image": "gen/g0053-car-home-furniture-bed-light-1.jpg",
+      "images": [
+        "gen/g0053-car-home-furniture-bed-light-1.jpg",
+        "gen/g0053-car-home-furniture-bed-light-2.jpg",
+        "gen/g0053-car-home-furniture-bed-light-3.jpg",
+        "gen/g0053-car-home-furniture-bed-light-4.jpg",
+        "gen/g0053-car-home-furniture-bed-light-5.jpg",
+        "gen/g0053-car-home-furniture-bed-light-6.jpg"
+      ],
+      "caption": "Cozy Spaces, Calm Minds 💗 Swipe through our picks, from $19.99 to $219.99 CAD:\n\n• Felt Carpet Replacement Post with Screw: $19.99 CAD\n• Wall Mounted Scratchable Cat Hammock: $69.99 CAD\n• Fique Rope Replacement Post with screw: $28.99 CAD\n• Teepee Hideout: $219.99 CAD\n\nShop them all at amotherspassion.ca/collections/home-furniture-bed-light",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "carousel",
+      "ref": "home-furniture-bed-light",
+      "template": "carousel"
+    },
+    {
+      "id": "g0054-car-jewelry-1",
+      "slot": "carousel",
+      "image": "gen/g0054-car-jewelry-1-1.jpg",
+      "images": [
+        "gen/g0054-car-jewelry-1-1.jpg",
+        "gen/g0054-car-jewelry-1-2.jpg",
+        "gen/g0054-car-jewelry-1-3.jpg",
+        "gen/g0054-car-jewelry-1-4.jpg",
+        "gen/g0054-car-jewelry-1-5.jpg",
+        "gen/g0054-car-jewelry-1-6.jpg"
+      ],
+      "caption": "Little Treasures, Just for You 💗 Swipe through our picks, from $35.00 to $45.00 CAD:\n\n• Ocina: $38.00 CAD\n• Spira: $45.00 CAD\n• La Nocerra Or: $35.00 CAD\n• Spiro: $45.00 CAD\n\nShop them all at amotherspassion.ca/collections/jewelry-1",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "carousel",
+      "ref": "jewelry-1",
+      "template": "carousel"
+    },
+    {
+      "id": "g0055-car-kitchen-1",
+      "slot": "carousel",
+      "image": "gen/g0055-car-kitchen-1-1.jpg",
+      "images": [
+        "gen/g0055-car-kitchen-1-1.jpg",
+        "gen/g0055-car-kitchen-1-2.jpg",
+        "gen/g0055-car-kitchen-1-3.jpg",
+        "gen/g0055-car-kitchen-1-4.jpg",
+        "gen/g0055-car-kitchen-1-5.jpg",
+        "gen/g0055-car-kitchen-1-6.jpg"
+      ],
+      "caption": "The Heart of the Home 💗 Swipe through our picks, from $69.99 to $189.95 CAD:\n\n• Classic Medium Wood Reversible Cutting Board: $89.95 CAD\n• Classic Large Wood Reversible Cutting Board: $149.95 CAD\n• Mizu Cutting Board: $69.99 CAD\n• Classic Extra-Large Wood Reversible Cutting: $189.95 CAD\n\nShop them all at amotherspassion.ca/collections/kitchen-1",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "carousel",
+      "ref": "kitchen-1",
+      "template": "carousel"
+    },
+    {
+      "id": "g0056-info-wolfmode-77-oversized-tee-war-black",
+      "slot": "info",
+      "image": "gen/g0056-info-wolfmode-77-oversized-tee-war-black.jpg",
+      "caption": "Why We Love WOLFMODE_77 Oversized TEE 🌿\n\n1. Product category: men's oversized gym tee and pump-cover tee.\n2. Material and build: premium cotton-elastane blend, based on the existing product description.\n3. Fit and closure: structured oversized drape with subtle stretch.\n\n$39.99 CAD at amotherspassion.ca/products/wolfmode_77-oversized-tee-war-black",
+      "tags": "#FitMom #Activewear",
+      "kind": "info",
+      "ref": "wolfmode_77-oversized-tee-war-black",
+      "template": "info"
+    },
+    {
+      "id": "g0057-info-orange-creamsicle-bubble-bath",
+      "slot": "info",
+      "image": "gen/g0057-info-orange-creamsicle-bubble-bath.jpg",
+      "caption": "How to Use Orange Creamsicle Bubble Bath 🌿\n\n1. Pour one - two capfuls directly under warm running water, and watch as the foam and bubbles pile up.\n2. Sit back, relax, and soak it all in!\n3. Our gentle bubble bath formula is perfect for bath time fun.\n\n$15.00 CAD at amotherspassion.ca/products/orange-creamsicle-bubble-bath",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "info",
+      "ref": "orange-creamsicle-bubble-bath",
+      "template": "info"
+    },
+    {
+      "id": "g0058-tip-candles-self-care",
+      "slot": "info",
+      "image": "gen/g0058-tip-candles-self-care.jpg",
+      "caption": "Candle Care 101 💡\n\n1. On the first burn, let the top melt all the way to the edges.\n2. Trim the wick to about 1/4 inch before each light.\n3. Burn no more than 3 to 4 hours at a time.\n\nFind candles & self care favourites at amotherspassion.ca/collections/candles-self-care",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "tip",
+      "ref": "candles-self-care",
+      "template": "info"
+    },
+    {
+      "id": "g0059-info-chamomile-herbal-tea-rayhana",
+      "slot": "info",
+      "image": "gen/g0059-info-chamomile-herbal-tea-rayhana.jpg",
+      "caption": "How to Use Chamomile Herbal Tea Rayhana 🌿\n\n1. Steep 1 tablespoon of tea in hot water (90°C) for 5–7 minutes.\n2. Enjoy warm.\n\n$7.99 CAD at amotherspassion.ca/products/chamomile-herbal-tea-rayhana",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "info",
+      "ref": "chamomile-herbal-tea-rayhana",
+      "template": "info"
+    },
+    {
+      "id": "g0060-info-17-tall-garden-bed-kit-9-in-1",
+      "slot": "info",
+      "image": "gen/g0060-info-17-tall-garden-bed-kit-9-in-1.jpg",
+      "caption": "Why We Love 17\" Tall Garden Bed Kit 9 in 1 🌿\n\n1. 1 kit = 9 different customizable garden bed configurations\n2. 30-minute, easy-to-assemble raised garden bed\n3. High durability and weather-resistant garden beds\n\n$275.00 CAD at amotherspassion.ca/products/17-tall-garden-bed-kit-9-in-1",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "info",
+      "ref": "17-tall-garden-bed-kit-9-in-1",
+      "template": "info"
     }
   ]
 }

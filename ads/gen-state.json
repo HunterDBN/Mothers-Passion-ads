@@ -1,6 +1,6 @@
 {
-  "count": 46,
-  "col_i": 35,
+  "count": 61,
+  "col_i": 5,
   "cat_i": 11,
   "used": [
     "birthday-cake-bath-bomb",
@@ -34,7 +34,77 @@
     "embers-sauna-blanket",
     "digital-product-1",
     "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
-    "unicorn-poop-bath-dust"
+    "unicorn-poop-bath-dust",
+    "wolfmode_77-oversized-tee-war-black",
+    "orange-creamsicle-bubble-bath",
+    "chamomile-herbal-tea-rayhana",
+    "17-tall-garden-bed-kit-9-in-1"
   ],
-  "prod_n": 35
+  "prod_n": 75,
+  "car_i": 10,
+  "car_used": {
+    "candles-self-care": [
+      "birthday-cake-bath-bomb",
+      "event-bulk-classic-taper-beeswax-candle",
+      "sand-sol-bath-bomb",
+      "ribbed-ball-candle-trendy-handmade-decoration"
+    ],
+    "dogs-cats": [
+      "felt-carpet-replacement-post-with-screw-15-inch",
+      "wall-mounted-scratchable-cat-hammock",
+      "noba-scoop-premium-cat-litter-scoop",
+      "teepee-hideout-deluxe-2-level-cat-tree"
+    ],
+    "fur-baby-fits": [
+      "easter-egg-dress-festive-luxury-dog-dress",
+      "lavender-dream-dress-luxury-dog-dress",
+      "saint-patrick-s-day-collar-festive-luxury-dog-collar",
+      "cindirella-dress-hat-set-luxury-fantasy-dog-outfit"
+    ],
+    "garden-outdoor": [
+      "coffee-plant",
+      "17-tall-garden-bed-kit-9-in-1",
+      "dracaena-reflexa-song-of-india-indoor-plant",
+      "17-tall-round-garden-bed-kit"
+    ],
+    "frontpage": [
+      "coffee-plant",
+      "citrus-calamondin-orange",
+      "bios-herbal-soap",
+      "begonia-maculata"
+    ],
+    "herbs": [
+      "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
+      "premium-matcha-jas-certified-organic-japanese-green-tea-powder",
+      "sultan-herbal-tea-cubes",
+      "extra-virgin-olive-oil-15000ml"
+    ],
+    "home-outdoor": [
+      "modern-2-panel-folding-adirondack-chair",
+      "regatta-umbrella-br-200-cm-square-br-upf50",
+      "jardin-italian-umbrella-br-210-cm-diameter-br-upf50",
+      "freds-armchair"
+    ],
+    "home-furniture-bed-light": [
+      "felt-carpet-replacement-post-with-screw-15-inch",
+      "wall-mounted-scratchable-cat-hammock",
+      "fique-rope-replacement-post-with-screw-15-inch",
+      "teepee-hideout-deluxe-2-level-cat-tree"
+    ],
+    "jewelry-1": [
+      "ocina",
+      "spira",
+      "la-nocerra-or",
+      "spiro"
+    ],
+    "kitchen-1": [
+      "classic-medium-wood-reversible-cutting-board",
+      "classic-large-wood-reversible-cutting-board",
+      "mizu-cutting-board",
+      "classic-extra-large-wood-reversible-cutting-board"
+    ]
+  },
+  "info_n": 5,
+  "tier": "high",
+  "tip_i": 1
 }
