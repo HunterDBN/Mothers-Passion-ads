@@ -182,7 +182,8 @@ function infoFrom(p, strict = true) {
     const steps = sentences(howto.split(/\b(?:Ingredients|Warnings?|Caution|Storage)\s*:/i)[0]).filter((x) => x.length > 8 && x.length < 160).slice(0, 3);
     if (steps.length >= 2) return { eyebrow: "HOW TO USE", lead: "How to Use", steps };
   }
-  const pts = (p.points || []).map(noEmoji).filter((x) => x.length >= 12);
+  // Skip spec-sheet style bullets ("Material: ...", "Product category: ...").
+  const pts = (p.points || []).map(noEmoji).filter((x) => x.length >= 12 && !/^[^:]{2,30}:\s/.test(x));
   if (pts.length >= 3) return { eyebrow: "WHY WE LOVE IT", lead: "Why We Love", steps: pts.slice(0, 3) };
   if (strict) return null;
   const s = sentences(p.blurb.split(/\b(?:Ingredients|Usage Instructions|Specifications?|Features?|Size|Dimensions|Level)\s*:/i)[0]).filter((x) => x.length > 25 && x.length < 160);
@@ -210,7 +211,9 @@ function planInfo(c, copy, st) {
       tags: cc.tags,
     };
   }
-  const inCols = (p) => INFO_COLS.some((h) => p.collections.includes(h));
+  // Educational posts are about health, self-care and home products, not clothing.
+  const APPAREL = /\b(tee|t-shirt|shirt|hoodie|shorts|leggings|pants|dress|jacket|sweater|cardigan|bra|joggers|skirt|blouse|coat|socks)\b/i;
+  const inCols = (p) => INFO_COLS.some((h) => p.collections.includes(h)) && !APPAREL.test(p.title) && !APPAREL.test(p.type || "");
   // Prefer products whose own description has usage steps or bullet points.
   const strictOk = c.cols.some((col) => c.byCol[col.handle].some((p) => inCols(p) && infoFrom(p)));
   const { product, col } = nextProduct(c, st, st.tier, (p) => inCols(p) && infoFrom(p, strictOk ? true : false));

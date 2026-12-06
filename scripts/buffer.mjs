@@ -214,6 +214,7 @@ async function fill(daysArg) {
   const genPath = path.join(ROOT, "ads/generated.json");
   const generated = fs.existsSync(genPath) ? readJson("ads/generated.json").ads : [];
   const ads = [...generated, ...legacy];
+  const skip = new Set(fs.existsSync(path.join(ROOT, "ads/skip.json")) ? readJson("ads/skip.json") : []);
   const state = loadState();
   // Per-kind position in generated.json (older state had one gen_next counter for singles only).
   const nextKind = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
@@ -271,7 +272,8 @@ async function fill(daysArg) {
         let picked = null;
         for (const kind of [SLOT_KIND[slot] || "single", "single"]) {
           const list = generated.filter((a) => (a.slot || "single") === kind);
-          const gi = nextKind[kind] || 0;
+          let gi = nextKind[kind] || 0;
+          while (gi < list.length && skip.has(list[gi].id)) gi += 1; // ads pulled by hand (ads/skip.json)
           if (gi < list.length) { picked = list[gi]; nextKind[kind] = gi + 1; break; }
         }
         state.gen_next_by_kind = nextKind;
