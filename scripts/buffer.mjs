@@ -296,14 +296,19 @@ async function check() {
   try {
     const data = await gql(`query { account { organizations { id } } }`);
     for (const org of data.account.organizations || []) {
-      const d = await gql(
-        `query Q($input: PostsInput!) { posts(input: $input) { edges { node { id channelId dueAt } } } }`,
-        { input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
-      );
-      for (const e of d.posts?.edges || []) {
-        const c = counts[e.node.channelId] ||= { n: 0, last: null };
-        c.n += 1;
-        if (!c.last || e.node.dueAt > c.last) c.last = e.node.dueAt;
+      let after = null;
+      for (let page = 0; page < 20; page++) {
+        const d = await gql(
+          `query Q($input: PostsInput!, $first: Int, $after: String) { posts(input: $input, first: $first, after: $after) { edges { node { id channelId dueAt } } pageInfo { hasNextPage endCursor } } }`,
+          { first: 50, after, input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
+        );
+        for (const e of d.posts?.edges || []) {
+          const c = counts[e.node.channelId] ||= { n: 0, last: null };
+          c.n += 1;
+          if (!c.last || e.node.dueAt > c.last) c.last = e.node.dueAt;
+        }
+        if (!d.posts?.pageInfo?.hasNextPage) break;
+        after = d.posts.pageInfo.endCursor;
       }
     }
   } catch (e) {
