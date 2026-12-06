@@ -80,6 +80,13 @@
     },
     "2026-12-08 12:15": {
       "ad": "g0046-car-candles-self-care",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-08 15:30": {
+      "ad": "g0056-info-wolfmode-77-oversized-tee-war-black",
       "done": []
     }
   },
@@ -87,6 +94,6 @@
   "gen_next_by_kind": {
     "single": 22,
     "carousel": 1,
-    "info": 0
+    "info": 1
   }
 }
