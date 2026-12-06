@@ -1,6 +1,6 @@
 name: Buffer daily ads
 
-# Every 2 hours, top up the Buffer queue for Facebook and TikTok: 5 posts a day at
+# Every ~2 hours (self-chaining, with cron as a second trigger), top up the Buffer queue for Facebook and TikTok: 5 posts a day at
 # 7:30 AM, 12:15 PM, 3:30 PM, 5:30 PM and 8:30 PM Vancouver time, as many days ahead as
 # Buffer's queue limit allows (free plan: 10 per channel, about 2 days). As each post
 # goes out a slot frees up and the next run refills it. The last step checks Buffer
@@ -21,14 +21,14 @@ on:
 
 permissions:
   contents: write
-
-concurrency:
-  group: buffer-daily
-  cancel-in-progress: false
+  actions: write # lets the "next" job start the following run
 
 jobs:
   schedule:
     runs-on: ubuntu-latest
+    concurrency:
+      group: buffer-daily
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -63,3 +63,29 @@ jobs:
         env:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
         run: node scripts/buffer.mjs check
+
+  # Self-chaining timer. GitHub's cron above is best-effort and on Dec 6 2026 it did not
+  # fire at all for 7+ hours, so every run waits ~110 minutes and then starts the next
+  # run itself (workflow_dispatch from GITHUB_TOKEN is allowed to trigger workflows).
+  # The shared concurrency group with cancel-in-progress keeps exactly one chain alive:
+  # a newer run (cron, manual or chained) cancels the older waiting one.
+  next:
+    needs: schedule
+    if: always() && github.event.inputs.dry_run != '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    concurrency:
+      group: buffer-chain
+      cancel-in-progress: true
+    steps:
+      - name: Wait until the next top-up
+        run: sleep 6600
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4; do
+            gh api -X POST repos/${{ github.repository }}/actions/workflows/buffer-daily.yml/dispatches -f ref=main && exit 0
+            sleep $((i * 20))
+          done
+          exit 1
