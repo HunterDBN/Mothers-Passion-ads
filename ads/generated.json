@@ -314,6 +314,105 @@
       "kind": "category",
       "ref": "home-furniture-bed-light",
       "template": "cat"
+    },
+    {
+      "id": "g0035-modern-2-panel-folding-adirondack-chair",
+      "image": "gen/g0035-modern-2-panel-folding-adirondack-chair.jpg",
+      "caption": "Modern 2-Panel Folding Adirondack Chair ✨\n\nMade for slow evenings together.\n\nOn sale: $299.00 CAD (was $381.00 CAD)\n\nShop now at amotherspassion.ca/products/modern-2-panel-folding-adirondack-chair",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "product",
+      "ref": "modern-2-panel-folding-adirondack-chair",
+      "template": "sale"
+    },
+    {
+      "id": "g0036-noba-modern-plywood-3-level-cat-tree",
+      "image": "gen/g0036-noba-modern-plywood-3-level-cat-tree.jpg",
+      "caption": "Noba Modern Plywood 3-Level Cat Tree ✨\n\nFor a home that feels like a hug.\n\n$229.99 CAD\n\nShop now at amotherspassion.ca/products/noba-modern-plywood-3-level-cat-tree",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "product",
+      "ref": "noba-modern-plywood-3-level-cat-tree",
+      "template": "frame"
+    },
+    {
+      "id": "g0037-la-nocerra-or",
+      "image": "gen/g0037-la-nocerra-or.jpg",
+      "caption": "La Nocerra Or ✨\n\nA little sparkle for every day.\n\n$35.00 CAD\n\nShop now at amotherspassion.ca/products/la-nocerra-or",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "product",
+      "ref": "la-nocerra-or",
+      "template": "arch"
+    },
+    {
+      "id": "g0038-cat-jewelry-1",
+      "image": "gen/g0038-cat-jewelry-1.jpg",
+      "caption": "Little Treasures, Just for You 💗\n\nDelicate pieces for everyday elegance, or the perfect gift.\n\nShop Jewelry at amotherspassion.ca/collections/jewelry-1",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "category",
+      "ref": "jewelry-1",
+      "template": "cat"
+    },
+    {
+      "id": "g0039-classic-large-wood-reversible-cutting-bo",
+      "image": "gen/g0039-classic-large-wood-reversible-cutting-bo.jpg",
+      "caption": "Classic Large Wood Reversible Cutting Board ✨\n\nBeautiful pieces for the heart of your home.\n\n$149.95 CAD\n\nShop now at amotherspassion.ca/products/classic-large-wood-reversible-cutting-board",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "product",
+      "ref": "classic-large-wood-reversible-cutting-board",
+      "template": "frame"
+    },
+    {
+      "id": "g0040-royal-robbins-mens-classic-billy-goat-sh",
+      "image": "gen/g0040-royal-robbins-mens-classic-billy-goat-sh.jpg",
+      "caption": "Royal Robbins Men's Classic Billy Goat Shorts ✨\n\nQuality basics for the guys in your life.\n\n$74.99 CAD\n\nShop now at amotherspassion.ca/products/royal-robbins-mens-classic-billy-goat-shorts-size-30",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "product",
+      "ref": "royal-robbins-mens-classic-billy-goat-shorts-size-30",
+      "template": "arch"
+    },
+    {
+      "id": "g0041-embers-sauna-blanket",
+      "image": "gen/g0041-embers-sauna-blanket.jpg",
+      "caption": "Embers Sauna Blanket ✨\n\nSpa-level self-care, right at home.\n\nOn sale: $595.00 CAD (was $699.00 CAD)\n\nShop now at amotherspassion.ca/products/embers-sauna-blanket",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "product",
+      "ref": "embers-sauna-blanket",
+      "template": "sale"
+    },
+    {
+      "id": "g0042-cat-kitchen-1",
+      "image": "gen/g0042-cat-kitchen-1.jpg",
+      "caption": "The Heart of the Home 💗\n\nBeautiful, natural kitchen pieces made to last.\n\nShop Kitchen at amotherspassion.ca/collections/kitchen-1",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "category",
+      "ref": "kitchen-1",
+      "template": "cat"
+    },
+    {
+      "id": "g0043-digital-product-1",
+      "image": "gen/g0043-digital-product-1.jpg",
+      "caption": "From Chaos to Sales Success ✨\n\nGrow your skills at your own pace.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/digital-product-1",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "product",
+      "ref": "digital-product-1",
+      "template": "arch"
+    },
+    {
+      "id": "g0044-blisspod-vienna-far-infrared-sauna-canad",
+      "image": "gen/g0044-blisspod-vienna-far-infrared-sauna-canad.jpg",
+      "caption": "Blisspod Vienna ✨\n\nSmart tools for recovery and calm.\n\n$1,999.00 CAD\n\nShop now at amotherspassion.ca/products/blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "product",
+      "ref": "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
+      "template": "frame"
+    },
+    {
+      "id": "g0045-unicorn-poop-bath-dust",
+      "image": "gen/g0045-unicorn-poop-bath-dust.jpg",
+      "caption": "Unicorn Poop Bath Dust ✨\n\nOne of our most-loved finds right now.\n\n$13.00 CAD\n\nShop now at amotherspassion.ca/products/unicorn-poop-bath-dust",
+      "tags": "#TrendingNow #Deals",
+      "kind": "product",
+      "ref": "unicorn-poop-bath-dust",
+      "template": "arch"
     }
   ]
 }
