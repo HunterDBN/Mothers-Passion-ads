@@ -1,0 +1,418 @@
+{
+  "ads": [
+    {
+      "id": "g0000-birthday-cake-bath-bomb",
+      "image": "gen/g0000-birthday-cake-bath-bomb.jpg",
+      "caption": "Birthday Cake Bath Bomb ✨\n\nA little everyday glow, just for you.\n\n$7.50 CAD\n\nShop now at amotherspassion.ca/products/birthday-cake-bath-bomb",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "product",
+      "ref": "birthday-cake-bath-bomb",
+      "template": "arch"
+    },
+    {
+      "id": "g0001-solstice-bath-bomb",
+      "image": "gen/g0001-solstice-bath-bomb.jpg",
+      "caption": "Solstice Bath Bomb ✨\n\nSlow down, light a candle, take a breath.\n\n$7.50 CAD\n\nShop now at amotherspassion.ca/products/solstice-bath-bomb",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "product",
+      "ref": "solstice-bath-bomb",
+      "template": "frame"
+    },
+    {
+      "id": "g0002-cat-beauty-1",
+      "image": "gen/g0002-cat-beauty-1.jpg",
+      "caption": "Beauty That Feels Like Self-Care 💗\n\nClean, gentle beauty for your everyday glow.\n\nShop Beauty at amotherspassion.ca/collections/beauty-1",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "category",
+      "ref": "beauty-1",
+      "template": "cat"
+    },
+    {
+      "id": "g0003-teepee-hideout-deluxe-2-level-cat-tree",
+      "image": "gen/g0003-teepee-hideout-deluxe-2-level-cat-tree.jpg",
+      "caption": "Teepee Hideout ✨\n\nBecause the fur babies are family too.\n\n$219.99 CAD\n\nShop now at amotherspassion.ca/products/teepee-hideout-deluxe-2-level-cat-tree",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "product",
+      "ref": "teepee-hideout-deluxe-2-level-cat-tree",
+      "template": "arch"
+    },
+    {
+      "id": "g0004-lavender-dream-dress-luxury-dog-dress",
+      "image": "gen/g0004-lavender-dream-dress-luxury-dog-dress.jpg",
+      "caption": "Lavender Dream Dress ✨\n\nThe cutest outfits for your fur baby.\n\nOn sale: $52.00 CAD (was $70.00 CAD)\n\nShop now at amotherspassion.ca/products/lavender-dream-dress-luxury-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "product",
+      "ref": "lavender-dream-dress-luxury-dog-dress",
+      "template": "sale"
+    },
+    {
+      "id": "g0005-coffee-plant",
+      "image": "gen/g0005-coffee-plant.jpg",
+      "caption": "Coffee Plant ✨\n\nBring a little green into your days.\n\n$12.00 CAD\n\nShop now at amotherspassion.ca/products/coffee-plant",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "product",
+      "ref": "coffee-plant",
+      "template": "arch"
+    },
+    {
+      "id": "g0006-cat-candles-self-care",
+      "image": "gen/g0006-cat-candles-self-care.jpg",
+      "caption": "Light a Candle. Take a Breath. 💗\n\nCandles, soaks and rituals that help you slow down.\n\nShop Candles & Self Care at amotherspassion.ca/collections/candles-self-care",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "category",
+      "ref": "candles-self-care",
+      "template": "cat"
+    },
+    {
+      "id": "g0007-bios-herbal-soap",
+      "image": "gen/g0007-bios-herbal-soap.jpg",
+      "caption": "Bios Herbal Soap ✨\n\nNatural, low-tox living for your family.\n\n$29.95 CAD\n\nShop now at amotherspassion.ca/products/bios-herbal-soap",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "product",
+      "ref": "bios-herbal-soap",
+      "template": "frame"
+    },
+    {
+      "id": "g0008-sage-crown-herbal-tea-whole-flower-heads",
+      "image": "gen/g0008-sage-crown-herbal-tea-whole-flower-heads.jpg",
+      "caption": "Sage Crown Herbal Tea ✨\n\nSteep, sip and slow down.\n\n$4.99 CAD\n\nShop now at amotherspassion.ca/products/sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "product",
+      "ref": "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
+      "template": "arch"
+    },
+    {
+      "id": "g0009-trillium-ottoman-with-sunbrella-cushion",
+      "image": "gen/g0009-trillium-ottoman-with-sunbrella-cushion.jpg",
+      "caption": "Trillium Ottoman with Sunbrella® Cushion ✨\n\nMade for slow evenings together.\n\n$1,140.00 CAD\n\nShop now at amotherspassion.ca/products/trillium-ottoman-with-sunbrella®-cushion",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "product",
+      "ref": "trillium-ottoman-with-sunbrella®-cushion",
+      "template": "frame"
+    },
+    {
+      "id": "g0010-cat-dogs-cats",
+      "image": "gen/g0010-cat-dogs-cats.jpg",
+      "caption": "For the Fur Babies You Love 💗\n\nCat trees, beds and cozy hideouts for every member of the family.\n\nShop Dogs & Cats at amotherspassion.ca/collections/dogs-cats",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "category",
+      "ref": "dogs-cats",
+      "template": "cat"
+    },
+    {
+      "id": "g0011-the-noba-cottage-scratchable-cat-house",
+      "image": "gen/g0011-the-noba-cottage-scratchable-cat-house.jpg",
+      "caption": "The Noba Cottage Scratchable Cat House ✨\n\nFor a home that feels like a hug.\n\n$149.99 CAD\n\nShop now at amotherspassion.ca/products/the-noba-cottage-scratchable-cat-house",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "product",
+      "ref": "the-noba-cottage-scratchable-cat-house",
+      "template": "arch"
+    },
+    {
+      "id": "g0012-ocina",
+      "image": "gen/g0012-ocina.jpg",
+      "caption": "Ocina ✨\n\nA little sparkle for every day.\n\n$38.00 CAD\n\nShop now at amotherspassion.ca/products/ocina",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "product",
+      "ref": "ocina",
+      "template": "frame"
+    },
+    {
+      "id": "g0013-classic-medium-wood-reversible-cutting-b",
+      "image": "gen/g0013-classic-medium-wood-reversible-cutting-b.jpg",
+      "caption": "Classic Medium Wood Reversible Cutting Board ✨\n\nBeautiful pieces for the heart of your home.\n\n$89.95 CAD\n\nShop now at amotherspassion.ca/products/classic-medium-wood-reversible-cutting-board",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "product",
+      "ref": "classic-medium-wood-reversible-cutting-board",
+      "template": "arch"
+    },
+    {
+      "id": "g0014-cat-fur-baby-fits",
+      "image": "gen/g0014-cat-fur-baby-fits.jpg",
+      "caption": "Dressed Up & Adorable 💗\n\nSweet outfits and dresses for your little fur baby.\n\nShop Fur Baby Fits (Outfits) at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "category",
+      "ref": "fur-baby-fits",
+      "template": "cat"
+    },
+    {
+      "id": "g0015-united-by-blue-mens-selby-organic-cotton",
+      "image": "gen/g0015-united-by-blue-mens-selby-organic-cotton.jpg",
+      "caption": "United By Blue Mens Selby Organic Cotton Shorts ✨\n\nQuality basics for the guys in your life.\n\n$69.99 CAD\n\nShop now at amotherspassion.ca/products/united-by-blue-mens-selby-organic-cotton-shorts",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "product",
+      "ref": "united-by-blue-mens-selby-organic-cotton-shorts",
+      "template": "frame"
+    },
+    {
+      "id": "g0016-foreo-faq-102-rf-radio-frequency-ems-led",
+      "image": "gen/g0016-foreo-faq-102-rf-radio-frequency-ems-led.jpg",
+      "caption": "Foreo FAQ™102 RF Radio Frequency EMS & LED ✨\n\nSpa-level self-care, right at home.\n\n$889.00 CAD\n\nShop now at amotherspassion.ca/products/foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "product",
+      "ref": "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
+      "template": "arch"
+    },
+    {
+      "id": "g0017-digital-product",
+      "image": "gen/g0017-digital-product.jpg",
+      "caption": "8 Days to Authentic Marketing ✨\n\nGrow your skills at your own pace.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/digital-product",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "product",
+      "ref": "digital-product",
+      "template": "frame"
+    },
+    {
+      "id": "g0018-cat-garden-outdoor",
+      "image": "gen/g0018-cat-garden-outdoor.jpg",
+      "caption": "Grow Something Beautiful 💗\n\nPlants and garden goods for a greener, calmer home.\n\nShop Garden & Outdoor at amotherspassion.ca/collections/garden-outdoor",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "category",
+      "ref": "garden-outdoor",
+      "template": "cat"
+    },
+    {
+      "id": "g0019-perfect-sports-creatine-400g",
+      "image": "gen/g0019-perfect-sports-creatine-400g.jpg",
+      "caption": "Perfect Sports Creatine ✨\n\nEveryday support for your wellness.\n\nOn sale: $24.99 CAD (was $34.95 CAD)\n\nShop now at amotherspassion.ca/products/perfect-sports-creatine-400g",
+      "tags": "#Supplements #DailyWellness",
+      "kind": "product",
+      "ref": "perfect-sports-creatine-400g",
+      "template": "sale"
+    },
+    {
+      "id": "g0020-blisspod-portable-personal-full-body-60-",
+      "image": "gen/g0020-blisspod-portable-personal-full-body-60-.jpg",
+      "caption": "Blisspod Portable ✨\n\nSmart tools for recovery and calm.\n\nOn sale: $249.00 CAD (was $329.00 CAD)\n\nShop now at amotherspassion.ca/products/blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "product",
+      "ref": "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
+      "template": "sale"
+    },
+    {
+      "id": "g0021-vanilla-eclipse-bath-bomb",
+      "image": "gen/g0021-vanilla-eclipse-bath-bomb.jpg",
+      "caption": "Vanilla Eclipse Bath Bomb ✨\n\nOne of our most-loved finds right now.\n\n$7.50 CAD\n\nShop now at amotherspassion.ca/products/vanilla-eclipse-bath-bomb",
+      "tags": "#TrendingNow #Deals",
+      "kind": "product",
+      "ref": "vanilla-eclipse-bath-bomb",
+      "template": "arch"
+    },
+    {
+      "id": "g0022-cat-frontpage",
+      "image": "gen/g0022-cat-frontpage.jpg",
+      "caption": "A Healthier, Greener Home 💗\n\nNatural, low-tox goods for the place your family loves most.\n\nShop Green Home at amotherspassion.ca/collections/frontpage",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "category",
+      "ref": "frontpage",
+      "template": "cat"
+    },
+    {
+      "id": "g0023-womens-printed-3d-effect-knitted-cardiga",
+      "image": "gen/g0023-womens-printed-3d-effect-knitted-cardiga.jpg",
+      "caption": "Women's Printed 3D-Effect Knitted Cardigan Coat ✨\n\nFor nights out and family photo days.\n\n$79.99 CAD\n\nShop now at amotherspassion.ca/products/womens-printed-3d-effect-knitted-cardigan-coat",
+      "tags": "#WomensFashion #OOTD",
+      "kind": "product",
+      "ref": "womens-printed-3d-effect-knitted-cardigan-coat",
+      "template": "frame"
+    },
+    {
+      "id": "g0024-lockfem-05-hoodie-storm-rose",
+      "image": "gen/g0024-lockfem-05-hoodie-storm-rose.jpg",
+      "caption": "LOCKFEM_05 Hoodie ✨\n\nActivewear for strong, happy moms.\n\n$59.99 CAD\n\nShop now at amotherspassion.ca/products/lockfem_05-hoodie-storm-rose",
+      "tags": "#FitMom #Activewear",
+      "kind": "product",
+      "ref": "lockfem_05-hoodie-storm-rose",
+      "template": "arch"
+    },
+    {
+      "id": "g0025-sand-sol-bath-bomb",
+      "image": "gen/g0025-sand-sol-bath-bomb.jpg",
+      "caption": "Sand + Sol Bath Bomb ✨\n\nA little everyday glow, just for you.\n\n$7.50 CAD\n\nShop now at amotherspassion.ca/products/sand-sol-bath-bomb",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "product",
+      "ref": "sand-sol-bath-bomb",
+      "template": "frame"
+    },
+    {
+      "id": "g0026-cat-herbs",
+      "image": "gen/g0026-cat-herbs.jpg",
+      "caption": "Herbs, Teas & Oils for Calm 💗\n\nLoose-leaf teas, herbs and oils for a slower, gentler day.\n\nShop Herbs, Teas, Oils & More at amotherspassion.ca/collections/herbs",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "category",
+      "ref": "herbs",
+      "template": "cat"
+    },
+    {
+      "id": "g0027-grapefruit-spearmint-bath-bomb",
+      "image": "gen/g0027-grapefruit-spearmint-bath-bomb.jpg",
+      "caption": "Grapefruit + Spearmint Bath Bomb ✨\n\nSlow down, light a candle, take a breath.\n\n$8.50 CAD\n\nShop now at amotherspassion.ca/products/grapefruit-spearmint-bath-bomb",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "product",
+      "ref": "grapefruit-spearmint-bath-bomb",
+      "template": "arch"
+    },
+    {
+      "id": "g0028-wall-mounted-scratchable-cat-hammock",
+      "image": "gen/g0028-wall-mounted-scratchable-cat-hammock.jpg",
+      "caption": "Wall Mounted Scratchable Cat Hammock ✨\n\nBecause the fur babies are family too.\n\n$69.99 CAD\n\nShop now at amotherspassion.ca/products/wall-mounted-scratchable-cat-hammock",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "product",
+      "ref": "wall-mounted-scratchable-cat-hammock",
+      "template": "frame"
+    },
+    {
+      "id": "g0029-easter-egg-dress-festive-luxury-dog-dres",
+      "image": "gen/g0029-easter-egg-dress-festive-luxury-dog-dres.jpg",
+      "caption": "Easter Egg Dress ✨\n\nThe cutest outfits for your fur baby.\n\nOn sale: $32.00 CAD (was $40.00 CAD)\n\nShop now at amotherspassion.ca/products/easter-egg-dress-festive-luxury-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "product",
+      "ref": "easter-egg-dress-festive-luxury-dog-dress",
+      "template": "sale"
+    },
+    {
+      "id": "g0030-cat-home-outdoor",
+      "image": "gen/g0030-cat-home-outdoor.jpg",
+      "caption": "Make Home Your Happy Place 💗\n\nOutdoor living pieces made for slow evenings together.\n\nShop Home & Outdoor at amotherspassion.ca/collections/home-outdoor",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "category",
+      "ref": "home-outdoor",
+      "template": "cat"
+    },
+    {
+      "id": "g0031-dracaena-reflexa-song-of-india-indoor-pl",
+      "image": "gen/g0031-dracaena-reflexa-song-of-india-indoor-pl.jpg",
+      "caption": "Dracaena Reflexa 'Song of India' Indoor Plant ✨\n\nBring a little green into your days.\n\n$30.00 CAD\n\nShop now at amotherspassion.ca/products/dracaena-reflexa-song-of-india-indoor-plant",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "product",
+      "ref": "dracaena-reflexa-song-of-india-indoor-plant",
+      "template": "frame"
+    },
+    {
+      "id": "g0032-monstera-adansonii-indoor-plant-for-home",
+      "image": "gen/g0032-monstera-adansonii-indoor-plant-for-home.jpg",
+      "caption": "Monstera Adansonii ✨\n\nNatural, low-tox living for your family.\n\n$12.00 CAD\n\nShop now at amotherspassion.ca/products/monstera-adansonii-indoor-plant-for-homes",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "product",
+      "ref": "monstera-adansonii-indoor-plant-for-homes",
+      "template": "arch"
+    },
+    {
+      "id": "g0033-sultan-herbal-tea-cubes",
+      "image": "gen/g0033-sultan-herbal-tea-cubes.jpg",
+      "caption": "Sultan Herbal Tea Cubes ✨\n\nSteep, sip and slow down.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/sultan-herbal-tea-cubes",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "product",
+      "ref": "sultan-herbal-tea-cubes",
+      "template": "frame"
+    },
+    {
+      "id": "g0034-cat-home-furniture-bed-light",
+      "image": "gen/g0034-cat-home-furniture-bed-light.jpg",
+      "caption": "Cozy Spaces, Calm Minds 💗\n\nBeds, furniture and lighting for a home that feels like a hug.\n\nShop Home Furniture & Bed at amotherspassion.ca/collections/home-furniture-bed-light",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "category",
+      "ref": "home-furniture-bed-light",
+      "template": "cat"
+    },
+    {
+      "id": "g0035-modern-2-panel-folding-adirondack-chair",
+      "image": "gen/g0035-modern-2-panel-folding-adirondack-chair.jpg",
+      "caption": "Modern 2-Panel Folding Adirondack Chair ✨\n\nMade for slow evenings together.\n\nOn sale: $299.00 CAD (was $381.00 CAD)\n\nShop now at amotherspassion.ca/products/modern-2-panel-folding-adirondack-chair",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "product",
+      "ref": "modern-2-panel-folding-adirondack-chair",
+      "template": "sale"
+    },
+    {
+      "id": "g0036-noba-modern-plywood-3-level-cat-tree",
+      "image": "gen/g0036-noba-modern-plywood-3-level-cat-tree.jpg",
+      "caption": "Noba Modern Plywood 3-Level Cat Tree ✨\n\nFor a home that feels like a hug.\n\n$229.99 CAD\n\nShop now at amotherspassion.ca/products/noba-modern-plywood-3-level-cat-tree",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "product",
+      "ref": "noba-modern-plywood-3-level-cat-tree",
+      "template": "frame"
+    },
+    {
+      "id": "g0037-la-nocerra-or",
+      "image": "gen/g0037-la-nocerra-or.jpg",
+      "caption": "La Nocerra Or ✨\n\nA little sparkle for every day.\n\n$35.00 CAD\n\nShop now at amotherspassion.ca/products/la-nocerra-or",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "product",
+      "ref": "la-nocerra-or",
+      "template": "arch"
+    },
+    {
+      "id": "g0038-cat-jewelry-1",
+      "image": "gen/g0038-cat-jewelry-1.jpg",
+      "caption": "Little Treasures, Just for You 💗\n\nDelicate pieces for everyday elegance, or the perfect gift.\n\nShop Jewelry at amotherspassion.ca/collections/jewelry-1",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "category",
+      "ref": "jewelry-1",
+      "template": "cat"
+    },
+    {
+      "id": "g0039-classic-large-wood-reversible-cutting-bo",
+      "image": "gen/g0039-classic-large-wood-reversible-cutting-bo.jpg",
+      "caption": "Classic Large Wood Reversible Cutting Board ✨\n\nBeautiful pieces for the heart of your home.\n\n$149.95 CAD\n\nShop now at amotherspassion.ca/products/classic-large-wood-reversible-cutting-board",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "product",
+      "ref": "classic-large-wood-reversible-cutting-board",
+      "template": "frame"
+    },
+    {
+      "id": "g0040-royal-robbins-mens-classic-billy-goat-sh",
+      "image": "gen/g0040-royal-robbins-mens-classic-billy-goat-sh.jpg",
+      "caption": "Royal Robbins Men's Classic Billy Goat Shorts ✨\n\nQuality basics for the guys in your life.\n\n$74.99 CAD\n\nShop now at amotherspassion.ca/products/royal-robbins-mens-classic-billy-goat-shorts-size-30",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "product",
+      "ref": "royal-robbins-mens-classic-billy-goat-shorts-size-30",
+      "template": "arch"
+    },
+    {
+      "id": "g0041-embers-sauna-blanket",
+      "image": "gen/g0041-embers-sauna-blanket.jpg",
+      "caption": "Embers Sauna Blanket ✨\n\nSpa-level self-care, right at home.\n\nOn sale: $595.00 CAD (was $699.00 CAD)\n\nShop now at amotherspassion.ca/products/embers-sauna-blanket",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "product",
+      "ref": "embers-sauna-blanket",
+      "template": "sale"
+    },
+    {
+      "id": "g0042-cat-kitchen-1",
+      "image": "gen/g0042-cat-kitchen-1.jpg",
+      "caption": "The Heart of the Home 💗\n\nBeautiful, natural kitchen pieces made to last.\n\nShop Kitchen at amotherspassion.ca/collections/kitchen-1",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "category",
+      "ref": "kitchen-1",
+      "template": "cat"
+    },
+    {
+      "id": "g0043-digital-product-1",
+      "image": "gen/g0043-digital-product-1.jpg",
+      "caption": "From Chaos to Sales Success ✨\n\nGrow your skills at your own pace.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/digital-product-1",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "product",
+      "ref": "digital-product-1",
+      "template": "arch"
+    },
+    {
+      "id": "g0044-blisspod-vienna-far-infrared-sauna-canad",
+      "image": "gen/g0044-blisspod-vienna-far-infrared-sauna-canad.jpg",
+      "caption": "Blisspod Vienna ✨\n\nSmart tools for recovery and calm.\n\n$1,999.00 CAD\n\nShop now at amotherspassion.ca/products/blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "product",
+      "ref": "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
+      "template": "frame"
+    },
+    {
+      "id": "g0045-unicorn-poop-bath-dust",
+      "image": "gen/g0045-unicorn-poop-bath-dust.jpg",
+      "caption": "Unicorn Poop Bath Dust ✨\n\nOne of our most-loved finds right now.\n\n$13.00 CAD\n\nShop now at amotherspassion.ca/products/unicorn-poop-bath-dust",
+      "tags": "#TrendingNow #Deals",
+      "kind": "product",
+      "ref": "unicorn-poop-bath-dust",
+      "template": "arch"
+    }
+  ]
+}
