@@ -87,6 +87,48 @@ body{font-variant-numeric:lining-nums;font-family:'Jost',sans-serif;color:var(--
 #cat .foot .r{background:var(--sage);color:var(--sage2)}
 #cat.blush .foot .l{background:#F8ECE7;color:var(--terra2)}
 #cat.blush .foot .r{background:var(--blush2);color:var(--terra2)}
+
+/* INFO (educational) */
+#info{background:linear-gradient(180deg,var(--cream) 0%,#F4ECE3 100%)}
+#info.sage{background:linear-gradient(180deg,#F5F7F0 0%,var(--sage3) 100%)}
+#info .logo{width:180px;margin-top:60px}
+#info .eyebrow{position:absolute;left:0;right:0;top:300px;text-align:center}
+#info .eyebrow span{display:inline-block;background:var(--terra);color:#fff;font-size:28px;letter-spacing:.3em;font-weight:500;padding:14px 34px;border-radius:999px}
+#info.sage .eyebrow span{background:var(--sage2)}
+#info .head{position:absolute;left:80px;right:80px;top:380px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;color:var(--terra);line-height:1.02}
+#info.sage .head{color:var(--sage2)}
+#info .pwrap{position:absolute;left:290px;top:630px;width:500px;height:500px;border-radius:50%;overflow:hidden;border:10px solid #fff;box-shadow:0 24px 50px rgba(120,70,60,.15)}
+#info .steps{position:absolute;left:90px;right:90px;top:1170px;height:450px;display:flex;flex-direction:column;justify-content:center;gap:26px;font-size:38px}
+#info .step{display:flex;align-items:center;gap:28px;line-height:1.25;color:var(--body)}
+#info .step b{flex:0 0 74px;height:74px;border-radius:50%;background:var(--blush2);color:var(--terra2);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:46px;font-weight:600}
+#info.sage .step b{background:var(--sage);color:var(--sage2)}
+#info .price{position:absolute;left:80px;right:80px;top:1640px;height:70px;text-align:center;font-size:44px;font-weight:600;color:var(--terra2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#info.sage .price{color:var(--sage2)}
+#info .foot{position:absolute;left:0;right:0;bottom:0;height:180px;display:flex;border-top:2px solid rgba(94,113,82,.25)}
+#info .foot div{flex:1;display:flex;align-items:center;justify-content:center;font-size:36px}
+#info .foot .l{background:#F1E9DF;color:var(--body);letter-spacing:.14em;font-weight:500}
+#info .foot .r{background:var(--blush2);color:var(--terra2)}
+#info.sage .foot .r{background:var(--sage);color:var(--sage2)}
+
+/* END (last carousel slide) */
+#end{background:radial-gradient(1200px 1000px at 50% 35%,#FBF1EC 0%,var(--blush) 60%,var(--blush2) 100%)}
+#end.sage{background:radial-gradient(1200px 1000px at 50% 35%,#F3F6EE 0%,var(--sage3) 60%,#D6DFCA 100%)}
+#end .logo{width:340px;margin-top:190px}
+#end .head{position:absolute;left:90px;right:90px;top:640px;height:240px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:600;color:var(--terra);line-height:1.02}
+#end.sage .head,#end.sage .range{color:var(--sage2)}
+#end .range{position:absolute;left:60px;right:60px;top:900px;text-align:center;font-size:48px;color:var(--terra2);font-weight:600}
+#end .thumbs{position:absolute;left:90px;right:90px;top:1020px;height:210px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+#end .thumbs .cell{position:relative;border-radius:18px;overflow:hidden;background:#fff;border:5px solid #fff}
+#end .cta{position:absolute;left:0;right:0;top:1340px;text-align:center}
+#end .pill{background:var(--pill)}
+#end.sage .pill{background:#8FA27F}
+#end .url{position:absolute;left:0;right:0;top:1520px;text-align:center;font-size:66px;color:var(--terra2)}
+#end.sage .url{color:var(--sage2)}
+#end .sub{position:absolute;left:0;right:0;top:1640px;text-align:center;font-size:30px;letter-spacing:.3em;color:#8d8582}
+
+/* slide counter on carousel slides */
+.count{position:absolute;right:40px;top:40px;background:rgba(255,255,255,.85);color:var(--body);font-size:26px;letter-spacing:.1em;padding:10px 22px;border-radius:999px;font-weight:500;display:none}
+.count.on{display:block}
 </style></head>
 <body>
 <div class="ad" id="arch">
@@ -132,6 +174,31 @@ body{font-variant-numeric:lining-nums;font-family:'Jost',sans-serif;color:var(--
   <div class="foot"><div class="l" data-k="shop"></div><div class="r url">amotherspassion.ca</div></div>
 </div>
 
+<div class="ad" id="info">
+  <img class="logo" data-logo>
+  <div class="eyebrow"><span data-k="eyebrow"></span></div>
+  <div class="head serif fit" data-k="headline" data-max="86" data-min="50"></div>
+  <div class="pwrap"><div class="photo" data-img="0"></div></div>
+  <div class="steps fit" data-max="40" data-min="28" data-steps></div>
+  <div class="price serif" data-k="price"></div>
+  <div class="foot"><div class="l">SHOP NOW &rarr;</div><div class="r url">amotherspassion.ca</div></div>
+</div>
+
+<div class="ad" id="end">
+  <img class="logo" data-logo>
+  <div class="head serif fit" data-k="headline" data-max="100" data-min="60"></div>
+  <div class="range serif" data-k="range"></div>
+  <div class="thumbs">
+    <div class="cell"><div class="photo" data-img="0"></div></div>
+    <div class="cell"><div class="photo" data-img="1"></div></div>
+    <div class="cell"><div class="photo" data-img="2"></div></div>
+    <div class="cell"><div class="photo" data-img="3"></div></div>
+  </div>
+  <div class="cta"><span class="pill">SHOP NOW</span></div>
+  <div class="url">amotherspassion.ca</div>
+  <div class="sub" data-k="sub"></div>
+</div>
+
 <script>
 async function render(d){
   const el=document.getElementById(d.template);
@@ -139,6 +206,11 @@ async function render(d){
   if(d.theme) el.classList.add(d.theme);
   el.querySelectorAll('[data-logo]').forEach(i=>i.src=d.logo);
   el.querySelectorAll('[data-k]').forEach(n=>{n.textContent=d[n.dataset.k]||''});
+  el.querySelectorAll('[data-steps]').forEach(n=>{
+    n.innerHTML='';
+    (d.steps||[]).forEach((t,i)=>{const r=document.createElement('div');r.className='step';r.innerHTML='<b></b><span></span>';r.querySelector('b').textContent=i+1;r.querySelector('span').textContent=t;n.appendChild(r);});
+  });
+  if(d.count){const c=document.createElement('div');c.className='count on';c.textContent=d.count;el.appendChild(c);}
   const loads=[];
   el.querySelectorAll('[data-img]').forEach(p=>{
     const src=d.images[Number(p.dataset.img)%d.images.length];

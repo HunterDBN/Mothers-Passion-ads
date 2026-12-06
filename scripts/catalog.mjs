@@ -12,6 +12,20 @@ const get = async (path) => {
   }
   throw new Error(`fetch failed ${path}`);
 };
+// Bullet points (<li>) and usage directions from a product description, for educational posts.
+const points = (h) =>
+  [...String(h || "").matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)]
+    .map((m) => strip(m[1]))
+    .filter((t) => t.length >= 12 && t.length <= 120)
+    .slice(0, 5);
+const HOWTO = /(?:usage instructions|how to use|directions(?: for use)?|to use|suggested use|preparation|how to enjoy)\s*:\s*/i;
+const howto = (h) => {
+  const t = strip(h);
+  const m = t.match(HOWTO);
+  if (!m) return null;
+  const rest = t.slice(m.index + m[0].length).split(/\b(?:Ingredients|Warnings?|Caution|Storage|Note|Size|Dimensions|Materials?)\s*:/i)[0].trim();
+  return rest.length >= 15 ? rest.slice(0, 300) : null;
+};
 const strip = (h) => String(h || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
 async function pages(path) {
@@ -41,6 +55,8 @@ const products = raw
       image: p.images[0].src,
       images: p.images.slice(0, 4).map((i) => i.src),
       blurb: strip(p.body_html).slice(0, 400),
+      points: points(p.body_html),
+      howto: howto(p.body_html),
       collections: [],
     };
   });

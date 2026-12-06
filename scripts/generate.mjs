@@ -1,9 +1,8 @@
 // Generates new-style ad images from the live amotherspassion.ca catalog.
-//   node scripts/generate.mjs ensure [N]   make sure N unposted ads are ready (default 24)
-//   node scripts/generate.mjs sample [N]   render N ads into ads/samples/ without touching state
-// Rotation: products round-robin across every category (each product once before
-// repeating), with a category ad every 4th post. Every image carries the logo and
-// amotherspassion.ca. Rendering uses Playwright + templates/ad.html.
+//   node scripts/generate.mjs ensure       keep enough unposted ads of each kind ready (see WANT)
+//   node scripts/generate.mjs sample [N]   N carousels/info posts and 2N singles into ads/samples/
+// Post kinds and rotation: see the planning section below. Every image (each carousel
+// slide too) carries the logo and amotherspassion.ca. Rendering: Playwright + templates/ad.html.
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
@@ -40,10 +39,18 @@ function shortTitle(t) {
   return out.replace(/\b([A-Z]{4,})\b/g, (w) => w[0] + w.slice(1).toLowerCase());
 }
 
-function plan(n, catalog, copy, st) {
+// ---------- planning ----------
+// Three kinds of post (Hunter, Dec 2026: 5 a day = 2 single, 2 carousel, 1 educational):
+//   single   - one image: a product (arch / frame / sale) or, every 4th, a 2x2 category grid
+//   carousel - cover + 4 products (2 lower- and 2 higher-priced) + shop slide, one post
+//   info     - educational: how to use a product, why we love it, or a category how-to tip
+// Prices alternate between the lower and upper half of the catalog so every day mixes both.
+export const KINDS = ["single", "carousel", "info"];
+
+function ctx(catalog, copy) {
+  if (ctx.cache) return ctx.cache;
   const cols = catalog.collections.filter((c) => c.count > 0);
   const catCols = cols.filter((c) => c.count >= 4);
-  // Products per category, with titles matching the category's "prefer" words first.
   const byCol = Object.fromEntries(cols.map((c) => {
     const list = catalog.products.filter((p) => p.collections.includes(c.handle));
     const words = copy.collections[c.handle]?.prefer;
@@ -51,64 +58,179 @@ function plan(n, catalog, copy, st) {
     const re = new RegExp(words, "i");
     return [c.handle, [...list.filter((p) => re.test(p.title)), ...list.filter((p) => !re.test(p.title))]];
   }));
-  const allHandles = new Set(catalog.products.map((p) => p.handle));
-  st.used = (st.used || []).filter((h) => allHandles.has(h));
+  const prices = catalog.products.map((p) => Number(p.price)).sort((a, b) => a - b);
+  const median = prices[Math.floor(prices.length / 2)] || 40;
+  return (ctx.cache = { cols, catCols, byCol, median });
+}
+
+const isHigh = (p, median) => Number(p.price) >= median;
+const priceText = (p) => `${money(p.price)} CAD`;
+
+// Next unused product from the collection rotation, preferring the requested price tier.
+function nextProduct(c, st, tier, filter = () => true) {
+  const all = new Set(c.byCol && Object.values(c.byCol).flat().map((p) => p.handle));
+  st.used = (st.used || []).filter((h) => all.has(h));
   const used = new Set(st.used);
-  const out = [];
-  for (let k = 0; k < n; k++) {
-    const idx = st.count++;
-    if (idx % 4 === 2 && catCols.length) {
-      const c = catCols[st.cat_i++ % catCols.length];
-      const cc = copy.collections[c.handle] || copy.default;
-      const picks = byCol[c.handle];
-      const round = Math.floor(st.cat_i / catCols.length);
-      const pool = picks.slice(0, Math.max(8, Math.min(picks.length, 24)));
-      const four = [0, 1, 2, 3].map((i) => pool[(round * 4 + i) % pool.length]);
-      out.push({
-        id: `g${String(idx).padStart(4, "0")}-cat-${slug(c.handle)}`,
-        template: "cat", theme: cc.theme === "blush" ? "blush" : "",
-        eyebrow: cc.eyebrow, headline: cc.headline, sub: cc.sub, shop: `Shop ${c.title} →`,
-        images: four.map((p) => p.image),
-        caption: `${cc.headline} 💗\n\n${cc.sub}\n\nShop ${c.title} at amotherspassion.ca/collections/${c.handle}`,
-        tags: cc.tags, kind: "category", ref: c.handle,
-      });
-      continue;
+  for (const wantTier of [tier, null]) {
+    for (let tries = 0; tries < c.cols.length; tries++) {
+      const col = c.cols[(st.col_i + tries) % c.cols.length];
+      const p = c.byCol[col.handle].find((x) => !used.has(x.handle) && filter(x) && (wantTier == null || (wantTier === "high") === isHigh(x, c.median)));
+      if (p) {
+        st.col_i = (st.col_i + tries + 1) % c.cols.length;
+        st.used.push(p.handle);
+        return { product: p, col };
+      }
     }
-    let product = null;
-    let col = null;
-    for (let tries = 0; tries < cols.length && !product; tries++) {
-      col = cols[st.col_i++ % cols.length];
-      product = byCol[col.handle].find((p) => !used.has(p.handle));
-    }
-    if (!product) {
-      // every product has had a turn: start a new lap
-      used.clear();
-      st.used = [];
-      col = cols[st.col_i++ % cols.length];
-      product = byCol[col.handle][0];
-    }
-    used.add(product.handle);
-    st.used.push(product.handle);
-    const cc = copy.collections[col.handle] || copy.default;
-    const name = shortTitle(product.title);
-    const sale = product.compare_at && Number(product.compare_at) > Number(product.price);
-    st.prod_n = (st.prod_n || 0) + 1;
-    const template = sale ? "sale" : st.prod_n % 2 ? "arch" : "frame";
-    const pct = sale ? Math.round((1 - product.price / product.compare_at) * 100) : 0;
-    const quote = cc.quotes[Math.floor(st.prod_n / 2) % cc.quotes.length];
-    out.push({
-      id: `g${String(idx).padStart(4, "0")}-${slug(product.handle)}`,
-      template, theme: template === "sale" ? "" : cc.theme === "sage" ? "sage" : "",
-      eyebrow: cc.eyebrow, headline: name, quote,
-      price: `${money(product.price)} CAD`, was: sale ? money(product.compare_at) : "",
-      price_num: money(product.price), was_line: sale ? `WAS ${money(product.compare_at)} CAD` : "",
-      save: pct >= 5 ? `SAVE ${pct}%` : "SALE",
-      images: product.images.slice(0, 1),
-      caption: `${name} ✨\n\n${cc.line}\n\n${sale ? `On sale: ${money(product.price)} CAD (was ${money(product.compare_at)} CAD)` : `${money(product.price)} CAD`}\n\nShop now at amotherspassion.ca/products/${product.handle}`,
-      tags: cc.tags, kind: "product", ref: product.handle,
-    });
   }
-  return out;
+  st.used = []; // every product had a turn: start a new lap
+  const col = c.cols[st.col_i++ % c.cols.length];
+  const p = c.byCol[col.handle].find(filter) || c.byCol[col.handle][0];
+  st.used.push(p.handle);
+  return { product: p, col };
+}
+
+function productSlide(product, col, copy, st, extra = {}) {
+  const cc = copy.collections[col.handle] || copy.default;
+  const name = shortTitle(product.title);
+  const sale = product.compare_at && Number(product.compare_at) > Number(product.price);
+  st.prod_n = (st.prod_n || 0) + 1;
+  const template = sale ? "sale" : st.prod_n % 2 ? "arch" : "frame";
+  const pct = sale ? Math.round((1 - product.price / product.compare_at) * 100) : 0;
+  return {
+    template, theme: template === "sale" ? "" : cc.theme === "sage" ? "sage" : "",
+    eyebrow: cc.eyebrow, headline: name, quote: cc.quotes[Math.floor(st.prod_n / 2) % cc.quotes.length],
+    price: priceText(product), was: sale ? money(product.compare_at) : "",
+    price_num: money(product.price), was_line: sale ? `WAS ${money(product.compare_at)} CAD` : "",
+    save: pct >= 5 ? `SAVE ${pct}%` : "SALE",
+    images: product.images.slice(0, 1), name, sale, ...extra,
+  };
+}
+
+const idFor = (st, s) => `g${String(st.count++).padStart(4, "0")}-${s}`;
+
+function planSingle(c, copy, st) {
+  st.single_n = (st.single_n || 0) + 1;
+  if (st.single_n % 4 === 0 && c.catCols.length) {
+    const col = c.catCols[st.cat_i++ % c.catCols.length];
+    const cc = copy.collections[col.handle] || copy.default;
+    const list = c.byCol[col.handle];
+    const lo = list.filter((p) => !isHigh(p, c.median)), hi = list.filter((p) => isHigh(p, c.median));
+    const r = Math.floor(st.cat_i / c.catCols.length) * 2;
+    const pick = (arr, i) => arr.length ? arr[(r + i) % arr.length] : list[(r + i) % list.length];
+    const four = [pick(lo, 0), pick(hi, 0), pick(hi, 1), pick(lo, 1)];
+    const ps = four.map((p) => Number(p.price)).sort((a, b) => a - b);
+    return {
+      id: idFor(st, `cat-${slug(col.handle)}`), slot: "single", kind: "category", ref: col.handle,
+      template: "cat", theme: cc.theme === "blush" ? "blush" : "",
+      eyebrow: cc.eyebrow, headline: cc.headline, sub: `${cc.sub} From ${money(ps[0])} to ${money(ps[3])} CAD.`, shop: `Shop ${col.title} →`,
+      images: four.map((p) => p.image),
+      caption: `${cc.headline} 💗\n\n${cc.sub}\n\n${four.map((p) => `• ${shortTitle(p.title)}: ${priceText(p)}`).join("\n")}\n\nShop ${col.title} at amotherspassion.ca/collections/${col.handle}`,
+      tags: cc.tags,
+    };
+  }
+  st.tier = st.tier === "high" ? "low" : "high";
+  const { product, col } = nextProduct(c, st, st.tier);
+  const cc = copy.collections[col.handle] || copy.default;
+  const s = productSlide(product, col, copy, st);
+  return {
+    id: idFor(st, slug(product.handle)), slot: "single", kind: "product", ref: product.handle, ...s,
+    caption: `${s.name} ✨\n\n${cc.line}\n\n${s.sale ? `On sale: ${money(product.price)} CAD (was ${money(product.compare_at)} CAD)` : priceText(product)}\n\nShop now at amotherspassion.ca/products/${product.handle}`,
+    tags: cc.tags,
+  };
+}
+
+function planCarousel(c, copy, st) {
+  const cols = c.catCols.filter((x) => c.byCol[x.handle].length >= 6);
+  const col = cols[(st.car_i = (st.car_i || 0) + 1) % cols.length];
+  const cc = copy.collections[col.handle] || copy.default;
+  const list = c.byCol[col.handle];
+  st.car_used ||= {};
+  const used = new Set(st.car_used[col.handle] || []);
+  const take = (high) => {
+    let p = list.find((x) => !used.has(x.handle) && isHigh(x, c.median) === high) || list.find((x) => !used.has(x.handle));
+    if (!p) { used.clear(); p = list.find((x) => isHigh(x, c.median) === high) || list[0]; }
+    used.add(p.handle);
+    return p;
+  };
+  const picks = [take(false), take(true), take(false), take(true)];
+  st.car_used[col.handle] = [...used];
+  const ps = picks.map((p) => Number(p.price)).sort((a, b) => a - b);
+  const range = `From ${money(ps[0])} to ${money(ps[3])} CAD`;
+  const n = picks.length + 2;
+  const id = idFor(st, `car-${slug(col.handle)}`);
+  const theme = cc.theme === "sage" ? "sage" : "";
+  const slides = [
+    { template: "cat", theme: cc.theme === "blush" ? "blush" : "", eyebrow: cc.eyebrow, headline: cc.headline, sub: range, shop: "SWIPE TO SHOP →", images: picks.map((p) => p.image), count: `1/${n}` },
+    ...picks.map((p, i) => productSlide(p, col, copy, st, { count: `${i + 2}/${n}` })),
+    { template: "end", theme, headline: `Shop ${col.title}`, range, sub: "LINK IN BIO", images: picks.map((p) => p.image), count: `${n}/${n}` },
+  ];
+  return {
+    id, slot: "carousel", kind: "carousel", ref: col.handle, slides,
+    caption: `${cc.headline} 💗 Swipe through our picks, ${range.replace(/^From/, "from")}:\n\n${picks.map((p) => `• ${shortTitle(p.title)}: ${priceText(p)}`).join("\n")}\n\nShop them all at amotherspassion.ca/collections/${col.handle}`,
+    tags: cc.tags,
+  };
+}
+
+const noEmoji = (t) => String(t || "").replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "").replace(/\s+/g, " ").trim();
+// Whole sentences only (the stored blurb is cut at 400 characters, so the last one may be partial).
+const sentences = (t) => (noEmoji(t).match(/[^.!?]+[.!?]+/g) || []).map((x) => x.trim()).filter((x) => /^[A-Z0-9]/.test(x));
+const clip = (t, n = 150) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "") + "…");
+
+function infoFrom(p, strict = true) {
+  const howto = p.howto || (p.blurb.match(/(?:usage instructions|how to use|directions|to use|preparation)\s*:\s*(.+)/i) || [])[1];
+  if (howto) {
+    const steps = sentences(howto.split(/\b(?:Ingredients|Warnings?|Caution|Storage)\s*:/i)[0]).filter((x) => x.length > 8 && x.length < 160).slice(0, 3);
+    if (steps.length >= 2) return { eyebrow: "HOW TO USE", lead: "How to Use", steps };
+  }
+  const pts = (p.points || []).map(noEmoji).filter((x) => x.length >= 12);
+  if (pts.length >= 3) return { eyebrow: "WHY WE LOVE IT", lead: "Why We Love", steps: pts.slice(0, 3) };
+  if (strict) return null;
+  const s = sentences(p.blurb.split(/\b(?:Ingredients|Usage Instructions|Specifications?|Features?|Size|Dimensions|Level)\s*:/i)[0]).filter((x) => x.length > 25 && x.length < 160);
+  if (s.length >= 2) return { eyebrow: "GOOD TO KNOW", lead: "Good to Know:", steps: s.slice(0, 3) };
+  return null;
+}
+
+const INFO_COLS = ["herbs", "beauty-1", "candles-self-care", "new-age-beauty-technology", "technology", "womens-fitness", "frontpage", "kitchen-1", "supplements-vitamins", "garden-outdoor"];
+
+function planInfo(c, copy, st) {
+  st.info_n = (st.info_n || 0) + 1;
+  const tipCols = c.cols.filter((x) => copy.collections[x.handle]?.tips?.length && c.byCol[x.handle].length);
+  st.tier = st.tier === "high" ? "low" : "high";
+  if (st.info_n % 3 === 0 && tipCols.length) {
+    const col = tipCols[(st.tip_i = (st.tip_i || 0) + 1) % tipCols.length];
+    const cc = copy.collections[col.handle];
+    const tip = cc.tips[Math.floor(st.tip_i / tipCols.length) % cc.tips.length];
+    const list = c.byCol[col.handle];
+    const product = list.find((p) => isHigh(p, c.median) === (st.tier === "high")) || list[0];
+    return {
+      id: idFor(st, `tip-${slug(col.handle)}`), slot: "info", kind: "tip", ref: col.handle,
+      template: "info", theme: cc.theme === "sage" ? "sage" : "", eyebrow: "WELLNESS TIP", headline: tip.headline,
+      steps: tip.steps, price: `Featured: ${shortTitle(product.title)}, ${priceText(product)}`, images: product.images.slice(0, 1),
+      caption: `${tip.headline} 💡\n\n${tip.steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nFind ${col.title.toLowerCase()} favourites at amotherspassion.ca/collections/${col.handle}`,
+      tags: cc.tags,
+    };
+  }
+  const inCols = (p) => INFO_COLS.some((h) => p.collections.includes(h));
+  // Prefer products whose own description has usage steps or bullet points.
+  const strictOk = c.cols.some((col) => c.byCol[col.handle].some((p) => inCols(p) && infoFrom(p)));
+  const { product, col } = nextProduct(c, st, st.tier, (p) => inCols(p) && infoFrom(p, strictOk ? true : false));
+  const cc = copy.collections[col.handle] || copy.default;
+  const info = infoFrom(product, false) || { eyebrow: "GOOD TO KNOW", lead: "Meet", steps: [cc.line] };
+  const name = shortTitle(product.title);
+  const steps = info.steps.map((x) => clip(x));
+  return {
+    id: idFor(st, `info-${slug(product.handle)}`), slot: "info", kind: "info", ref: product.handle,
+    template: "info", theme: cc.theme === "sage" ? "sage" : "", eyebrow: info.eyebrow, headline: `${info.lead} ${name}`,
+    steps, price: priceText(product), images: product.images.slice(0, 1),
+    caption: `${info.lead} ${name} 🌿\n\n${steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\n${priceText(product)} at amotherspassion.ca/products/${product.handle}`,
+    tags: cc.tags,
+  };
+}
+
+function plan(kind, n, catalog, copy, st) {
+  const c = ctx(catalog, copy);
+  const f = { single: planSingle, carousel: planCarousel, info: planInfo }[kind];
+  return Array.from({ length: n }, () => f(c, copy, st));
 }
 
 async function render(items, outDir) {
@@ -120,7 +242,7 @@ async function render(items, outDir) {
     ? fs.readdirSync(P("ads/images")).filter((f) => f.endsWith(".jpg")).map((f) => pathToFileURL(P("ads/images/" + f)).href)
     : [];
   const done = [];
-  for (const [i, it] of items.entries()) {
+  const shoot = async (it, i, file) => {
     await page.goto(pathToFileURL(P("templates/ad.html")).href);
     const images = LOCAL ? it.images.map((_, j) => placeholders[(i + j) % placeholders.length]) : it.images.map((s) => sized(s));
     const logo = pathToFileURL(P("assets/logo.png")).href;
@@ -128,14 +250,25 @@ async function render(items, outDir) {
     const broken = await page.evaluate(
       () => [...document.querySelectorAll(".ad img")].filter((im) => im.offsetParent && !im.naturalWidth).length,
     );
-    if (broken) {
-      console.log(`skip ${it.id}: ${broken} image(s) failed to load`);
+    if (broken) return false;
+    await page.screenshot({ path: P(file), type: "jpeg", quality: 88, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
+    return true;
+  };
+  for (const [i, it] of items.entries()) {
+    const slides = it.slides || [it];
+    const files = [];
+    for (const [j, sl] of slides.entries()) {
+      const file = `${outDir}/${it.id}${it.slides ? `-${j + 1}` : ""}.jpg`;
+      if (!(await shoot(sl, i + j, file))) break;
+      files.push(file);
+    }
+    if (files.length < slides.length) {
+      console.log(`skip ${it.id}: an image failed to load`);
+      for (const f of files) fs.unlinkSync(P(f));
       continue;
     }
-    const file = `${outDir}/${it.id}.jpg`;
-    await page.screenshot({ path: P(file), type: "jpeg", quality: 88, clip: { x: 0, y: 0, width: 1080, height: 1920 } });
-    console.log(`rendered ${file}`);
-    done.push({ ...it, file });
+    console.log(`rendered ${files.join(", ")}`);
+    done.push({ ...it, files });
   }
   await browser.close();
   return done;
@@ -144,30 +277,51 @@ async function render(items, outDir) {
 const [cmd = "ensure", nArg] = process.argv.slice(2);
 const catalog = loadCatalog();
 const copy = readJson("ads/copy.json");
+// How many unposted ads of each kind to keep ready (2 days of queue + margin).
+const WANT = { single: 8, carousel: 8, info: 4 };
+const slotOf = (a) => a.slot || "single";
 
 if (cmd === "sample") {
   const st = { count: 0, col_i: 0, cat_i: 0, used: [] };
-  const items = plan(Number(nArg || 8), catalog, copy, st);
+  const n = Number(nArg || 2);
+  const items = KINDS.flatMap((k) => plan(k, k === "single" ? n * 2 : n, catalog, copy, st));
   await render(items, "ads/samples");
 } else if (cmd === "ensure") {
-  const want = Number(nArg || 24);
+  const scale = Number(nArg || 0) ? Number(nArg) / 20 : 1;
   const gen = readJson("ads/generated.json", { ads: [] });
-  const next = readJson("ads/state.json", {}).gen_next || 0;
+  const state = readJson("ads/state.json", {});
+  const next = nextByKind(state, gen.ads);
   const st = readJson("ads/gen-state.json", { count: 0, col_i: 0, cat_i: 0, used: [] });
-  let need = want - (gen.ads.length - next);
-  for (let round = 0; need > 0 && round < 5; round++) {
-    const ok = await render(plan(need, catalog, copy, st), "ads/gen");
-    for (const it of ok) {
-      gen.ads.push({ id: it.id, image: `gen/${it.id}.jpg`, caption: it.caption, tags: it.tags, kind: it.kind, ref: it.ref, template: it.template });
+  for (const kind of KINDS) {
+    const want = Math.ceil(WANT[kind] * scale);
+    const have = () => gen.ads.filter((a) => slotOf(a) === kind).length - next[kind];
+    for (let round = 0; have() < want && round < 5; round++) {
+      const ok = await render(plan(kind, want - have(), catalog, copy, st), "ads/gen");
+      for (const it of ok) {
+        const images = it.files.map((f) => f.replace(/^ads\//, ""));
+        gen.ads.push({ id: it.id, slot: kind, image: images[0], ...(images.length > 1 ? { images } : {}), caption: it.caption, tags: it.tags, kind: it.kind, ref: it.ref, template: it.template || "carousel" });
+      }
     }
-    need = want - (gen.ads.length - next);
+    console.log(`${kind}: ${have()} unposted ready`);
   }
-  // Images for ads posted more than ~60 posts ago are no longer needed by Buffer.
-  for (const a of gen.ads.slice(0, Math.max(0, next - 60))) {
-    const f = P("ads/" + a.image);
-    if (fs.existsSync(f)) fs.unlinkSync(f);
+  // Images for ads posted long ago are no longer needed by Buffer.
+  for (const kind of KINDS) {
+    const list = gen.ads.filter((a) => slotOf(a) === kind);
+    for (const a of list.slice(0, Math.max(0, next[kind] - 30))) {
+      for (const img of a.images || [a.image]) {
+        const f = P("ads/" + img);
+        if (fs.existsSync(f)) fs.unlinkSync(f);
+      }
+    }
   }
   writeJson("ads/generated.json", gen);
   writeJson("ads/gen-state.json", st);
-  console.log(`Generated ads ready: ${gen.ads.length - next} unposted (of ${gen.ads.length} total).`);
+}
+
+// Per-kind position of the next unposted generated ad. Older state used one
+// counter (gen_next) when every generated ad was a single image.
+export function nextByKind(state, ads) {
+  const n = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
+  if (!state.gen_next_by_kind && state.gen_next) n.single = ads.slice(0, state.gen_next).filter((a) => slotOf(a) === "single").length;
+  return n;
 }
