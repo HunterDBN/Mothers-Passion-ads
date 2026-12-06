@@ -23,7 +23,8 @@ jobs:
           npm i --no-save playwright@1.49.1
           npx playwright install --with-deps chromium
       - name: Render samples
-        run: rm -f ads/samples/*.jpg
+        run: |
+          rm -f ads/samples/*.jpg
           node scripts/generate.mjs sample 2
       - name: Commit samples
         run: |
