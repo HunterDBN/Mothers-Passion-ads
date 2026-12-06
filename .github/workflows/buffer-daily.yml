@@ -4,7 +4,8 @@ name: Buffer daily ads
 # 7:30 AM, 12:15 PM, 3:30 PM, 5:30 PM and 8:30 PM Vancouver time, as many days ahead as
 # Buffer's queue limit allows (free plan: 10 per channel, about 2 days). As each post
 # goes out a slot frees up and the next run refills it. The last step checks Buffer
-# and fails the run (GitHub emails the owner) if any channel is running low.
+# and fails the run (GitHub emails the owner) unless every slot left today and all
+# 5 of tomorrow's are scheduled on both channels.
 on:
   schedule:
     - cron: "7 */2 * * *"
@@ -61,5 +62,4 @@ jobs:
         if: github.event.inputs.dry_run != '1'
         env:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
-          MIN_QUEUED: "5"
         run: node scripts/buffer.mjs check
