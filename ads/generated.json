@@ -643,6 +643,24 @@
       "kind": "info",
       "ref": "17-tall-garden-bed-kit-9-in-1",
       "template": "info"
+    },
+    {
+      "id": "g0061-car-men-s-clothing",
+      "slot": "carousel",
+      "image": "gen/g0061-car-men-s-clothing-1.jpg",
+      "images": [
+        "gen/g0061-car-men-s-clothing-1.jpg",
+        "gen/g0061-car-men-s-clothing-2.jpg",
+        "gen/g0061-car-men-s-clothing-3.jpg",
+        "gen/g0061-car-men-s-clothing-4.jpg",
+        "gen/g0061-car-men-s-clothing-5.jpg",
+        "gen/g0061-car-men-s-clothing-6.jpg"
+      ],
+      "caption": "Something for Him, Too 💗 Swipe through our picks, from $24.99 to $74.99 CAD:\n\n• Frostbite Large): $24.99 CAD\n• United By Blue Mens Selby Organic Cotton Shorts: $69.99 CAD\n• Mully Snapback: $29.99 CAD\n• Royal Robbins Men's Classic Billy Goat Shorts: $74.99 CAD\n\nShop them all at amotherspassion.ca/collections/men-s-clothing",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "carousel",
+      "ref": "men-s-clothing",
+      "template": "carousel"
     }
   ]
 }
