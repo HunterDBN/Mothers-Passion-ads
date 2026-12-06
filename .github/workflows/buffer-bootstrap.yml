@@ -44,13 +44,13 @@ jobs:
         run: node scripts/buffer.mjs discover
 
       - name: Install Playwright
-        if: contains(github.event.head_commit.message, '[schedule]')
+        if: (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         run: |
           npm i --no-save playwright@1.49.1
           npx playwright install --with-deps chromium
 
       - name: Generate catalog ads
-        if: contains(github.event.head_commit.message, '[schedule]')
+        if: (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         run: |
           node scripts/generate.mjs ensure 24
           git pull --rebase || true
@@ -58,15 +58,20 @@ jobs:
           git diff --cached --quiet || (git commit -m "Generate catalog ads" && git push)
 
       - name: Fill the Buffer queue
-        if: contains(github.event.head_commit.message, '[schedule]')
+        if: (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         env:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
           IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/ads/images
         run: node scripts/buffer.mjs fill
 
       - name: Save rotation state
-        if: always() && contains(github.event.head_commit.message, '[schedule]')
+        if: always() && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[schedule]'))
         run: |
           git pull --rebase || true
           git add ads/state.json
           git diff --cached --quiet || (git commit -m "Update ad rotation state" && git push)
+
+      - name: Check the queue is healthy
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+        run: node scripts/buffer.mjs check
