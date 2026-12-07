@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T14:43:41.610Z",
+ "fetched": "2026-12-07T11:21:06.913Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 206,
+   "count": 207,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -36,11 +36,11 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
+    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
     "sultan-herbal-tea-cubes",
-    "valerian-root-100-natural-pure-dried-herb-loose-tea",
-    "chamomile-herbal-tea-rayhana"
+    "valerian-root-100-natural-pure-dried-herb-loose-tea"
    ]
   },
   {
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 56,
+   "count": 55,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 56,
+   "count": 55,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 178,
+   "count": 179,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -141,11 +141,11 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
+    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "bergamot-chamomile-bubble-bath",
     "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
-    "sultan-herbal-tea-cubes",
-    "valerian-root-100-natural-pure-dried-herb-loose-tea"
+    "sultan-herbal-tea-cubes"
    ]
   },
   {
@@ -195,7 +195,7 @@
    "title": "Jewelry",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/jewelry-logo_8c6e3fee-4070-47ce-9462-aca5d0bbc20f.png?v=1788232635",
    "description": "",
-   "count": 222,
+   "count": 223,
    "sample": [
     "bark-elegance-jewelry-set",
     "seashell-radiance-jewelry-set",
@@ -328,7 +328,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 654,
+   "count": 653,
    "sample": [
     "birthday-cake-bath-bomb",
     "sand-sol-bath-bomb",
@@ -370,7 +370,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 314,
+   "count": 313,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -834,6 +834,32 @@
    "blurb": "Rayhana’s Hibiscus Tea Flowers are made from hand-selected whole blossoms, dried gently to preserve their vibrant color and bold tart flavor. Naturally caffeine-free, this herbal infusion is perfect served hot or iced, offering a refreshing, tangy taste with a beautiful ruby-red hue. Ingredients: Whole Dried Hibiscus Flowers Preparation: Steep 1 tablespoon of hibiscus in hot water (95°C) for 5–7 m",
    "points": [],
    "howto": "Steep 1 tablespoon of hibiscus in hot water (95°C) for 5–7 minutes. Enjoy hot or let cool and serve over ice.",
+   "collections": [
+    "candles-self-care",
+    "herbs"
+   ]
+  },
+  {
+   "handle": "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
+   "title": "Wild Mallow Herbal Tea – Whole Purple Mallow Flowers by Rayhana Organics",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "3.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana3.jpg?v=1788443723",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana2.jpg?v=1788443722",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana4.jpg?v=1788443722"
+   ],
+   "blurb": "Vibrant purple wild mallow flowers, delicately handpicked and naturally dried to preserve their soft floral aroma and soothing character. This caffeine-free herbal tea brews into a beautiful violet infusion that’s gentle on the palate and calming to the senses. Ideal on its own or blended with other herbs for a peaceful cup. Ingredients: 100% Wild Mallow Flowers (Malva sylvestris) Preparation: Use",
+   "points": [],
+   "howto": "Use 1–2 teaspoons per cup of hot water (not boiling). Steep for 5–7 minutes covered. Strain and enjoy. For best color and aroma, avoid boiling directly.",
    "collections": [
     "candles-self-care",
     "herbs"
@@ -6883,7 +6909,7 @@
     "Shopify Collective"
    ],
    "price": "619.99",
-   "compare_at": null,
+   "compare_at": "1312.86",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
@@ -7254,7 +7280,7 @@
     "Shopify Collective"
    ],
    "price": "599.99",
-   "compare_at": null,
+   "compare_at": "967.14",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
@@ -25435,6 +25461,35 @@
    ]
   },
   {
+   "handle": "satio",
+   "title": "Satio",
+   "type": "Colliers",
+   "vendor": "HoraceJewelry",
+   "tags": [
+    "HoraceJewelry",
+    "Shopify Collective"
+   ],
+   "price": "32.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7829_fdbfdba9-11eb-49c9-956e-7f4ef201b7c9.jpg?v=1788235568",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7829_fdbfdba9-11eb-49c9-956e-7f4ef201b7c9.jpg?v=1788235568",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7822_e9fc3b18-05b5-46d6-99a5-f1a308eaa4a9.jpg?v=1788235568",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie2_8939d386-a3b8-4b6b-a8b1-fa9ebec46a3b.png?v=1788235568",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie_38d39319-e50a-4f12-bac0-6db455693a57.png?v=1788235568"
+   ],
+   "blurb": "Collier près du cou composé d'une chaîne à petites billes doubles. Un basic original qui se porte seul ou avec d'autres colliers. Matériaux Acier inoxydable plaqué or 18k Dimensions Longueur minimum: 39cm Longueur maximum: 44cm Entretien Ce bijou est résistant à l'eau. Même si l'acier inoxydable est très robuste, voici quelques conseils pour prendre soin de votre bijou: Enlevez votre bijou lors d’",
+   "points": [
+    "Enlevez votre bijou lors d’activités qui pourraient le tirer ou l’accrocher",
+    "Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf",
+    "Entreposez votre bijou à l’abri du soleil et de l’humidité"
+   ],
+   "howto": null,
+   "collections": [
+    "jewelry-1"
+   ]
+  },
+  {
    "handle": "spira",
    "title": "Spira",
    "type": "Boucles d'oreilles",
@@ -36909,33 +36964,6 @@
    ]
   },
   {
-   "handle": "canuck-sleeveless",
-   "title": "Canuck - Sleeveless",
-   "type": "Women's Sleeveless Polo",
-   "vendor": "Shop Out Of Bounds",
-   "tags": [
-    "Shop Out Of Bounds",
-    "Shopify Collective"
-   ],
-   "price": "59.99",
-   "compare_at": "69.99",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Photoroom_20260514_065005.png?v=1788166193",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Photoroom_20260514_065005.png?v=1788166193"
-   ],
-   "blurb": "Repeating red maple leaves give Canuck a direct, graphic Canadian identity. The bold motif reads clearly from across the fairway without becoming overly busy. This sleeveless golf polo combines that individual design with lightweight performance for comfortable movement through every swing. Performance & Fit Athletic women’s sleeveless fit; consult the size guide before ordering Lightweight and br",
-   "points": [
-    "Athletic women’s sleeveless fit; consult the size guide before ordering",
-    "Lightweight and breathable",
-    "4-way stretch for unrestricted movement",
-    "Moisture-wicking and wrinkle-resistant"
-   ],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "oh-canada-sleeveless",
    "title": "Oh Canada - Sleeveless",
    "type": "Women's Sleeveless Polo",
@@ -46494,39 +46522,6 @@
     "Humidity: Adapts well to normal indoor humidity.",
     "Soil: Use a well-draining potting mix.",
     "Pothos Manjula – Wavy, variegated leaves with shades of green and white."
-   ],
-   "howto": null,
-   "collections": [
-    "garden-outdoor",
-    "frontpage",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "citrus-meyer-lemon",
-   "title": "Citrus Meyer Lemon",
-   "type": "Citrus",
-   "vendor": "Mygreenscape | Buy Plants Online",
-   "tags": [
-    "Mygreenscape | Buy Plants Online",
-    "Shopify Collective"
-   ],
-   "price": "60.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CitrusMeyerLemon.jpg?v=1788162533",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CitrusMeyerLemon.jpg?v=1788162533",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CitrusMeyerLemon_Closeup.jpg?v=1788162534",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Citrus_Meyer_Lemon_TopSideView.jpg?v=1788162534",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Citrus_Meyer_Lemon_Closeup_Flower.jpg?v=1788162534"
-   ],
-   "blurb": "Level: Moderate / Fragrant Blooms & Sweet Fruit ☀️ Full Sun 💧 Keep Moist 🍋 Thin-Skinned Lemons 🍽️ Edible Citrus Meyer Lemon Citrus Meyer Lemon (Citrus × meyeri) is a beloved hybrid between a true lemon and a sweet mandarin orange, with glossy green foliage, fragrant white blossoms, and tangy-sweet fruit. This compact citrus tree brings year-round cheer and the unmistakable scent of fresh lemons",
-   "points": [
-    "Light: Requires at least 6 hours of direct sunlight daily. Grow near a sunny window or use a grow light indoors.",
-    "Water: Keep soil evenly moist but not soggy. Let the top inch dry between waterings.",
-    "Humidity: Enjoys higher humidity. Mist leaves occasionally or place near a humidifier during winter.",
-    "Soil: Use a well-draining potting mix with perlite or sand for aeration.",
-    "Chinese Pomelo – Large and sweet-tart, with rich cultural heritage."
    ],
    "howto": null,
    "collections": [
