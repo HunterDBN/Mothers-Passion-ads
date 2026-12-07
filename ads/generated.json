@@ -671,6 +671,24 @@
       "kind": "tip",
       "ref": "dogs-cats",
       "template": "info"
+    },
+    {
+      "id": "g0063-car-new-age-beauty-technology",
+      "slot": "carousel",
+      "image": "gen/g0063-car-new-age-beauty-technology-1.jpg",
+      "images": [
+        "gen/g0063-car-new-age-beauty-technology-1.jpg",
+        "gen/g0063-car-new-age-beauty-technology-2.jpg",
+        "gen/g0063-car-new-age-beauty-technology-3.jpg",
+        "gen/g0063-car-new-age-beauty-technology-4.jpg",
+        "gen/g0063-car-new-age-beauty-technology-5.jpg",
+        "gen/g0063-car-new-age-beauty-technology-6.jpg"
+      ],
+      "caption": "Spa Results at Home 💗 Swipe through our picks, from $595.00 to $7,199.00 CAD:\n\n• Foreo FAQ™102 RF Radio Frequency EMS & LED: $889.00 CAD\n• Embers Sauna Blanket: $595.00 CAD\n• Pro 2400: $4,399.00 CAD\n• Pro 3600: $7,199.00 CAD\n\nShop them all at amotherspassion.ca/collections/new-age-beauty-technology",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "carousel",
+      "ref": "new-age-beauty-technology",
+      "template": "carousel"
     }
   ]
 }

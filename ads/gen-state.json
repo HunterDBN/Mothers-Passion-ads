@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 64,
   "col_i": 5,
   "cat_i": 11,
   "used": [
@@ -40,8 +40,8 @@
     "chamomile-herbal-tea-rayhana",
     "17-tall-garden-bed-kit-9-in-1"
   ],
-  "prod_n": 79,
-  "car_i": 11,
+  "prod_n": 83,
+  "car_i": 12,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -108,6 +108,12 @@
       "united-by-blue-mens-selby-organic-cotton-shorts",
       "mully-snapback-black",
       "royal-robbins-mens-classic-billy-goat-shorts-size-30"
+    ],
+    "new-age-beauty-technology": [
+      "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
+      "embers-sauna-blanket",
+      "pro-2400",
+      "pro-3600"
     ]
   },
   "info_n": 6,
