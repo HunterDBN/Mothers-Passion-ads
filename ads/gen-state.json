@@ -1,5 +1,5 @@
 {
-  "count": 62,
+  "count": 63,
   "col_i": 5,
   "cat_i": 11,
   "used": [
@@ -110,7 +110,7 @@
       "royal-robbins-mens-classic-billy-goat-shorts-size-30"
     ]
   },
-  "info_n": 5,
-  "tier": "high",
-  "tip_i": 1
+  "info_n": 6,
+  "tier": "low",
+  "tip_i": 2
 }

@@ -661,6 +661,16 @@
       "kind": "carousel",
       "ref": "men-s-clothing",
       "template": "carousel"
+    },
+    {
+      "id": "g0062-tip-dogs-cats",
+      "slot": "info",
+      "image": "gen/g0062-tip-dogs-cats.jpg",
+      "caption": "Help Your Cat Love a New Cat Tree 💡\n\n1. Place it near a window, where your cat already likes to sit.\n2. Rub a little catnip or a favourite toy on the platforms.\n3. Reward every climb with praise or a treat.\n\nFind dogs & cats favourites at amotherspassion.ca/collections/dogs-cats",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "tip",
+      "ref": "dogs-cats",
+      "template": "info"
     }
   ]
 }
