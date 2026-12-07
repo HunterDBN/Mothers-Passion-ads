@@ -87,13 +87,27 @@
     },
     "2026-12-08 15:30": {
       "ad": "g0056-info-wolfmode-77-oversized-tee-war-black",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-08 17:30": {
+      "ad": "g0022-cat-frontpage",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-08 20:30": {
+      "ad": "g0047-car-dogs-cats",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 22,
-    "carousel": 1,
+    "single": 23,
+    "carousel": 2,
     "info": 1
   }
 }
