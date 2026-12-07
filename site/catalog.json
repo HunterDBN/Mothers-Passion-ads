@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T11:21:06.913Z",
+ "fetched": "2026-12-07T23:32:56.289Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 179,
+   "count": 178,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -328,7 +328,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 653,
+   "count": 652,
    "sample": [
     "birthday-cake-bath-bomb",
     "sand-sol-bath-bomb",
@@ -22841,28 +22841,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Kasara-size-wipes-scented.jpg?v=1788236076"
    ],
    "blurb": "Experience everyday elegance with Kasara Atelier’s signature rose-pink box, featuring 60 premium wet wipes infused with 10 distinct and luxurious scents. Each fragrance is thoughtfully represented in six individual sachets, offering a curated sensory journey in every box. Designed to cleanse, sanitize, and subtly perfume the hands, these wipes combine practicality with a refined touch. Their compa",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "qust-al-hindi-powder-indian-costus-root",
-   "title": "Qust al Hindi Powder - Indian Costus Root",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "11.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076"
-   ],
-   "blurb": "Rayhana Qust al Hindi Powder, also known as Oud al Hindi or Indian Costus Root, is a natural herbal powder with a long history of traditional use. Finely ground from carefully selected roots, it carries a warm, earthy aroma and slightly bitter taste. This versatile powder can be incorporated into herbal blends, teas, or natural lifestyle preparations. With its distinctive flavor and aroma, Qust al",
    "points": [],
    "howto": null,
    "collections": [
@@ -45996,37 +45974,6 @@
    ],
    "blurb": "A warm and inviting centerpiece that brings soft light and natural materials to larger dining and living spaces. The BALLO 6-Light pendant was made for the spaces where people gather. Six ribbed glass pendants hang at varying heights, creating a composition that feels relaxed, balanced, and welcoming above the table below. Whether placed over a dining table or kitchen island, BALLO helps make the ",
    "points": [],
-   "howto": null,
-   "collections": [
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "nicol-scandinavian-drum-pendant-light-for-dining-room-bedroom",
-   "title": "Nicol Scandinavian Drum Pendant Light for Dining Room & Bedroom",
-   "type": "Pendant Light Fixtures",
-   "vendor": "LumoCrafts",
-   "tags": [
-    "LumoCrafts",
-    "Shopify Collective"
-   ],
-   "price": "184.97",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Nicol_w6xtjiw6xtjiw6xt.png?v=1788162908",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Nicol_w6xtjiw6xtjiw6xt.png?v=1788162908",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4799_NICOL_A.jpg?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4799_NICOL_B.jpg?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4799_NICOL_D.jpg?v=1788162908"
-   ],
-   "blurb": "Soft, ambient lighting for bedrooms, dining areas, and cozy spaces. Part of the NICOL Collection, this drum pendant is designed to bring a calm, even glow into the space. It works well over dining tables, in bedrooms, or anywhere you want softer, more relaxed lighting. The layered shade combines light wood-look veneer with a perforated black inner detail, giving the fixture a sense of depth while ",
-   "points": [
-    "Soft, diffused light that feels warm and comfortable",
-    "Ideal for bedrooms, small dining tables, and reading corners",
-    "Layered shade with perforated inner detail adds depth and texture",
-    "Warm wood-look finish balanced with modern black accents",
-    "Compact design that works well in smaller spaces"
-   ],
    "howto": null,
    "collections": [
     "trending-deals-1"
