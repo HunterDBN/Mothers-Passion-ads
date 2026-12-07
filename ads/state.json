@@ -101,12 +101,19 @@
     },
     "2026-12-08 20:30": {
       "ad": "g0047-car-dogs-cats",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-09 07:30": {
+      "ad": "g0023-womens-printed-3d-effect-knitted-cardiga",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 23,
+    "single": 24,
     "carousel": 2,
     "info": 1
   }
