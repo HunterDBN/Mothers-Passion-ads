@@ -136,12 +136,19 @@
     },
     "2026-12-09 20:30": {
       "ad": "g0049-car-garden-outdoor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-10 07:30": {
+      "ad": "g0025-sand-sol-bath-bomb",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 25,
+    "single": 26,
     "carousel": 4,
     "info": 2
   }
