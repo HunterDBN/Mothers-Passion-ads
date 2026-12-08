@@ -40,12 +40,15 @@ function shortTitle(t) {
 }
 
 // ---------- planning ----------
-// Three kinds of post (Hunter, Dec 2026: 5 a day = 2 single, 2 carousel, 1 educational):
-//   single   - one image: a product (arch / frame / sale) or, every 4th, a 2x2 category grid
-//   carousel - cover + 4 products (2 lower- and 2 higher-priced) + shop slide, one post
-//   info     - educational: how to use a product, why we love it, or a category how-to tip
+// Kinds of post (Hunter, Dec 8 2026: carousel-first, each explaining the product):
+//   explain  - product carousel: cover, what it does, how to use it, why you'll love it, shop slide
+//   carousel - category carousel: cover grid + 4 products (2 lower- and 2 higher-priced) + shop slide
+//   single   - one image: a product or, every 4th, a 2x2 category grid
+//   info     - one-image tip / how-to (kept for older state; not scheduled by default)
 // Prices alternate between the lower and upper half of the catalog so every day mixes both.
-export const KINDS = ["single", "carousel", "info"];
+// Every image uses templates/ad.html, which keeps the logo, headline, price and website
+// inside the area TikTok and Facebook never cover (see the comment at the top of it).
+export const KINDS = ["explain", "carousel", "single", "info"];
 
 function ctx(catalog, copy) {
   if (ctx.cache) return ctx.cache;
@@ -94,14 +97,11 @@ function productSlide(product, col, copy, st, extra = {}) {
   const name = shortTitle(product.title);
   const sale = product.compare_at && Number(product.compare_at) > Number(product.price);
   st.prod_n = (st.prod_n || 0) + 1;
-  const template = sale ? "sale" : st.prod_n % 2 ? "arch" : "frame";
   const pct = sale ? Math.round((1 - product.price / product.compare_at) * 100) : 0;
   return {
-    template, theme: template === "sale" ? "" : cc.theme === "sage" ? "sage" : "",
-    eyebrow: cc.eyebrow, headline: name, quote: cc.quotes[Math.floor(st.prod_n / 2) % cc.quotes.length],
+    template: "hero", eyebrow: cc.eyebrow, headline: name,
     price: priceText(product), was: sale ? money(product.compare_at) : "",
-    price_num: money(product.price), was_line: sale ? `WAS ${money(product.compare_at)} CAD` : "",
-    save: pct >= 5 ? `SAVE ${pct}%` : "SALE",
+    save: sale ? (pct >= 5 ? `SAVE ${pct}%` : "SALE") : "", note: "",
     images: product.images.slice(0, 1), name, sale, ...extra,
   };
 }
@@ -121,8 +121,8 @@ function planSingle(c, copy, st) {
     const ps = four.map((p) => Number(p.price)).sort((a, b) => a - b);
     return {
       id: idFor(st, `cat-${slug(col.handle)}`), slot: "single", kind: "category", ref: col.handle,
-      template: "cat", theme: cc.theme === "blush" ? "blush" : "",
-      eyebrow: cc.eyebrow, headline: cc.headline, sub: `${cc.sub} From ${money(ps[0])} to ${money(ps[3])} CAD.`, shop: `Shop ${col.title} →`,
+      template: "grid",
+      eyebrow: cc.eyebrow, headline: cc.headline, sub: `${cc.sub} From ${money(ps[0])} to ${money(ps[3])} CAD.`,
       images: four.map((p) => p.image),
       caption: `${cc.headline} 💗\n\n${cc.sub}\n\n${four.map((p) => `• ${shortTitle(p.title)}: ${priceText(p)}`).join("\n")}\n\nShop ${col.title} at amotherspassion.ca/collections/${col.handle}`,
       tags: cc.tags,
@@ -158,11 +158,10 @@ function planCarousel(c, copy, st) {
   const range = `From ${money(ps[0])} to ${money(ps[3])} CAD`;
   const n = picks.length + 2;
   const id = idFor(st, `car-${slug(col.handle)}`);
-  const theme = cc.theme === "sage" ? "sage" : "";
   const slides = [
-    { template: "cat", theme: cc.theme === "blush" ? "blush" : "", eyebrow: cc.eyebrow, headline: cc.headline, sub: range, shop: "SWIPE TO SHOP →", images: picks.map((p) => p.image), count: `1/${n}` },
+    { template: "grid", eyebrow: cc.eyebrow, headline: cc.headline, sub: `${range}  ·  Swipe →`, images: picks.map((p) => p.image), count: `1/${n}` },
     ...picks.map((p, i) => productSlide(p, col, copy, st, { count: `${i + 2}/${n}` })),
-    { template: "end", theme, headline: `Shop ${col.title}`, range, sub: "LINK IN BIO", images: picks.map((p) => p.image), count: `${n}/${n}` },
+    { template: "end", headline: `Shop ${cc.eyebrow.toLowerCase().replace(/(^|[\s&-])\S/g, (m) => m.toUpperCase())}`, range, sub: "Tap the link in our bio", images: picks.map((p) => p.image), count: `${n}/${n}` },
   ];
   return {
     id, slot: "carousel", kind: "carousel", ref: col.handle, slides,
@@ -172,7 +171,7 @@ function planCarousel(c, copy, st) {
 }
 
 const noEmoji = (t) => String(t || "").replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "").replace(/\s+/g, " ").trim();
-// Whole sentences only (the stored blurb is cut at 400 characters, so the last one may be partial).
+// Whole sentences only (the stored blurb is cut at 700 characters, so the last one may be partial).
 const sentences = (t) => (noEmoji(t).match(/[^.!?]+[.!?]+/g) || []).map((x) => x.trim()).filter((x) => /^[A-Z0-9]/.test(x));
 const clip = (t, n = 150) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "") + "…");
 
@@ -204,8 +203,8 @@ function planInfo(c, copy, st) {
     const product = list.find((p) => isHigh(p, c.median) === (st.tier === "high")) || list[0];
     return {
       id: idFor(st, `tip-${slug(col.handle)}`), slot: "info", kind: "tip", ref: col.handle,
-      template: "info", theme: cc.theme === "sage" ? "sage" : "", eyebrow: "WELLNESS TIP", headline: tip.headline,
-      steps: tip.steps, price: `Featured: ${shortTitle(product.title)}, ${priceText(product)}`, images: product.images.slice(0, 1),
+      template: "text", eyebrow: "WELLNESS TIP", headline: tip.headline,
+      steps: tip.steps, images: product.images.slice(0, 1),
       caption: `${tip.headline} 💡\n\n${tip.steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nFind ${col.title.toLowerCase()} favourites at amotherspassion.ca/collections/${col.handle}`,
       tags: cc.tags,
     };
@@ -220,16 +219,69 @@ function planInfo(c, copy, st) {
   const steps = info.steps.map((x) => clip(x));
   return {
     id: idFor(st, `info-${slug(product.handle)}`), slot: "info", kind: "info", ref: product.handle,
-    template: "info", theme: cc.theme === "sage" ? "sage" : "", eyebrow: info.eyebrow, headline: `${info.lead} ${name}`,
-    steps, price: priceText(product), images: product.images.slice(0, 1),
+    template: "text", eyebrow: info.eyebrow, headline: `${info.lead} ${name}`,
+    steps, images: product.images.slice(0, 1),
     caption: `${info.lead} ${name} 🌿\n\n${steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\n${priceText(product)} at amotherspassion.ca/products/${product.handle}`,
+    tags: cc.tags,
+  };
+}
+
+// ---------- explainer carousel ----------
+// Five slides about one product. Text comes from the product's own description where it
+// has enough (sentences, usage directions, bullet points) and from the category's
+// "use" / "why" lines in ads/copy.json otherwise, so every slide always has something useful.
+const usable = (x) => x.length >= 20 && x.length <= 170 && !/https?:|www\.|@|\b(?:sku|upc|isbn)\b/i.test(x);
+// Drop spec lines, headings run into prose ("Why You Need It Grow longer...") and shouting.
+const prose = (x) => usable(x) && !x.includes(":") && !/^\d/.test(x) && !/(?:\b[A-Z][\w’']*\s+){6,}/.test(x) && !/(?:\b[A-Z]{2,}\b[\s+&·]*){3,}/.test(x);
+function whatItDoes(p, cc) {
+  const s = sentences(p.blurb).filter(prose);
+  let out = "";
+  for (const x of s) { if ((out + " " + x).length > 230) break; out = (out + " " + x).trim(); }
+  return out || cc.line;
+}
+function howToUse(p, cc) {
+  if (p.howto) {
+    const steps = sentences(p.howto).filter(usable).slice(0, 3);
+    if (steps.length >= 2) return steps.map((x) => clip(x, 110));
+  }
+  return cc.use;
+}
+function whyLove(p, cc) {
+  const pts = (p.points || []).map(noEmoji).filter((x) => x.length >= 12 && x.length <= 110 && !/:\s*\S{0,12}$/.test(x));
+  const out = pts.slice(0, 2);
+  for (const w of cc.why) if (out.length < 3) out.push(w);
+  return out.map((x) => clip(x.replace(/\.$/, "") + ".", 110));
+}
+const richness = (p) => (p.howto ? 2 : 0) + ((p.points || []).length >= 2 ? 1 : 0) + (sentences(p.blurb).filter(prose).length >= 1 ? 2 : 0);
+
+function planExplain(c, copy, st) {
+  st.tier = st.tier === "high" ? "low" : "high";
+  const ok = (p) => richness(p) >= 2 && !p.collections.every((h) => h === "partner-promo-check-out-digital-book-library");
+  const { product, col } = nextProduct(c, st, st.tier, ok);
+  const cc = { ...copy.default, ...(copy.collections[col.handle] || {}) };
+  const name = shortTitle(product.title);
+  const sale = product.compare_at && Number(product.compare_at) > Number(product.price);
+  const img = (i) => [product.images[i % product.images.length]];
+  const what = whatItDoes(product, cc), how = howToUse(product, cc), why = whyLove(product, cc);
+  const priceLine = sale ? `${money(product.price)} CAD (was ${money(product.compare_at)})` : priceText(product);
+  const cover = productSlide(product, col, copy, st, { note: "SWIPE TO LEARN MORE  →", count: "1/5" });
+  const slides = [
+    cover,
+    { template: "text", eyebrow: name.toUpperCase(), headline: "What it does", para: what, images: img(1), count: "2/5" },
+    { template: "text", eyebrow: name.toUpperCase(), headline: "How to use it", steps: how, images: img(2), count: "3/5" },
+    { template: "text", eyebrow: name.toUpperCase(), headline: "Why you'll love it", steps: why, ticks: true, images: img(3), count: "4/5" },
+    { template: "end", cls: "one", headline: "Ready to try it?", range: priceLine, sub: "Tap the link in our bio", images: img(0), count: "5/5" },
+  ];
+  return {
+    id: idFor(st, `exp-${slug(product.handle)}`), slot: "explain", kind: "explain", ref: product.handle, slides,
+    caption: `${name} ✨\n\nWhat it does: ${what}\n\nHow to use it:\n${how.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nWhy you'll love it:\n${why.map((x) => `• ${x}`).join("\n")}\n\n${priceLine} at amotherspassion.ca/products/${product.handle}`,
     tags: cc.tags,
   };
 }
 
 function plan(kind, n, catalog, copy, st) {
   const c = ctx(catalog, copy);
-  const f = { single: planSingle, carousel: planCarousel, info: planInfo }[kind];
+  const f = { single: planSingle, carousel: planCarousel, info: planInfo, explain: planExplain }[kind];
   return Array.from({ length: n }, () => f(c, copy, st));
 }
 
@@ -245,7 +297,7 @@ async function render(items, outDir) {
   const shoot = async (it, i, file) => {
     await page.goto(pathToFileURL(P("templates/ad.html")).href);
     const images = LOCAL ? it.images.map((_, j) => placeholders[(i + j) % placeholders.length]) : it.images.map((s) => sized(s));
-    const logo = pathToFileURL(P("assets/logo.png")).href;
+    const logo = pathToFileURL(P("assets/site/header-logo.png")).href; // the logo on the website and TikTok profile
     await page.evaluate((d) => window.render(d), { ...it, images, logo });
     const broken = await page.evaluate(
       () => [...document.querySelectorAll(".ad img")].filter((im) => im.offsetParent && !im.naturalWidth).length,
@@ -278,20 +330,32 @@ const [cmd = "ensure", nArg] = process.argv.slice(2);
 const catalog = loadCatalog();
 const copy = readJson("ads/copy.json");
 // How many unposted ads of each kind to keep ready (2 days of queue + margin).
-const WANT = { single: 8, carousel: 8, info: 4 };
+// Daily mix (buffer.mjs SLOT_KIND): 3 explainer carousels, 1 category carousel, 1 single.
+const WANT = { explain: 12, carousel: 4, single: 4, info: 0 };
 const slotOf = (a) => a.slot || "single";
+const STYLE = 2; // bump when the look changes so unposted old-look ads are re-made
 
 if (cmd === "sample") {
   const st = { count: 0, col_i: 0, cat_i: 0, used: [] };
   const n = Number(nArg || 2);
-  const items = KINDS.flatMap((k) => plan(k, k === "single" ? n * 2 : n, catalog, copy, st));
-  await render(items, "ads/samples");
+  const items = KINDS.flatMap((k) => plan(k, k === "explain" ? n * 2 : n, catalog, copy, st));
+  await render(items, process.env.SAMPLE_DIR || "ads/samples");
 } else if (cmd === "ensure") {
   const scale = Number(nArg || 0) ? Number(nArg) / 20 : 1;
   const gen = readJson("ads/generated.json", { ads: [] });
   const state = readJson("ads/state.json", {});
   const next = nextByKind(state, gen.ads);
   const st = readJson("ads/gen-state.json", { count: 0, col_i: 0, cat_i: 0, used: [] });
+  // Dec 2026 redesign: unposted ads in the old look are dropped (and re-made in the new one).
+  // Only entries after each kind's posted position go, so Buffer's per-kind counters stay right.
+  for (const kind of KINDS) {
+    const list = gen.ads.filter((a) => slotOf(a) === kind);
+    const stale = new Set(list.slice(next[kind]).filter((a) => (a.style || 1) < STYLE));
+    if (!stale.size) continue;
+    for (const a of stale) for (const img of a.images || [a.image]) { const f = P("ads/" + img); if (fs.existsSync(f)) fs.unlinkSync(f); }
+    gen.ads = gen.ads.filter((a) => !stale.has(a));
+    console.log(`${kind}: dropped ${stale.size} unposted ads in the old style`);
+  }
   for (const kind of KINDS) {
     const want = Math.ceil(WANT[kind] * scale);
     const have = () => gen.ads.filter((a) => slotOf(a) === kind).length - next[kind];
@@ -299,7 +363,7 @@ if (cmd === "sample") {
       const ok = await render(plan(kind, want - have(), catalog, copy, st), "ads/gen");
       for (const it of ok) {
         const images = it.files.map((f) => f.replace(/^ads\//, ""));
-        gen.ads.push({ id: it.id, slot: kind, image: images[0], ...(images.length > 1 ? { images } : {}), caption: it.caption, tags: it.tags, kind: it.kind, ref: it.ref, template: it.template || "carousel" });
+        gen.ads.push({ id: it.id, slot: kind, image: images[0], ...(images.length > 1 ? { images } : {}), caption: it.caption, tags: it.tags, kind: it.kind, ref: it.ref, template: it.template || "carousel", style: STYLE });
       }
     }
     console.log(`${kind}: ${have()} unposted ready`);
@@ -321,7 +385,7 @@ if (cmd === "sample") {
 // Per-kind position of the next unposted generated ad. Older state used one
 // counter (gen_next) when every generated ad was a single image.
 export function nextByKind(state, ads) {
-  const n = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
+  const n = { single: 0, carousel: 0, info: 0, explain: 0, ...(state.gen_next_by_kind || {}) };
   if (!state.gen_next_by_kind && state.gen_next) n.single = ads.slice(0, state.gen_next).filter((a) => slotOf(a) === "single").length;
   return n;
 }
