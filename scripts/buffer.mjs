@@ -3,7 +3,7 @@
 //
 // Commands:
 //   node scripts/buffer.mjs discover            List the Buffer channels this token can post to.
-//   node scripts/buffer.mjs check               Fail (exit 1) if any channel has fewer than MIN_QUEUED posts scheduled.
+//   node scripts/buffer.mjs check               Fail (exit 1) unless every slot left today and all of tomorrow is scheduled on every channel.
 //   node scripts/buffer.mjs fill [days]         Queue 5 posts/day (2 single, 2 carousel, 1 educational) from today through N days ahead (default 14),
 //                                               stopping at Buffer's queue limit. Safe to run repeatedly.
 //
@@ -214,6 +214,7 @@ async function fill(daysArg) {
   const genPath = path.join(ROOT, "ads/generated.json");
   const generated = fs.existsSync(genPath) ? readJson("ads/generated.json").ads : [];
   const ads = [...generated, ...legacy];
+  const skip = new Set(fs.existsSync(path.join(ROOT, "ads/skip.json")) ? readJson("ads/skip.json") : []);
   const state = loadState();
   // Per-kind position in generated.json (older state had one gen_next counter for singles only).
   const nextKind = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
@@ -223,6 +224,32 @@ async function fill(daysArg) {
     : (await listChannels()).filter((c) => SERVICES.includes(c.service));
   if (channels.length === 0) throw new Error(`No ${SERVICES.join("/")} channels found in Buffer.`);
 
+  // Self-repair: a slot marked done whose post is no longer scheduled in Buffer (it failed,
+  // or was deleted) is re-queued. Only when Buffer could be read in full, to avoid duplicates.
+  if (!DRY) {
+    try {
+      const have = await scheduledInBuffer(channels);
+      const cutoff = Date.now() + GRACE_MS;
+      const gaps = [];
+      let matched = 0;
+      for (const [key, rec] of Object.entries(state.slots)) {
+        const due = vancouverToUtc(key.slice(0, 10), key.slice(11)).getTime();
+        if (due <= cutoff || !SLOTS.includes(key.slice(11))) continue;
+        for (const ch of channels) {
+          if (!(rec.done || []).includes(ch.service)) continue;
+          if (covers(have[ch.id], due)) matched += 1; else gaps.push([key, rec, ch]);
+        }
+      }
+      // Sanity guard: if nothing we scheduled can be matched, the comparison itself is off; don't touch anything.
+      if (gaps.length && !matched) console.log(`::warning::None of ${gaps.length} scheduled slots matched Buffer's queue; skipping self-repair.`);
+      else for (const [key, rec, ch] of gaps) {
+        console.log(`::warning::${key} ${ch.service} was marked scheduled but is not in Buffer. Re-queuing it.`);
+        rec.done = rec.done.filter((s) => s !== ch.service);
+      }
+    } catch (e) {
+      console.log(`::warning::Could not read Buffer's queue for self-repair: ${e.message.slice(0, 200)}`);
+    }
+  }
   const today = vancouverToday();
   const now = Date.now();
   let created = 0;
@@ -245,7 +272,8 @@ async function fill(daysArg) {
         let picked = null;
         for (const kind of [SLOT_KIND[slot] || "single", "single"]) {
           const list = generated.filter((a) => (a.slot || "single") === kind);
-          const gi = nextKind[kind] || 0;
+          let gi = nextKind[kind] || 0;
+          while (gi < list.length && skip.has(list[gi].id)) gi += 1; // ads pulled by hand (ads/skip.json)
           if (gi < list.length) { picked = list[gi]; nextKind[kind] = gi + 1; break; }
         }
         state.gen_next_by_kind = nextKind;
@@ -297,57 +325,77 @@ async function fill(daysArg) {
   if (failures.length) { console.log(`${failures.length} failure(s).`); process.exitCode = 1; }
 }
 
-// Health check: ask Buffer how many posts are actually scheduled per channel and
-// fail loudly (non-zero exit, so the GitHub run goes red and emails) if any channel
-// is running low. Falls back to ads/state.json if the posts query is unavailable.
+// Every scheduled post in Buffer for these channels: { channelId: Set(dueAt ms) }.
+// Throws if Buffer can't be read, so callers never act on a partial picture.
+// Buffer may round times slightly, so a slot counts as covered within 2 minutes.
+const covers = (set, ms) => [...set].some((t) => Math.abs(t - ms) <= 2 * 60 * 1000);
+async function scheduledInBuffer(channels) {
+  const out = Object.fromEntries(channels.map((c) => [c.id, new Set()]));
+  const data = await gql(`query { account { organizations { id } } }`);
+  for (const org of data.account.organizations || []) {
+    let after = null;
+    for (let page = 0; ; page++) {
+      if (page >= 40) throw new Error("too many pages of scheduled posts");
+      const d = await gql(
+        `query Q($input: PostsInput!, $first: Int, $after: String) { posts(input: $input, first: $first, after: $after) { edges { node { id channelId dueAt } } pageInfo { hasNextPage endCursor } } }`,
+        { first: 50, after, input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
+      );
+      for (const e of d.posts?.edges || []) out[e.node.channelId]?.add(new Date(e.node.dueAt).getTime());
+      if (!d.posts?.pageInfo?.hasNextPage) break;
+      after = d.posts.pageInfo.endCursor;
+    }
+  }
+  return out;
+}
+
+// Slots that must already be in Buffer: every slot left today (more than GRACE away)
+// and all of tomorrow, Vancouver time. With 5 a day this is at most 10 per channel,
+// which always fits Buffer's free-plan cap of 10 scheduled posts per channel.
+const GRACE_MS = 30 * 60 * 1000;
+function requiredSlots() {
+  const today = vancouverToday();
+  const now = Date.now();
+  const out = [];
+  for (const date of [today, addDays(today, 1)]) {
+    for (const slot of SLOTS) {
+      const due = vancouverToUtc(date, slot);
+      if (due.getTime() > now + GRACE_MS) out.push({ key: `${date} ${slot}`, date, due });
+    }
+  }
+  return out;
+}
+
+// Health check: every required slot (rest of today + all of tomorrow) must have a
+// scheduled post in Buffer on every channel. Any gap fails the run (red X, GitHub email).
 async function check() {
-  const min = Number(process.env.MIN_QUEUED || 5);
   const channels = (await listChannels()).filter((c) => SERVICES.includes(c.service));
   if (channels.length < SERVICES.length) {
     console.log(`::error::Only found ${channels.map((c) => c.service).join(",") || "no"} channel(s) in Buffer; expected ${SERVICES.join(",")}. Reconnect the missing channel in Buffer.`);
     process.exitCode = 1;
   }
-  const counts = {};
-  let source = "buffer";
+  let have;
   try {
-    const data = await gql(`query { account { organizations { id } } }`);
-    for (const org of data.account.organizations || []) {
-      let after = null;
-      for (let page = 0; page < 20; page++) {
-        const d = await gql(
-          `query Q($input: PostsInput!, $first: Int, $after: String) { posts(input: $input, first: $first, after: $after) { edges { node { id channelId dueAt } } pageInfo { hasNextPage endCursor } } }`,
-          { first: 50, after, input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
-        );
-        for (const e of d.posts?.edges || []) {
-          const c = counts[e.node.channelId] ||= { n: 0, last: null };
-          c.n += 1;
-          if (!c.last || e.node.dueAt > c.last) c.last = e.node.dueAt;
-        }
-        if (!d.posts?.pageInfo?.hasNextPage) break;
-        after = d.posts.pageInfo.endCursor;
-      }
-    }
+    have = await scheduledInBuffer(channels);
   } catch (e) {
-    source = "state.json";
-    console.log(`::warning::Could not read scheduled posts from Buffer (${e.message.slice(0, 300)}). Using ads/state.json instead.`);
-    const st = loadState();
-    const now = Date.now();
-    for (const [k, rec] of Object.entries(st.slots)) {
-      const due = vancouverToUtc(k.slice(0, 10), k.slice(11));
-      if (due.getTime() <= now) continue;
-      for (const ch of channels) if ((rec.done || []).includes(ch.service)) {
-        const c = counts[ch.id] ||= { n: 0, last: null };
-        c.n += 1;
-        if (!c.last || due.toISOString() > c.last) c.last = due.toISOString();
-      }
-    }
+    console.log(`::error::Could not read scheduled posts from Buffer: ${e.message.slice(0, 300)}`);
+    process.exitCode = 1;
+    return;
   }
+  const req = requiredSlots();
   for (const ch of channels) {
-    const c = counts[ch.id] || { n: 0, last: null };
-    const until = c.last ? new Date(c.last).toLocaleString("en-CA", { timeZone: TZ, dateStyle: "medium", timeStyle: "short" }) : "nothing";
-    const line = `${ch.service}:${ch.name.trim()} has ${c.n} post(s) scheduled, last one ${until} (${TZ}) [source: ${source}]`;
-    if (c.n < min) { console.log(`::error::LOW QUEUE ${line}. Need at least ${min}.`); process.exitCode = 1; }
-    else console.log(`OK ${line}`);
+    const set = have[ch.id];
+    const byDay = {};
+    const missing = [];
+    for (const r of req) {
+      const ok = covers(set, r.due.getTime());
+      byDay[r.date] ||= { ok: 0, need: 0 };
+      byDay[r.date].need += 1;
+      if (ok) byDay[r.date].ok += 1; else missing.push(r.key);
+    }
+    const days = Object.entries(byDay).map(([d, v]) => `${d}: ${v.ok}/${v.need}`).join(", ");
+    const label = `${ch.service}:${ch.name.trim()} (${set.size} scheduled in total)`;
+    if (missing.length) { console.log(`::error::MISSING POSTS ${label}. ${days}. Missing: ${missing.join(", ")} (${TZ})`); process.exitCode = 1; }
+    else console.log(`OK ${label}. ${days} (${TZ})`);
   }
 }
 
