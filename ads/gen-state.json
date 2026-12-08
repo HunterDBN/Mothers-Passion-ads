@@ -1,6 +1,6 @@
 {
-  "count": 64,
-  "col_i": 5,
+  "count": 67,
+  "col_i": 6,
   "cat_i": 11,
   "used": [
     "birthday-cake-bath-bomb",
@@ -38,10 +38,11 @@
     "wolfmode_77-oversized-tee-war-black",
     "orange-creamsicle-bubble-bath",
     "chamomile-herbal-tea-rayhana",
-    "17-tall-garden-bed-kit-9-in-1"
+    "17-tall-garden-bed-kit-9-in-1",
+    "citrus-calamondin-orange"
   ],
-  "prod_n": 83,
-  "car_i": 12,
+  "prod_n": 91,
+  "car_i": 14,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -114,9 +115,21 @@
       "embers-sauna-blanket",
       "pro-2400",
       "pro-3600"
+    ],
+    "partner-promo-check-out-digital-book-library": [
+      "digital-product",
+      "complete-business-reset-package",
+      "digital-product-1",
+      "feminine-empowerment-bundle"
+    ],
+    "technology": [
+      "kivo-mask-replacement-straps",
+      "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
+      "kivo-black-out-eye-guards",
+      "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person"
     ]
   },
-  "info_n": 6,
-  "tier": "low",
+  "info_n": 7,
+  "tier": "high",
   "tip_i": 2
 }

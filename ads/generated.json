@@ -689,6 +689,52 @@
       "kind": "carousel",
       "ref": "new-age-beauty-technology",
       "template": "carousel"
+    },
+    {
+      "id": "g0064-car-partner-promo-check-out-digital-book-lib",
+      "slot": "carousel",
+      "image": "gen/g0064-car-partner-promo-check-out-digital-book-lib-1.jpg",
+      "images": [
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-1.jpg",
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-2.jpg",
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-3.jpg",
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-4.jpg",
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-5.jpg",
+        "gen/g0064-car-partner-promo-check-out-digital-book-lib-6.jpg"
+      ],
+      "caption": "Learn Something New Tonight 💗 Swipe through our picks, from $14.99 to $49.99 CAD:\n\n• 8 Days to Authentic Marketing: $14.99 CAD\n• Complete Business Reset Package: $49.99 CAD\n• From Chaos to Sales Success: $14.99 CAD\n• Feminine Empowerment Bundle: $49.99 CAD\n\nShop them all at amotherspassion.ca/collections/partner-promo-check-out-digital-book-library",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "carousel",
+      "ref": "partner-promo-check-out-digital-book-library",
+      "template": "carousel"
+    },
+    {
+      "id": "g0065-car-technology",
+      "slot": "carousel",
+      "image": "gen/g0065-car-technology-1.jpg",
+      "images": [
+        "gen/g0065-car-technology-1.jpg",
+        "gen/g0065-car-technology-2.jpg",
+        "gen/g0065-car-technology-3.jpg",
+        "gen/g0065-car-technology-4.jpg",
+        "gen/g0065-car-technology-5.jpg",
+        "gen/g0065-car-technology-6.jpg"
+      ],
+      "caption": "Wellness, Upgraded 💗 Swipe through our picks, from $17.95 to $1,999.00 CAD:\n\n• Kivo Mask Replacement Straps: $29.95 CAD\n• Blisspod Portable: $249.00 CAD\n• Kivo Black-Out Eye Guards: $17.95 CAD\n• Blisspod Vienna: $1,999.00 CAD\n\nShop them all at amotherspassion.ca/collections/technology",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "carousel",
+      "ref": "technology",
+      "template": "carousel"
+    },
+    {
+      "id": "g0066-info-citrus-calamondin-orange",
+      "slot": "info",
+      "image": "gen/g0066-info-citrus-calamondin-orange.jpg",
+      "caption": "Why We Love Citrus Calamondin Orange 🌿\n\n1. Citrus Key Lime – Classic tangy lime flavor, perfect for container growing and pie-making.\n2. Citrus Meyer Lemon – Sweet, thin-skinned culinary favorite that blooms profusely indoors.\n3. Citrus Persian Lime – Large, seedless, juicy lime variety with robust growth.\n\n$55.00 CAD at amotherspassion.ca/products/citrus-calamondin-orange",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "info",
+      "ref": "citrus-calamondin-orange",
+      "template": "info"
     }
   ]
 }
