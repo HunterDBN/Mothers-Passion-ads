@@ -108,13 +108,41 @@
     },
     "2026-12-09 07:30": {
       "ad": "g0023-womens-printed-3d-effect-knitted-cardiga",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-09 12:15": {
+      "ad": "g0048-car-fur-baby-fits",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-09 15:30": {
+      "ad": "g0057-info-orange-creamsicle-bubble-bath",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-09 17:30": {
+      "ad": "g0024-lockfem-05-hoodie-storm-rose",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-09 20:30": {
+      "ad": "g0049-car-garden-outdoor",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 24,
-    "carousel": 2,
-    "info": 1
+    "single": 25,
+    "carousel": 4,
+    "info": 2
   }
 }
