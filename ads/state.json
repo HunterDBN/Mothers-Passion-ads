@@ -171,13 +171,27 @@
     },
     "2026-12-10 20:30": {
       "ad": "g0051-car-herbs",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-11 07:30": {
+      "ad": "g0027-grapefruit-spearmint-bath-bomb",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-11 12:15": {
+      "ad": "g0052-car-home-outdoor",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 27,
-    "carousel": 6,
+    "single": 28,
+    "carousel": 7,
     "info": 3
   }
 }
