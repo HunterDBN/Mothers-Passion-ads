@@ -1,6 +1,6 @@
 {
-  "count": 67,
-  "col_i": 6,
+  "count": 70,
+  "col_i": 7,
   "cat_i": 11,
   "used": [
     "birthday-cake-bath-bomb",
@@ -10,7 +10,6 @@
     "bios-herbal-soap",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
     "the-noba-cottage-scratchable-cat-house",
-    "ocina",
     "classic-medium-wood-reversible-cutting-board",
     "united-by-blue-mens-selby-organic-cotton-shorts",
     "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
@@ -39,10 +38,11 @@
     "orange-creamsicle-bubble-bath",
     "chamomile-herbal-tea-rayhana",
     "17-tall-garden-bed-kit-9-in-1",
-    "citrus-calamondin-orange"
+    "citrus-calamondin-orange",
+    "propolis-energy-herbal-tea-cubes"
   ],
-  "prod_n": 91,
-  "car_i": 14,
+  "prod_n": 99,
+  "car_i": 16,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -127,9 +127,21 @@
       "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
       "kivo-black-out-eye-guards",
       "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person"
+    ],
+    "trending-deals-1": [
+      "birthday-cake-bath-bomb",
+      "wall-mounted-scratchable-cat-hammock",
+      "eucalyptus-peppermint-magnesium-bath-soak",
+      "teepee-hideout-deluxe-2-level-cat-tree"
+    ],
+    "womens-fancy-dress": [
+      "womens-printed-3d-effect-knitted-cardigan-coat",
+      "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
+      "womens-lightweight-hooded-windbreaker",
+      "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear"
     ]
   },
-  "info_n": 7,
-  "tier": "high",
+  "info_n": 8,
+  "tier": "low",
   "tip_i": 2
 }
