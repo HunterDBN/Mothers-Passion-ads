@@ -143,13 +143,41 @@
     },
     "2026-12-10 07:30": {
       "ad": "g0025-sand-sol-bath-bomb",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-10 12:15": {
+      "ad": "g0050-car-frontpage",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-10 15:30": {
+      "ad": "g0058-tip-candles-self-care",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-10 17:30": {
+      "ad": "g0026-cat-herbs",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-10 20:30": {
+      "ad": "g0051-car-herbs",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 26,
-    "carousel": 4,
-    "info": 2
+    "single": 27,
+    "carousel": 6,
+    "info": 3
   }
 }
