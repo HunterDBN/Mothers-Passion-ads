@@ -1,15 +1,16 @@
 {
- "fetched": "2026-12-07T23:32:56.289Z",
+ "fetched": "2026-12-09T00:39:12.660Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 102,
+   "count": 100,
    "sample": [
     "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "birthday-cake-bath-bomb",
+    "eucalyptus-peppermint-magnesium-bath-soak",
     "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
     "grapefruit-spearmint-bath-bomb",
@@ -18,8 +19,7 @@
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
-    "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
-    "alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36"
+    "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 207,
+   "count": 208,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 55,
+   "count": 56,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -101,9 +101,9 @@
     "calathea-ornata-pinstripe",
     "begonia-maculata",
     "cactus-cereus-fairy-castle",
+    "chinese-evergreen-silver-bay",
     "pothos-majula-epipremnum-aureum-manjula",
-    "chinese-evergreen-spring-snow",
-    "pothos-n-joy"
+    "chinese-evergreen-spring-snow"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 55,
+   "count": 56,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -122,9 +122,9 @@
     "calathea-ornata-pinstripe",
     "begonia-maculata",
     "cactus-cereus-fairy-castle",
+    "chinese-evergreen-silver-bay",
     "pothos-majula-epipremnum-aureum-manjula",
-    "chinese-evergreen-spring-snow",
-    "pothos-n-joy"
+    "chinese-evergreen-spring-snow"
    ]
   },
   {
@@ -328,9 +328,10 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 652,
+   "count": 654,
    "sample": [
     "birthday-cake-bath-bomb",
+    "eucalyptus-peppermint-magnesium-bath-soak",
     "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
     "grapefruit-spearmint-bath-bomb",
@@ -340,8 +341,7 @@
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
     "wall-mounted-scratchable-cat-hammock",
-    "teepee-hideout-deluxe-2-level-cat-tree",
-    "noba-modern-plywood-3-level-cat-tree"
+    "teepee-hideout-deluxe-2-level-cat-tree"
    ]
   },
   {
@@ -370,7 +370,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 313,
+   "count": 312,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -977,6 +977,30 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BirthdayCake.png?v=1788443485"
    ],
    "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "beauty-1",
+    "candles-self-care",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "eucalyptus-peppermint-magnesium-bath-soak",
+   "title": "Eucalyptus + Peppermint Magnesium Bath Soak",
+   "type": "Bath Soak",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "19.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2_fdb93b5f-4d80-49d8-857a-0e6efaceb70d.png?v=1788443485",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2_fdb93b5f-4d80-49d8-857a-0e6efaceb70d.png?v=1788443485"
+   ],
+   "blurb": "A refreshing, mineral-rich magnesium bath soak designed to help revive the senses while leaving skin feeling soft, smooth, and refreshed. Formulated with magnesium chloride, Dead Sea Salt, and Epsom Salt, this blend creates a deeply mineral bath experience inspired by traditional soaking rituals. The addition of eucalyptus and peppermint essential oils delivers a crisp, cooling aroma that feels cl",
    "points": [],
    "howto": null,
    "collections": [
@@ -21798,29 +21822,6 @@
    ]
   },
   {
-   "handle": "sidr-leaves-100-natural-dried-leaves-ورق-السدر",
-   "title": "Sidr Leaves – 100% Natural Dried Leaves ورق السدر",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "7.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana.jpg?v=1788236111",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana.jpg?v=1788236111",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana-benefits.jpg?v=1788236111"
-   ],
-   "blurb": "Sidr leaves are traditionally valued for their natural cleansing and purifying properties. These dried leaves can be used in herbal preparations, natural skincare routines, or as part of traditional practices in many cultures. Known for their fresh, earthy aroma, Sidr leaves are a versatile natural ingredient for those who prefer botanical alternatives in their daily rituals. Key Features 100% pur",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
    "handle": "fragrance-free-black-garlic-shampoo-300-ml-strengthening-anti-hair-loss-care",
    "title": "Fragrance-Free Black Garlic Shampoo – 300 ml | Strengthening & Anti-Hair Loss Care",
    "type": "",
@@ -22841,6 +22842,28 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Kasara-size-wipes-scented.jpg?v=1788236076"
    ],
    "blurb": "Experience everyday elegance with Kasara Atelier’s signature rose-pink box, featuring 60 premium wet wipes infused with 10 distinct and luxurious scents. Each fragrance is thoughtfully represented in six individual sachets, offering a curated sensory journey in every box. Designed to cleanse, sanitize, and subtly perfume the hands, these wipes combine practicality with a refined touch. Their compa",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "qust-al-hindi-powder-indian-costus-root",
+   "title": "Qust al Hindi Powder - Indian Costus Root",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "11.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076"
+   ],
+   "blurb": "Rayhana Qust al Hindi Powder, also known as Oud al Hindi or Indian Costus Root, is a natural herbal powder with a long history of traditional use. Finely ground from carefully selected roots, it carries a warm, earthy aroma and slightly bitter taste. This versatile powder can be incorporated into herbal blends, teas, or natural lifestyle preparations. With its distinctive flavor and aroma, Qust al",
    "points": [],
    "howto": null,
    "collections": [
@@ -25269,35 +25292,6 @@
    ]
   },
   {
-   "handle": "ocina",
-   "title": "Ocina",
-   "type": "Colliers",
-   "vendor": "HoraceJewelry",
-   "tags": [
-    "HoraceJewelry",
-    "Shopify Collective"
-   ],
-   "price": "38.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-1975_866baed7-258e-4ff9-bfd2-fff9e1793455.jpg?v=1788235573",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-1975_866baed7-258e-4ff9-bfd2-fff9e1793455.jpg?v=1788235573",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_6473.jpg?v=1788235573",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-2253_c170d1d8-09f3-4958-8bf6-c1373f2b0e68.jpg?v=1788235573",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie2_7a206b58-98e6-4e1b-b479-90fc9e64d260.png?v=1788235573"
-   ],
-   "blurb": "Collier avec chaîne délicate ornée d'un pendentif en forme de corne/demi-lune et petite perle d'eau douce. Un classique indémodable qui se porte avec tout. Matériaux Acier inoxydable Perle d'eau douce Dimensions Longueur minimum: 42cm Longueur maximum: 47cm Ajustable Entretien Ce bijou est résistant à l'eau. Même si l'acier inoxydable est très robuste, voici quelques conseils pour prendre soin de ",
-   "points": [
-    "Enlevez votre bijou lors d’activités qui pourraient le tirer ou l’accrocher",
-    "Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf",
-    "Entreposez votre bijou à l’abri du soleil et de l’humidité"
-   ],
-   "howto": null,
-   "collections": [
-    "jewelry-1"
-   ]
-  },
-  {
    "handle": "la-nocerra-or",
    "title": "La Nocerra - Or",
    "type": "Bagues",
@@ -25725,6 +25719,31 @@
     "Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf",
     "Entreposez votre bijou à l’abri du soleil et de l’humidité"
    ],
+   "howto": null,
+   "collections": [
+    "jewelry-1"
+   ]
+  },
+  {
+   "handle": "la-agatha-bleu-gris-multi",
+   "title": "La Agatha - Bleu-gris multi",
+   "type": "Barrettes",
+   "vendor": "HoraceJewelry",
+   "tags": [
+    "HoraceJewelry",
+    "Shopify Collective"
+   ],
+   "price": "20.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7255_aacc24d8-00bc-4744-aa62-5292cba1c981.jpg?v=1788235559",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7255_aacc24d8-00bc-4744-aa62-5292cba1c981.jpg?v=1788235559",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7541.png?v=1788235561",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7257.jpg?v=1788235559",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7254.jpg?v=1788235560"
+   ],
+   "blurb": "Pince à cheveux de forme arrondie aux teintes de bleu-gris, orange brulé et beige. La Agatha est solide et est capable de retenir les chevelures les plus denses. Matériaux Acétate Dimensions 10 cm x 5 cm Ces pinces sont faites à partir d'acétate et les motifs peuvent être légèrement différents les uns des autres ainsi que de la photo ce qui les rend uniques! Horace Jewelry",
+   "points": [],
    "howto": null,
    "collections": [
     "jewelry-1"
@@ -42672,31 +42691,6 @@
    "collections": []
   },
   {
-   "handle": "cascade-anorak",
-   "title": "Cascade Anorak",
-   "type": "Outerwear",
-   "vendor": "bäre activewear",
-   "tags": [
-    "bare activewear",
-    "Shopify Collective"
-   ],
-   "price": "160.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/0CEECA51-B0CA-4C58-AD68-F208FFB92CAA.jpg?v=1788165643",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/0CEECA51-B0CA-4C58-AD68-F208FFB92CAA.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/F84CC7E7-CAF4-45E8-AA89-03438140401C.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/813C2BCD-73E4-4931-BB91-203414E1B806.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/959A680F-5FF5-4618-A15A-672B5D56C292.jpg?v=1788165643"
-   ],
-   "blurb": "Introducing the Cascade Anorak - the newest addition to our technical collection. Stay dry with its water resistant design while looking cool with its 1/2 zip. Perfect for any outdoor adventure.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "out-about-bag",
    "title": "Out & About Bag",
    "type": "Accessories",
@@ -44765,37 +44759,6 @@
    ]
   },
   {
-   "handle": "winter-cranberry-soap-bar-clean-refreshing",
-   "title": "Winter Cranberry Soap Bar | Clean & Refreshing",
-   "type": "",
-   "vendor": "Eco Haven",
-   "tags": [
-    "Eco Haven",
-    "Shopify Collective"
-   ],
-   "price": "15.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Winter_Cranberry.jpg?v=1788164374",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Winter_Cranberry.jpg?v=1788164374",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Features_of_Winter_Cranberry.png?v=1788164374",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Winter_Cranberry_Soap_by_Eco_Haven.jpg?v=1788164374",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Winter_Cranberry_Soaps.jpg?v=1788164374"
-   ],
-   "blurb": "Inspired by the crisp freshness of winter berries, this soap blends bright cranberry notes with skin-conditioning oils to create a refreshing yet comforting bathing essential. The formula helps maintain the skin’s natural moisture barrier while delivering a rich, creamy lather that cleanses effectively without leaving skin feeling dry or stripped. The soap is 5oz. Key Skin Benefits Gently cleanses",
-   "points": [
-    "Gently cleanses dirt, oil, and impurities while supporting natural hydration",
-    "Helps soften and smooth skin with moisturizing plant oils",
-    "Creates a refreshing, lightly fruity bathing experience",
-    "Suitable for daily use on hands and body",
-    "Designed for sensitive and normal skin types"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1"
-   ]
-  },
-  {
    "handle": "beeswax-food-bags-2-pack-sustainable-storage-made-simple",
    "title": "Beeswax Food Bags (2-Pack) | Sustainable Storage Made Simple",
    "type": "",
@@ -45031,37 +44994,6 @@
     "Helps maintain scalp comfort and hydration balance",
     "Suitable for daily or regular hair care routines",
     "Ideal for most hair types seeking moisture and smoothness"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1"
-   ]
-  },
-  {
-   "handle": "rosemary-poppy-seed-shampoo-bar-stimulate-cleanse",
-   "title": "Rosemary & Poppy Seed Shampoo Bar | Stimulate & Cleanse",
-   "type": "",
-   "vendor": "Eco Haven",
-   "tags": [
-    "Eco Haven",
-    "Shopify Collective"
-   ],
-   "price": "25.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RosemaryPoppyShampoo.png?v=1788164367",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RosemaryPoppyShampoo.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RosemaryPoppyShampooBar.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RosemaryPoppyBar.png?v=1788164367",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/RosemaryPoppy.png?v=1788164367"
-   ],
-   "blurb": "Clarifying and revitalizing, this shampoo bar combines aromatic rosemary with gently textured poppyseed to help refresh the scalp and remove buildup. Designed for those who prefer a deeper-feeling cleanse, it produces a rich lather that lifts oil and residue while maintaining natural moisture balance. Key Hair Benefits Helps remove excess oil and product buildup Supports a refreshed, balanced scal",
-   "points": [
-    "Helps remove excess oil and product buildup",
-    "Supports a refreshed, balanced scalp feel",
-    "Gently exfoliates to promote a clean scalp surface",
-    "Leaves hair feeling light, clean, and manageable",
-    "Suitable for regular use, especially for oily or active lifestyles"
    ],
    "howto": null,
    "collections": [
@@ -45490,37 +45422,6 @@
     "Comfortable grip supports controlled, everyday cleaning",
     "Suitable for dishes, cookware, utensils, and kitchen surfaces",
     "Designed for regular dishwashing use"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1"
-   ]
-  },
-  {
-   "handle": "japanese-cherry-blossom-soap-bar-gentle-floral-cleanse",
-   "title": "Japanese Cherry Blossom Soap Bar | Gentle Floral Cleanse",
-   "type": "",
-   "vendor": "Eco Haven",
-   "tags": [
-    "Eco Haven",
-    "Shopify Collective"
-   ],
-   "price": "15.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Cherry_Blossom_Soap.jpg?v=1788164361",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Cherry_Blossom_Soap.jpg?v=1788164361",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Japanese_Cherry_Blossom_Soap.jpg?v=1788164361",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Features_of_Japanese_Cherry_Blossom.png?v=1788164361",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/JCB_Soap.jpg?v=1788164362"
-   ],
-   "blurb": "Inspired by the fleeting beauty of cherry blossom season, this soap blends delicate floral notes with skin-conditioning oils to create a luxurious yet practical bathing essential. The formula helps maintain the skin’s natural moisture barrier while delivering a rich, creamy lather that cleanses effectively without leaving skin feeling dry or stripped. This soap weighs approximately 5 oz. Key Skin ",
-   "points": [
-    "Gently cleanses dirt, oil, and impurities while supporting natural hydration",
-    "Helps soften and smooth skin with moisturizing plant oils",
-    "Creates a calming, floral bathing experience",
-    "Suitable for daily use on hands and body",
-    "Designed for sensitive and normal skin types"
    ],
    "howto": null,
    "collections": [
@@ -46370,6 +46271,37 @@
     "Trailing succulent with bead-like leaves, ideal for hanging baskets and shelves.",
     "Stone-like succulents that blend into rocky landscapes.",
     "Features a round shape with golden spines, adding a desert aesthetic to any collection."
+   ],
+   "howto": null,
+   "collections": [
+    "garden-outdoor",
+    "frontpage",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "chinese-evergreen-silver-bay",
+   "title": "Chinese Evergreen Silver Bay",
+   "type": "Aglaonema",
+   "vendor": "Mygreenscape | Buy Plants Online",
+   "tags": [
+    "Mygreenscape | Buy Plants Online",
+    "Shopify Collective"
+   ],
+   "price": "35.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/AglaonemaSilverBay.jpg?v=1788162535",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/AglaonemaSilverBay.jpg?v=1788162535",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Aglaonema_Silver_Bay_Closeup.jpg?v=1788162535"
+   ],
+   "blurb": "Level: Easy / Silver-Toned Leaves ☀️ Medium to Bright Indirect 💧 Let Top Inch Dry ✨ Silvery Foliage 🪨 Compact Size Chinese Evergreen Silver Bay Chinese Evergreen Silver Bay is a stunning tropical houseplant celebrated for its long, glossy green leaves accented with soft silvery markings. Compact, striking, and easy to maintain, it brings a modern and calming touch to indoor spaces. Why People Li",
+   "points": [
+    "Light: Medium to bright indirect light is best. It tolerates lower light but growth may slow.",
+    "Water: Allow the top inch of soil to dry before watering again. Avoid overwatering to prevent root rot.",
+    "Humidity: Adapts well to average indoor humidity.",
+    "Soil: Use a well draining potting mix.",
+    "Chinese Evergreen Red Siam – Bold red and green foliage."
    ],
    "howto": null,
    "collections": [
