@@ -185,13 +185,41 @@
     },
     "2026-12-11 12:15": {
       "ad": "g0052-car-home-outdoor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-11 15:30": {
+      "ad": "g0059-info-chamomile-herbal-tea-rayhana",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-11 17:30": {
+      "ad": "g0028-wall-mounted-scratchable-cat-hammock",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-11 20:30": {
+      "ad": "g0053-car-home-furniture-bed-light",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-12 07:30": {
+      "ad": "g0029-easter-egg-dress-festive-luxury-dog-dres",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 28,
-    "carousel": 7,
-    "info": 3
+    "single": 30,
+    "carousel": 8,
+    "info": 4
   }
 }
