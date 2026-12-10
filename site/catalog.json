@@ -1,25 +1,25 @@
 {
- "fetched": "2026-12-09T00:39:12.660Z",
+ "fetched": "2026-12-10T06:13:10.907Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 100,
+   "count": 97,
    "sample": [
     "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
-    "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
-    "grapefruit-spearmint-bath-bomb",
-    "unicorn-poop-bath-dust",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
-    "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz"
+    "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
+    "alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36",
+    "anteage-md-eye-reset-system",
+    "xyon-nourish-perfecting-hair-oil-for-women"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 208,
+   "count": 205,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 178,
+   "count": 177,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -328,20 +328,20 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 654,
+   "count": 651,
    "sample": [
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
-    "sand-sol-bath-bomb",
     "vanilla-eclipse-bath-bomb",
-    "grapefruit-spearmint-bath-bomb",
-    "unicorn-poop-bath-dust",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
     "wall-mounted-scratchable-cat-hammock",
-    "teepee-hideout-deluxe-2-level-cat-tree"
+    "teepee-hideout-deluxe-2-level-cat-tree",
+    "noba-modern-plywood-3-level-cat-tree",
+    "hut-hideout-2-level-deluxe-cat-tree",
+    "the-hammock-scratchable-cat-house"
    ]
   },
   {
@@ -1030,30 +1030,6 @@
    "collections": []
   },
   {
-   "handle": "sand-sol-bath-bomb",
-   "title": "Sand + Sol Bath Bomb",
-   "type": "Bath Bomb",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "7.50",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sand_Sol_Bath_Bomb.jpg?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sand_Sol_Bath_Bomb.jpg?v=1788443484"
-   ],
-   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "eucalyptus-peppermint-magnesium-bath-bomb",
    "title": "Eucalyptus + Peppermint Magnesium Bath Bomb",
    "type": "Bath Bomb",
@@ -1098,30 +1074,6 @@
    ]
   },
   {
-   "handle": "grapefruit-spearmint-bath-bomb",
-   "title": "Grapefruit + Spearmint Bath Bomb",
-   "type": "Bath Bomb",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "8.50",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_b61c1801-6c98-4650-ad42-5bbbfee81078.jpg?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_b61c1801-6c98-4650-ad42-5bbbfee81078.jpg?v=1788443484"
-   ],
-   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A refreshing bath bomb designed to help you reset, recharge, and unwind. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a revitalizing, spa-like experience while leaving skin feeling soft, smooth, and comfortably hydrated. Made to dissolve beautifully in warm water, it o",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "lavender-lemongrass-bubble-bath",
    "title": "Lavender + Lemongrass Bubble Bath",
    "type": "Bubble Bath",
@@ -1140,30 +1092,6 @@
    "points": [],
    "howto": null,
    "collections": []
-  },
-  {
-   "handle": "unicorn-poop-bath-dust",
-   "title": "Unicorn Poop Bath Dust",
-   "type": "Foaming Bath Dust",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "13.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484"
-   ],
-   "blurb": "SOFTEN + HYDRATE + RELAX Foaming bath dust · Multi-use soak · Bubble + fizz Our famous Foaming Bath Dust... also known as Unicorn Poop Magical, chaotic, and questionably sourced (don’t ask... his name is Fredrick), this fizzy little situation turns your bath into a full-blown experience. Sprinkle it into warm water and watch it erupt into bubbles, foam, colour, and the sweetest candy-like scent. A",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
   },
   {
    "handle": "unicorn-farts-bubble-bath",
@@ -6648,7 +6576,7 @@
     "Shopify Collective"
    ],
    "price": "749.89",
-   "compare_at": "1070.99",
+   "compare_at": "1183.08",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Product_into_studio_catalog_image_202607231427.jpg?v=1788285027",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Product_into_studio_catalog_image_202607231427.jpg?v=1788285027",
@@ -6674,7 +6602,7 @@
     "Shopify Collective"
    ],
    "price": "749.99",
-   "compare_at": "1069.99",
+   "compare_at": "1183.08",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony_Walnut.png?v=1788285027",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony_Walnut.png?v=1788285027",
@@ -6726,7 +6654,7 @@
     "Shopify Collective"
    ],
    "price": "519.90",
-   "compare_at": "939.99",
+   "compare_at": "1119.26",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Legacy-Walnut_005fed80-57fb-482d-9b67-d62d721d6e6e.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Legacy-Walnut_005fed80-57fb-482d-9b67-d62d721d6e6e.png?v=1788285013",
@@ -6754,7 +6682,7 @@
     "Shopify Collective"
    ],
    "price": "249.99",
-   "compare_at": "358.99",
+   "compare_at": "444.62",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony-Walnut_2fdde9b3-fa6a-4cb2-a565-486a9684f71b.png?v=1788285025",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony-Walnut_2fdde9b3-fa6a-4cb2-a565-486a9684f71b.png?v=1788285025",
@@ -6818,7 +6746,7 @@
     "Shopify Collective"
    ],
    "price": "849.99",
-   "compare_at": "1214.99",
+   "compare_at": "1307.68",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony5-Walnut_60404992-97b4-432d-b205-4eab71fef3da.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony5-Walnut_60404992-97b4-432d-b205-4eab71fef3da.png?v=1788285013",
@@ -6876,7 +6804,7 @@
     "Shopify Collective"
    ],
    "price": "159.99",
-   "compare_at": null,
+   "compare_at": "254.55",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Serena-Walnut_52134648-a216-492b-8efb-a96648990b7c.png?v=1788285026",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Serena-Walnut_52134648-a216-492b-8efb-a96648990b7c.png?v=1788285026",
@@ -6907,7 +6835,7 @@
     "Shopify Collective"
    ],
    "price": "609.99",
-   "compare_at": "1120.99",
+   "compare_at": "1207.68",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Transform_product_to_dark_walnut_202607231431.jpg?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Transform_product_to_dark_walnut_202607231431.jpg?v=1788285013",
@@ -6933,7 +6861,7 @@
     "Shopify Collective"
    ],
    "price": "619.99",
-   "compare_at": "1312.86",
+   "compare_at": "1184.29",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bifrost_Walnut.jpg?v=1788285024",
@@ -6988,7 +6916,7 @@
     "Shopify Collective"
    ],
    "price": "189.99",
-   "compare_at": null,
+   "compare_at": "333.32",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Savana1Drawer-Walnut_f6fa2396-1b92-486e-bbef-323639299c01.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Savana1Drawer-Walnut_f6fa2396-1b92-486e-bbef-323639299c01.png?v=1788285013",
@@ -7014,7 +6942,7 @@
     "Shopify Collective"
    ],
    "price": "419.90",
-   "compare_at": null,
+   "compare_at": "982.84",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sierra_Walnut_a6929859-7052-4c86-b943-4f495f1f1a6c.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Sierra_Walnut_a6929859-7052-4c86-b943-4f495f1f1a6c.png?v=1788285014",
@@ -7040,7 +6968,7 @@
     "Shopify Collective"
    ],
    "price": "599.99",
-   "compare_at": "889.99",
+   "compare_at": "1048.38",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Linea-Walnut_2d7b81c4-d6f7-4d43-8b9a-b50b3fcf332c.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Linea-Walnut_2d7b81c4-d6f7-4d43-8b9a-b50b3fcf332c.png?v=1788285013",
@@ -7070,7 +6998,7 @@
     "Shopify Collective"
    ],
    "price": "214.99",
-   "compare_at": null,
+   "compare_at": "349.64",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Savana2Drawer-Walnut_b1053980-52e5-4f6d-acf9-f21646481fe5.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Savana2Drawer-Walnut_b1053980-52e5-4f6d-acf9-f21646481fe5.png?v=1788285013",
@@ -7098,7 +7026,7 @@
     "Shopify Collective"
    ],
    "price": "496.39",
-   "compare_at": "869.57",
+   "compare_at": "874.63",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frida_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frida_Walnut.png?v=1788285014",
@@ -7124,7 +7052,7 @@
     "Shopify Collective"
    ],
    "price": "899.99",
-   "compare_at": "1284.99",
+   "compare_at": "1384.60",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony6-Walnut_bb58f5ff-c53d-48d9-a726-ac8c744e0a8d.png?v=1788285025",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony6-Walnut_bb58f5ff-c53d-48d9-a726-ac8c744e0a8d.png?v=1788285025",
@@ -7156,7 +7084,7 @@
     "Shopify Collective"
    ],
    "price": "1499.99",
-   "compare_at": null,
+   "compare_at": "2142.84",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/H1-TREEHOUSE-MAIN-7ac7af81-b906-4f43-b726-f221c515e4d3-_1.jpg?v=1788285012",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/H1-TREEHOUSE-MAIN-7ac7af81-b906-4f43-b726-f221c515e4d3-_1.jpg?v=1788285012",
@@ -7188,7 +7116,7 @@
     "Shopify Collective"
    ],
    "price": "699.99",
-   "compare_at": "1134.99",
+   "compare_at": "1223.06",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony_TVStand_Walnut_3056a246-36bd-49b9-a3fa-3a5d2b452831.jpg?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Harmony_TVStand_Walnut_3056a246-36bd-49b9-a3fa-3a5d2b452831.jpg?v=1788285013",
@@ -7214,7 +7142,7 @@
     "Shopify Collective"
    ],
    "price": "269.99",
-   "compare_at": "389.99",
+   "compare_at": "385.33",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Laden-Walnut_dad8f7e1-8239-4091-a109-b40e96e4c932.png?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Laden-Walnut_dad8f7e1-8239-4091-a109-b40e96e4c932.png?v=1788285013",
@@ -7240,7 +7168,7 @@
     "Shopify Collective"
    ],
    "price": "799.99",
-   "compare_at": "1270.99",
+   "compare_at": "1369.22",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Edit_image_wood_color_to_202607231433.jpg?v=1788285013",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Edit_image_wood_color_to_202607231433.jpg?v=1788285013",
@@ -7330,7 +7258,7 @@
     "Shopify Collective"
    ],
    "price": "749.99",
-   "compare_at": "1128.99",
+   "compare_at": "1215.37",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Transform_product_to_dark_walnut_202607231432.jpg?v=1788285012",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Transform_product_to_dark_walnut_202607231432.jpg?v=1788285012",
@@ -13594,29 +13522,6 @@
     "trending-deals-1",
     "womens-fitness"
    ]
-  },
-  {
-   "handle": "battle-wrap-wrist-straps-pair-pink",
-   "title": "Battle Wrap Wrist Straps (Pair) - Pink",
-   "type": "Lifting Accessories",
-   "vendor": "Apexwolf",
-   "tags": [
-    "Apexwolf",
-    "Shopify Collective"
-   ],
-   "price": "18.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Wrist_Straps_27.jpg?v=1788239441",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Wrist_Straps_27.jpg?v=1788239441",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/pink1_9f71da22-a97c-415e-b7d6-01ebb65eca38.png?v=1788239442",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/PINK2_e0287d6b-9a6d-48a0-ac39-f90612f3c3f2.png?v=1788239442",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/PINK3_3cbae4fc-e7a1-44cf-bec2-28e878455c9d.png?v=1788239442"
-   ],
-   "blurb": "Lock your wrists. Lift heavier. Zero compromise. The BattleWrap Wrist Straps deliver competition-grade wrist stabilization for serious lifters. Premium cotton construction provides the perfect balance of rigid support and breathable comfort—keeping you locked in through heavy bench presses, overhead work, and max-effort lifts. Adjustable Velcro closure with integrated thumb loop ensures a secure, ",
-   "points": [],
-   "howto": null,
-   "collections": []
   },
   {
    "handle": "tactrace_09-trouser-war-black",
@@ -21677,28 +21582,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Frankincense-Luban-Yemen.jpg?v=1788236115"
    ],
    "blurb": "Rayhana Premium Frankincense Gum, known as Lubān Dhikr , is the first-grade natural resin collected from Boswellia sacra trees in Yemen. This variety is highly valued for its purity — light in color (white to pale green), crystal-like, and free from bark impurities. Traditionally, Lubān Dhikr has been used for its refreshing taste and aroma. It is commonly chewed as a natural gum , producing a sha",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "frankincense-incense-100-pure-natural-boswellia-resin-لبان-البخور",
-   "title": "Frankincense Incense – 100% Pure Natural Boswellia Resin لبان البخور",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "15.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/frankincense-incense-100-pure-natural-boswellia-resin_991c7c55-fa8f-4ec2-a53d-5656386b7cd9.jpg?v=1788236115",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/frankincense-incense-100-pure-natural-boswellia-resin_991c7c55-fa8f-4ec2-a53d-5656386b7cd9.jpg?v=1788236115"
-   ],
-   "blurb": "Frankincense incense is made from the natural resin of the Boswellia tree, traditionally burned for its warm, aromatic fragrance. Valued for centuries across cultures, it is used in homes, temples, and ceremonies for its soothing and spiritual atmosphere. Rayhana’s Frankincense Incense is 100% pure and natural , carefully selected to deliver premium quality and a long-lasting aroma when burned. Pu",
    "points": [],
    "howto": null,
    "collections": [
@@ -45643,7 +45526,7 @@
     "Shopify Collective",
     "WoodForChef"
    ],
-   "price": "189.95",
+   "price": "349.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/1-Classic-Maple-Image1-Produit_4f3e87ac-5220-4894-af32-c9180f716084.png?v=1788163010",
    "images": [
@@ -46319,7 +46202,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "25.00",
+   "price": "45.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pothos_Manjula_Small_e4a95aed-f4ec-44a3-a1aa-ec248938aa93.jpg?v=1788162535",
    "images": [
@@ -46418,7 +46301,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "20.00",
+   "price": "30.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CrocodyllusFern.jpg?v=1788162533",
    "images": [

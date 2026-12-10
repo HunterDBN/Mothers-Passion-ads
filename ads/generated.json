@@ -781,6 +781,24 @@
       "kind": "info",
       "ref": "propolis-energy-herbal-tea-cubes",
       "template": "info"
+    },
+    {
+      "id": "g0070-car-fashion",
+      "slot": "carousel",
+      "image": "gen/g0070-car-fashion-1.jpg",
+      "images": [
+        "gen/g0070-car-fashion-1.jpg",
+        "gen/g0070-car-fashion-2.jpg",
+        "gen/g0070-car-fashion-3.jpg",
+        "gen/g0070-car-fashion-4.jpg",
+        "gen/g0070-car-fashion-5.jpg",
+        "gen/g0070-car-fashion-6.jpg"
+      ],
+      "caption": "Effortless Style for Real Moms 💗 Swipe through our picks, from $9.99 to $159.99 CAD:\n\n• Breakfast Ball: $29.99 CAD\n• Women's Printed 3D-Effect Knitted Cardigan Coat: $79.99 CAD\n• Robe à bretelles: $9.99 CAD\n• Men’s Fleece-Lined Hooded Cardigan Sweater: $159.99 CAD\n\nShop them all at amotherspassion.ca/collections/fashion",
+      "tags": "#MomStyle #WomensFashion",
+      "kind": "carousel",
+      "ref": "fashion",
+      "template": "carousel"
     }
   ]
 }

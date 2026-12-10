@@ -1,5 +1,5 @@
 {
-  "count": 70,
+  "count": 71,
   "col_i": 7,
   "cat_i": 11,
   "used": [
@@ -41,8 +41,8 @@
     "citrus-calamondin-orange",
     "propolis-energy-herbal-tea-cubes"
   ],
-  "prod_n": 99,
-  "car_i": 16,
+  "prod_n": 103,
+  "car_i": 17,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -139,6 +139,12 @@
       "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
       "womens-lightweight-hooded-windbreaker",
       "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear"
+    ],
+    "fashion": [
+      "breakfast-ball-snapback",
+      "womens-printed-3d-effect-knitted-cardigan-coat",
+      "robe-a-bretelles",
+      "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket"
     ]
   },
   "info_n": 8,
