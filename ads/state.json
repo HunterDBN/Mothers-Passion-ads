@@ -241,13 +241,27 @@
     },
     "2026-12-12 20:30": {
       "ad": "g0055-car-kitchen-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 07:30": {
+      "ad": "g0031-dracaena-reflexa-song-of-india-indoor-pl",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 12:15": {
+      "ad": "g0061-car-men-s-clothing",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 31,
-    "carousel": 10,
+    "single": 32,
+    "carousel": 11,
     "info": 5
   }
 }
