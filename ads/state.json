@@ -213,13 +213,41 @@
     },
     "2026-12-12 07:30": {
       "ad": "g0029-easter-egg-dress-festive-luxury-dog-dres",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-12 12:15": {
+      "ad": "g0054-car-jewelry-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-12 15:30": {
+      "ad": "g0060-info-17-tall-garden-bed-kit-9-in-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-12 17:30": {
+      "ad": "g0030-cat-home-outdoor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-12 20:30": {
+      "ad": "g0055-car-kitchen-1",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 30,
-    "carousel": 8,
-    "info": 4
+    "single": 31,
+    "carousel": 10,
+    "info": 5
   }
 }
