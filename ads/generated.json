@@ -799,6 +799,34 @@
       "kind": "carousel",
       "ref": "fashion",
       "template": "carousel"
+    },
+    {
+      "id": "g0071-car-womens-fitness",
+      "slot": "carousel",
+      "image": "gen/g0071-car-womens-fitness-1.jpg",
+      "images": [
+        "gen/g0071-car-womens-fitness-1.jpg",
+        "gen/g0071-car-womens-fitness-2.jpg",
+        "gen/g0071-car-womens-fitness-3.jpg",
+        "gen/g0071-car-womens-fitness-4.jpg",
+        "gen/g0071-car-womens-fitness-5.jpg",
+        "gen/g0071-car-womens-fitness-6.jpg"
+      ],
+      "caption": "Move for You 💗 Swipe through our picks, from $34.99 to $59.99 CAD:\n\n• Apexmode Oversized T-Shirt: $34.99 CAD\n• LOCKFEM_05 Hoodie: $59.99 CAD\n• Silencer 09 Oversize TEE: $34.99 CAD\n• CTRLFORM_01 Full ZIP TOP: $42.99 CAD\n\nShop them all at amotherspassion.ca/collections/womens-fitness",
+      "tags": "#FitMom #Activewear",
+      "kind": "carousel",
+      "ref": "womens-fitness",
+      "template": "carousel"
+    },
+    {
+      "id": "g0072-tip-fur-baby-fits",
+      "slot": "info",
+      "image": "gen/g0072-tip-fur-baby-fits.jpg",
+      "caption": "Getting Your Pet Comfortable in Clothes 💡\n\n1. Measure neck, chest and back length before ordering.\n2. Start with a few minutes at a time, with treats.\n3. Always check they can move, sit and breathe freely.\n\nFind fur baby fits (outfits) favourites at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "tip",
+      "ref": "fur-baby-fits",
+      "template": "info"
     }
   ]
 }
