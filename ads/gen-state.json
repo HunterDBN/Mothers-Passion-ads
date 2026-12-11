@@ -1,6 +1,6 @@
 {
-  "count": 73,
-  "col_i": 7,
+  "count": 76,
+  "col_i": 16,
   "cat_i": 11,
   "used": [
     "birthday-cake-bath-bomb",
@@ -18,8 +18,6 @@
     "vanilla-eclipse-bath-bomb",
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "lockfem_05-hoodie-storm-rose",
-    "sand-sol-bath-bomb",
-    "grapefruit-spearmint-bath-bomb",
     "wall-mounted-scratchable-cat-hammock",
     "easter-egg-dress-festive-luxury-dog-dress",
     "dracaena-reflexa-song-of-india-indoor-plant",
@@ -33,22 +31,26 @@
     "embers-sauna-blanket",
     "digital-product-1",
     "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
-    "unicorn-poop-bath-dust",
     "wolfmode_77-oversized-tee-war-black",
     "orange-creamsicle-bubble-bath",
     "chamomile-herbal-tea-rayhana",
     "17-tall-garden-bed-kit-9-in-1",
     "citrus-calamondin-orange",
-    "propolis-energy-herbal-tea-cubes"
+    "propolis-energy-herbal-tea-cubes",
+    "alphafire-oversized-t-shirt-war-black"
   ],
-  "prod_n": 107,
-  "car_i": 18,
+  "prod_n": 115,
+  "car_i": 20,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
       "event-bulk-classic-taper-beeswax-candle",
       "sand-sol-bath-bomb",
-      "ribbed-ball-candle-trendy-handmade-decoration"
+      "ribbed-ball-candle-trendy-handmade-decoration",
+      "vanilla-eclipse-bath-bomb",
+      "flower-heart-soy-candle-handmade-home-decor-gift",
+      "unicorn-farts-bubble-bath",
+      "flower-pillar-soy-candle-handmade-home-decor-new-home-gift"
     ],
     "dogs-cats": [
       "felt-carpet-replacement-post-with-screw-15-inch",
@@ -151,9 +153,15 @@
       "lockfem_05-hoodie-storm-rose",
       "silencer-09-oversize-tee-tactical-beige",
       "ctrlform_01-full-zip-top-alpha-forest"
+    ],
+    "beauty-1": [
+      "birthday-cake-bath-bomb",
+      "xyon-nourish-perfecting-hair-oil-for-women",
+      "vanilla-eclipse-bath-bomb",
+      "xyon-revitalize-hair-boosting-serum-for-women"
     ]
   },
-  "info_n": 9,
-  "tier": "high",
+  "info_n": 10,
+  "tier": "low",
   "tip_i": 3
 }

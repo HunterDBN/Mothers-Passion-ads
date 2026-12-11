@@ -1,16 +1,15 @@
 {
- "fetched": "2026-12-10T06:13:10.907Z",
+ "fetched": "2026-12-11T18:06:20.777Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 97,
+   "count": 96,
    "sample": [
     "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "birthday-cake-bath-bomb",
-    "eucalyptus-peppermint-magnesium-bath-soak",
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
@@ -19,7 +18,8 @@
     "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
     "alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36",
     "anteage-md-eye-reset-system",
-    "xyon-nourish-perfecting-hair-oil-for-women"
+    "xyon-nourish-perfecting-hair-oil-for-women",
+    "xyon-revitalize-hair-boosting-serum-for-women"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 205,
+   "count": 203,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 177,
+   "count": 176,
    "sample": [
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
@@ -328,10 +328,9 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 651,
+   "count": 649,
    "sample": [
     "birthday-cake-bath-bomb",
-    "eucalyptus-peppermint-magnesium-bath-soak",
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
@@ -341,7 +340,8 @@
     "teepee-hideout-deluxe-2-level-cat-tree",
     "noba-modern-plywood-3-level-cat-tree",
     "hut-hideout-2-level-deluxe-cat-tree",
-    "the-hammock-scratchable-cat-house"
+    "the-hammock-scratchable-cat-house",
+    "inclined-wall-floor-cat-scratcher"
    ]
   },
   {
@@ -370,7 +370,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 312,
+   "count": 311,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -642,29 +642,6 @@
    "blurb": "A classic calming infusion, St. John's Wort Tea by Rayhana is made from carefully dried Hypericum perforatum leaves and flowers. Known for its soothing nature, this herbal tea offers a golden-hued brew with mild earthy flavor, ideal for unwinding in the evening or during stressful days. Ingredients: Dried St. John's Wort (Hypericum perforatum) Preparation: Steep 1 tablespoon of tea in hot water (9",
    "points": [],
    "howto": "Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm.",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
-   "handle": "miswak-herbal-toothpaste-90-ml-natural-care-for-gums-and-enamel",
-   "title": "Miswak Herbal Toothpaste – 90 ml | Natural Care for Gums and Enamel",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "13.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722"
-   ],
-   "blurb": "This herbal toothpaste harnesses the power of miswak extract for effective and natural oral care. Known for its traditional antibacterial properties, miswak helps reduce plaque, protect enamel, and support healthy gums. The fluoride-free formula gently cleanses while leaving your mouth fresh and balanced—perfect for daily use. All ingredients are halal and gluten-free. Contains natural miswak extr",
-   "points": [],
-   "howto": null,
    "collections": [
     "candles-self-care",
     "herbs"
@@ -977,30 +954,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BirthdayCake.png?v=1788443485"
    ],
    "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a rela",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "eucalyptus-peppermint-magnesium-bath-soak",
-   "title": "Eucalyptus + Peppermint Magnesium Bath Soak",
-   "type": "Bath Soak",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "19.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2_fdb93b5f-4d80-49d8-857a-0e6efaceb70d.png?v=1788443485",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2_fdb93b5f-4d80-49d8-857a-0e6efaceb70d.png?v=1788443485"
-   ],
-   "blurb": "A refreshing, mineral-rich magnesium bath soak designed to help revive the senses while leaving skin feeling soft, smooth, and refreshed. Formulated with magnesium chloride, Dead Sea Salt, and Epsom Salt, this blend creates a deeply mineral bath experience inspired by traditional soaking rituals. The addition of eucalyptus and peppermint essential oils delivers a crisp, cooling aroma that feels cl",
    "points": [],
    "howto": null,
    "collections": [
@@ -6653,7 +6606,7 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "519.90",
+   "price": "649.99",
    "compare_at": "1119.26",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Legacy-Walnut_005fed80-57fb-482d-9b67-d62d721d6e6e.png?v=1788285013",
    "images": [
@@ -39549,37 +39502,6 @@
    ]
   },
   {
-   "handle": "manteau-avec-ceinture",
-   "title": "Manteau avec ceinture",
-   "type": "Manteaux",
-   "vendor": "C'est Elle",
-   "tags": [
-    "C'est Elle",
-    "Shopify Collective"
-   ],
-   "price": "129.99",
-   "compare_at": "295.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R.jpg?v=1788165950",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_bleu.jpg?v=1788165950",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R_femme.png?v=1788165950"
-   ],
-   "blurb": "Manteau avec ceinture 3R Arctic Wear – Élégance et Chaleur Préparez-vous à l’hiver québécois avec ce Manteau avec ceinture signé 3R Arctic Wear. Ce modèle allie performance thermique et style raffiné. Il vous protège contre les grands froids tout en sublimant votre silhouette. Choisissez parmi les teintes bleu marine, olive, brun, rouge ou noir. La coupe s’adapte à votre style avec une grande poly",
-   "points": [
-    "Protection thermique supérieure jusqu’à -35°C pour les hivers rudes.",
-    "Double fermeture assurant une isolation optimale contre le vent.",
-    "Style modulable : portez-le cintré ou fluide selon votre envie.",
-    "Fourrure synthétique amovible pour varier les looks facilement.",
-    "Poche intérieure sécurisée par velcro pour vos objets essentiels."
-   ],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "pantalon-en-serge",
    "title": "Pantalon en sergé",
    "type": "Pantalons",
@@ -45795,31 +45717,6 @@
    ]
   },
   {
-   "handle": "tower-wood-pendant-light-for-kitchen-island-bedside-reading-nook",
-   "title": "TOWER Wood Pendant Light for Kitchen Island, Bedside & Reading Nook",
-   "type": "Pendant Light Fixtures",
-   "vendor": "LumoCrafts",
-   "tags": [
-    "LumoCrafts",
-    "Shopify Collective"
-   ],
-   "price": "169.97",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tower_gt0qctgt0qctgt0q.png?v=1788162908",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tower_gt0qctgt0qctgt0q.png?v=1788162908",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10959_TOWER_WOOD_A.jpg?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10959_TOWER_WOOD_P.jpg?v=1788162907",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tower_2g3rb62g3rb62g3r.png?v=1788162908"
-   ],
-   "blurb": "A pendant inspired by the idea of wearable design, where wood and metal elements are stacked together like beads on a necklace, creating a fixture that's as decorative as it is functional. The TOWER pendant blurs the line between lighting and decor. Its stacked wood and metal elements create a silhouette reminiscent of handcrafted jewelry, drawing the eye upward and adding an artistic touch to the",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "formo-linen-flush-mount-ceiling-light-for-bedroom-hallway-living-room",
    "title": "FORMO Linen Flush Mount Ceiling Light for Bedroom, Hallway & Living Room",
    "type": "Ceiling Light Fixtures",
@@ -46202,7 +46099,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "45.00",
+   "price": "25.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pothos_Manjula_Small_e4a95aed-f4ec-44a3-a1aa-ec248938aa93.jpg?v=1788162535",
    "images": [
@@ -46914,7 +46811,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "25.00",
+   "price": "12.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MarbleQueenPothos_Small_8742cba8-5f38-4b78-a622-0d4ee13143dd.jpg?v=1788162525",
    "images": [
