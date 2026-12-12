@@ -255,13 +255,41 @@
     },
     "2026-12-13 12:15": {
       "ad": "g0061-car-men-s-clothing",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 15:30": {
+      "ad": "g0062-tip-dogs-cats",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 17:30": {
+      "ad": "g0032-monstera-adansonii-indoor-plant-for-home",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 20:30": {
+      "ad": "g0063-car-new-age-beauty-technology",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 07:30": {
+      "ad": "g0033-sultan-herbal-tea-cubes",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 32,
-    "carousel": 11,
-    "info": 5
+    "single": 34,
+    "carousel": 12,
+    "info": 6
   }
 }
