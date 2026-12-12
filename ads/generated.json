@@ -873,6 +873,24 @@
       "kind": "info",
       "ref": "alphafire-oversized-t-shirt-war-black",
       "template": "info"
+    },
+    {
+      "id": "g0076-car-dogs-cats",
+      "slot": "carousel",
+      "image": "gen/g0076-car-dogs-cats-1.jpg",
+      "images": [
+        "gen/g0076-car-dogs-cats-1.jpg",
+        "gen/g0076-car-dogs-cats-2.jpg",
+        "gen/g0076-car-dogs-cats-3.jpg",
+        "gen/g0076-car-dogs-cats-4.jpg",
+        "gen/g0076-car-dogs-cats-5.jpg",
+        "gen/g0076-car-dogs-cats-6.jpg"
+      ],
+      "caption": "For the Fur Babies You Love 💗 Swipe through our picks, from $19.99 to $229.99 CAD:\n\n• Wall-Mounted Cat Hammock Felt Replacement: $29.99 CAD\n• The Noba Cottage Scratchable Cat House: $149.99 CAD\n• Noba Zero Cat litter Waste Management System: $19.99 CAD\n• Noba Modern Plywood 3-Level Cat Tree: $229.99 CAD\n\nShop them all at amotherspassion.ca/collections/dogs-cats",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "carousel",
+      "ref": "dogs-cats",
+      "template": "carousel"
     }
   ]
 }
