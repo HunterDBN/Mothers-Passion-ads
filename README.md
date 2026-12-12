@@ -5,11 +5,11 @@ Ad images made in Canva and posted to Facebook and TikTok through Buffer.
 ## How posting works
 
 - `ads/ads.json` lists every ad (id, caption, Canva link). Images live in `ads/images/<id>.jpg`.
-- `.github/workflows/buffer-daily.yml` runs every 2 hours and tops up the Buffer queue (up to 14 days ahead, or until Buffer's queue limit) with 5 posts a day
+- `.github/workflows/buffer-daily.yml` runs about every 2 hours (each run starts the next one itself, with cron as a second trigger) and tops up the Buffer queue (up to 14 days ahead, or until Buffer's queue limit) with 5 posts a day
   (07:30 single, 12:15 carousel, 15:30 educational, 17:30 single, 20:30 carousel)
   at **7:30 AM, 12:15 PM, 3:30 PM, 5:30 PM and 8:30 PM Vancouver time** (DST handled automatically).
   Its last step (`buffer.mjs check`) asks Buffer how many posts are scheduled per channel and fails the run, so GitHub
-  emails you, if any channel has fewer than 5 (about one day) queued. Buffer's free plan caps the queue at 10 posts per channel.
+  emails you, unless every slot left today and all 5 of tomorrow's are scheduled on both channels. Each run also re-queues any slot whose post disappeared from Buffer (failed or deleted). Buffer's free plan caps the queue at 10 posts per channel.
   Each slot posts the next ad in the rotation to both the Facebook page and TikTok.
 - `ads/state.json` remembers where the rotation is and which time slots are already scheduled on each channel, so no slot is ever posted twice.
 - The Buffer token comes from the `BUFFER_ACCESS_TOKEN` repository secret.
