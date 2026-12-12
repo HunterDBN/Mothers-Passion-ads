@@ -4,7 +4,7 @@
 // Commands:
 //   node scripts/buffer.mjs discover            List the Buffer channels this token can post to.
 //   node scripts/buffer.mjs check               Fail (exit 1) if any channel has fewer than MIN_QUEUED posts scheduled.
-//   node scripts/buffer.mjs fill [days]         Queue 5 posts/day (2 single, 2 carousel, 1 educational) from today through N days ahead (default 14),
+//   node scripts/buffer.mjs fill [days]         Queue 5 posts/day (3 explainer carousels, 1 category carousel, 1 single) from today through N days ahead (default 14),
 //                                               stopping at Buffer's queue limit. Safe to run repeatedly.
 //
 // Env:
@@ -21,8 +21,9 @@ const TZ = "America/Vancouver";
 // Peak phone-use times (Vancouver local): morning scroll, lunch, after work, evening wind-down.
 // 15:30 is school pickup / afternoon break, added Dec 2026 for 5 posts a day.
 const SLOTS = ["07:30", "12:15", "15:30", "17:30", "20:30"];
-// What runs in each slot (Hunter, Dec 2026): 2 regular single-image posts, 2 carousels, 1 educational.
-const SLOT_KIND = { "07:30": "single", "12:15": "carousel", "15:30": "info", "17:30": "single", "20:30": "carousel" };
+// What runs in each slot (Hunter, Dec 8 2026: carousel-first, explaining each product):
+// 3 explainer carousels (what it does / how to use / why buy), 1 category carousel, 1 single.
+const SLOT_KIND = { "07:30": "explain", "12:15": "explain", "15:30": "carousel", "17:30": "single", "20:30": "explain" };
 
 const TOKEN = process.env.BUFFER_ACCESS_TOKEN || "";
 const DRY = process.env.DRY_RUN === "1";
@@ -216,7 +217,7 @@ async function fill(daysArg) {
   const ads = [...generated, ...legacy];
   const state = loadState();
   // Per-kind position in generated.json (older state had one gen_next counter for singles only).
-  const nextKind = { single: 0, carousel: 0, info: 0, ...(state.gen_next_by_kind || {}) };
+  const nextKind = { single: 0, carousel: 0, info: 0, explain: 0, ...(state.gen_next_by_kind || {}) };
   if (!state.gen_next_by_kind && state.gen_next) nextKind.single = generated.slice(0, state.gen_next).filter((a) => (a.slot || "single") === "single").length;
   const channels = DRY
     ? SERVICES.map((s) => ({ service: s, name: "dry-run", id: "-" }))

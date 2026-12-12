@@ -11,7 +11,17 @@
       "“Small daily choices create a whole new you.”"
     ],
     "line": "Thoughtfully chosen for healthy moms and happy homes.",
-    "tags": "#MomFinds #ShopSmall"
+    "tags": "#MomFinds #ShopSmall",
+    "use": [
+      "Unbox it and give it a quick look over.",
+      "Use it as part of your everyday routine.",
+      "Make a little moment for yourself while you do."
+    ],
+    "why": [
+      "Chosen with healthy moms and happy homes in mind.",
+      "Thoughtful quality at a fair price.",
+      "Shipped to you from a small Canadian shop."
+    ]
   },
   "collections": {
     "beauty-1": {
@@ -44,6 +54,16 @@
             "Use it last at night so it locks everything in."
           ]
         }
+      ],
+      "use": [
+        "Start with clean skin, morning or night.",
+        "Apply a small amount and press gently into skin.",
+        "Follow with moisturizer, and SPF by day."
+      ],
+      "why": [
+        "Gentle on skin, made for everyday use.",
+        "Turns a busy morning into two minutes of self-care.",
+        "A little luxury that doesn't cost a spa day."
       ]
     },
     "candles-self-care": {
@@ -76,6 +96,16 @@
             "Breathe slowly and let your shoulders drop."
           ]
         }
+      ],
+      "use": [
+        "Pick a quiet moment: after bedtime works wonders.",
+        "Light it, run it, or pour it, and put your phone away.",
+        "Breathe slowly and let ten minutes be just yours."
+      ],
+      "why": [
+        "Turns an ordinary evening into a ritual.",
+        "Lovely scents and simple, feel-good ingredients.",
+        "An easy gift, for her or for yourself."
       ]
     },
     "dogs-cats": {
@@ -100,6 +130,16 @@
             "Reward every climb with praise or a treat."
           ]
         }
+      ],
+      "use": [
+        "Set it up somewhere your pet already loves to be.",
+        "Let them sniff and explore it at their own pace.",
+        "Add a treat or favourite toy to make it theirs."
+      ],
+      "why": [
+        "Made for happy, comfy fur babies.",
+        "Looks good in your home, not just theirs.",
+        "Built to last through daily play."
       ]
     },
     "fur-baby-fits": {
@@ -123,6 +163,16 @@
             "Always check they can move, sit and breathe freely."
           ]
         }
+      ],
+      "use": [
+        "Measure your pet's neck, chest and back length.",
+        "Pick the closest size on the chart.",
+        "Slip it on gently and reward with a treat."
+      ],
+      "why": [
+        "Adorable for photos, holidays and walks.",
+        "Soft fabrics that are comfy to wear.",
+        "A fun way to show off your fur baby's style."
       ]
     },
     "garden-outdoor": {
@@ -147,6 +197,16 @@
             "Feed gently in spring and summer, rest them in winter."
           ]
         }
+      ],
+      "use": [
+        "Find a spot with the right light for it.",
+        "Water when the top inch of soil feels dry.",
+        "Turn it now and then so it grows evenly."
+      ],
+      "why": [
+        "Brings calm, green life into your space.",
+        "Easy to care for, even if you're busy.",
+        "A living gift that keeps growing."
       ]
     },
     "frontpage": {
@@ -171,6 +231,16 @@
             "Open windows daily for fresh air."
           ]
         }
+      ],
+      "use": [
+        "Swap it in where you'd use the usual version.",
+        "Use it daily as part of your home routine.",
+        "Rinse, refill or reuse to make it last."
+      ],
+      "why": [
+        "Fewer harsh chemicals in your home.",
+        "Better for your family and the planet.",
+        "Simple swaps that add up to a healthier home."
       ]
     },
     "herbs": {
@@ -203,6 +273,16 @@
             "Take ten quiet minutes just for you."
           ]
         }
+      ],
+      "use": [
+        "Steep or use as directed on the package.",
+        "Enjoy it warm, slowly, in a quiet moment.",
+        "Make it part of your daily ritual."
+      ],
+      "why": [
+        "Natural ingredients you can feel good about.",
+        "A gentle, calming habit for busy days.",
+        "Small-batch quality at an everyday price."
       ]
     },
     "home-outdoor": {
@@ -216,7 +296,17 @@
         "“Your backyard, your retreat.”"
       ],
       "line": "Made for slow evenings together.",
-      "tags": "#OutdoorLiving #HomeSweetHome"
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "use": [
+        "Pick the spot where you'll use it most.",
+        "Set it up following the included guide.",
+        "Add a cushion, throw or plant to make it yours."
+      ],
+      "why": [
+        "Makes outdoor time more comfortable.",
+        "Built for real family life.",
+        "Turns any corner into a place to relax."
+      ]
     },
     "home-furniture-bed-light": {
       "eyebrow": "HOME, FURNITURE & BED",
@@ -239,6 +329,16 @@
             "Choose soft, breathable bedding."
           ]
         }
+      ],
+      "use": [
+        "Measure your space before it arrives.",
+        "Set it up where the light feels best.",
+        "Style it with a throw or plant to finish the look."
+      ],
+      "why": [
+        "A calm, cozy space you'll love coming home to.",
+        "Quality pieces made to last.",
+        "Easy to style with what you already own."
       ]
     },
     "jewelry-1": {
@@ -262,6 +362,16 @@
             "Store pieces separately so they don't scratch."
           ]
         }
+      ],
+      "use": [
+        "Pair it with a simple neckline or everyday outfit.",
+        "Layer it with your favourites for a fuller look.",
+        "Store it dry and away from perfume to keep it shining."
+      ],
+      "why": [
+        "An easy everyday piece that feels special.",
+        "Makes a thoughtful gift for any mom.",
+        "Effortless style in seconds."
       ]
     },
     "kitchen-1": {
@@ -285,6 +395,16 @@
             "Rub in food-safe oil once a month."
           ]
         }
+      ],
+      "use": [
+        "Wash before first use.",
+        "Use it daily for prep, serving or cooking.",
+        "Hand wash and dry to keep it at its best."
+      ],
+      "why": [
+        "Makes family meals a little easier.",
+        "Quality you can see and feel.",
+        "Looks beautiful on the counter, too."
       ]
     },
     "men-s-clothing": {
@@ -298,7 +418,17 @@
         "“Comfort he'll actually wear.”"
       ],
       "line": "Quality basics for the guys in your life.",
-      "tags": "#MensStyle #GiftsForHim"
+      "tags": "#MensStyle #GiftsForHim",
+      "use": [
+        "Check the size chart for the best fit.",
+        "Wear it on its own or layer it up.",
+        "Wash cold and hang dry to keep its shape."
+      ],
+      "why": [
+        "Comfortable, well-made basics he'll reach for.",
+        "An easy gift for the guys in your life.",
+        "Quality fabrics that last."
+      ]
     },
     "new-age-beauty-technology": {
       "eyebrow": "BEAUTY TECHNOLOGY",
@@ -321,6 +451,16 @@
             "Be consistent: a few minutes, a few times a week."
           ]
         }
+      ],
+      "use": [
+        "Start on clean, dry skin.",
+        "Glide the device slowly over each area as directed.",
+        "Use a few times a week for best results."
+      ],
+      "why": [
+        "Spa-style results at home.",
+        "Just minutes a session.",
+        "Self-care that fits into a busy week."
       ]
     },
     "partner-promo-check-out-digital-book-library": {
@@ -334,7 +474,17 @@
         "“Mom, learning something new.”"
       ],
       "line": "Grow your skills at your own pace.",
-      "tags": "#eBooks #MomBoss #KeepLearning"
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "use": [
+        "Purchase and get instant access.",
+        "Download to your phone, tablet or computer.",
+        "Read a little each day, whenever it suits you."
+      ],
+      "why": [
+        "Instant access, no shipping wait.",
+        "Learn something new in your downtime.",
+        "Great value for a whole library of ideas."
+      ]
     },
     "supplements-vitamins": {
       "eyebrow": "SUPPLEMENTS & VITAMINS",
@@ -348,7 +498,17 @@
       ],
       "line": "Everyday support for your wellness.",
       "tags": "#Supplements #DailyWellness",
-      "prefer": "vitamin|supplement|protein|creatine"
+      "prefer": "vitamin|supplement|protein|creatine",
+      "use": [
+        "Take as directed on the label.",
+        "Pair it with a glass of water and a meal.",
+        "Be consistent for the best results."
+      ],
+      "why": [
+        "Supports your everyday wellness.",
+        "Simple to fit into your routine.",
+        "Talk to your doctor if you're unsure."
+      ]
     },
     "technology": {
       "eyebrow": "WELLNESS TECHNOLOGY",
@@ -371,6 +531,16 @@
             "Start with short sessions and build up."
           ]
         }
+      ],
+      "use": [
+        "Charge it fully before first use.",
+        "Follow the quick-start guide to set it up.",
+        "Use it daily to make life a bit easier."
+      ],
+      "why": [
+        "Smart tech that simplifies busy days.",
+        "Easy to use, no tech skills needed.",
+        "A practical gift anyone will use."
       ]
     },
     "trending-deals-1": {
@@ -384,7 +554,17 @@
         "“Everyone's favourite find.”"
       ],
       "line": "One of our most-loved finds right now.",
-      "tags": "#TrendingNow #Deals"
+      "tags": "#TrendingNow #Deals",
+      "use": [
+        "Check the details and size before ordering.",
+        "Use it as described on the product page.",
+        "Enjoy it, and tell a friend about the deal."
+      ],
+      "why": [
+        "Popular picks at a great price.",
+        "Handpicked finds that are trending now.",
+        "Deals like this don't last long."
+      ]
     },
     "womens-fancy-dress": {
       "eyebrow": "DRESS UP",
@@ -397,7 +577,17 @@
         "“Dressed up, feeling you.”"
       ],
       "line": "For nights out and family photo days.",
-      "tags": "#WomensFashion #OOTD"
+      "tags": "#WomensFashion #OOTD",
+      "use": [
+        "Check the size chart for your best fit.",
+        "Style it with simple heels and a clutch.",
+        "Steam lightly before wearing."
+      ],
+      "why": [
+        "Feel beautiful at your next event.",
+        "Flattering cuts made to move with you.",
+        "An easy outfit for date night or a celebration."
+      ]
     },
     "fashion": {
       "eyebrow": "WOMEN'S FASHION",
@@ -410,7 +600,17 @@
         "“Style for real life.”"
       ],
       "line": "Comfortable, pretty pieces for real life.",
-      "tags": "#MomStyle #WomensFashion"
+      "tags": "#MomStyle #WomensFashion",
+      "use": [
+        "Check the size chart for your best fit.",
+        "Style it with jeans or layer it up.",
+        "Wash gently to keep it looking new."
+      ],
+      "why": [
+        "Comfortable style for real mom life.",
+        "Easy pieces that mix and match.",
+        "Feel put-together in seconds."
+      ]
     },
     "womens-fitness": {
       "eyebrow": "WOMEN'S FITNESS",
@@ -433,6 +633,16 @@
             "Stretch for 5 minutes before bed."
           ]
         }
+      ],
+      "use": [
+        "Start with a short warm-up.",
+        "Use it for a few minutes a day, at your pace.",
+        "Stretch afterwards and stay hydrated."
+      ],
+      "why": [
+        "Fits into a busy mom schedule.",
+        "Helps you feel strong and energized.",
+        "Comfortable, supportive and easy to use."
       ]
     }
   }

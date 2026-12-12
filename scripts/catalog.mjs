@@ -54,7 +54,7 @@ const products = raw
       compare_at: v.compare_at_price && Number(v.compare_at_price) > Number(v.price) ? v.compare_at_price : null,
       image: p.images[0].src,
       images: p.images.slice(0, 4).map((i) => i.src),
-      blurb: strip(p.body_html).slice(0, 400),
+      blurb: strip(p.body_html).slice(0, 700),
       points: points(p.body_html),
       howto: howto(p.body_html),
       collections: [],
