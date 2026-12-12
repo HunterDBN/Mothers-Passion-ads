@@ -234,7 +234,7 @@ const usable = (x) => x.length >= 20 && x.length <= 170 && !/https?:|www\.|@|\b(
 // Drop spec lines, headings run into prose ("Why You Need It Grow longer...") and shouting.
 const prose = (x) => usable(x) && !x.includes(":") && !/^\d/.test(x) && !/(?:\b[A-Z][\w’']*\s+){6,}/.test(x) && !/(?:\b[A-Z]{2,}\b[\s+&·]*){3,}/.test(x);
 function whatItDoes(p, cc) {
-  const s = sentences(p.blurb).filter(prose);
+  const s = sentences(p.blurb).filter(prose).filter((x, i, all) => !(i === 0 && all.length > 1 && /^(?:It|This|They) also\b|^(?:Also|Additionally|Plus)\b/.test(x)));
   let out = "";
   for (const x of s) { if ((out + " " + x).length > 230) break; out = (out + " " + x).trim(); }
   return out || cc.line;
@@ -285,6 +285,36 @@ function plan(kind, n, catalog, copy, st) {
   return Array.from({ length: n }, () => f(c, copy, st));
 }
 
+// Runs in the page after render(). Returns a list of problems (empty = on brand).
+export function brandCheck() {
+  const SAFE = { top: 340, bottom: 1600, left: 40, right: 1040 };
+  const ad = [...document.querySelectorAll(".ad")].find((e) => e.style.display === "block");
+  if (!ad) return ["no layout rendered"];
+  const probs = [];
+  const box = (sel) => {
+    const e = ad.querySelector(sel);
+    if (!e) return null;
+    const r = e.getBoundingClientRect(), cs = getComputedStyle(e);
+    if (!r.width || !r.height || cs.visibility === "hidden" || Number(cs.opacity) < 0.9) return null;
+    return r;
+  };
+  const inSafe = (r) => r.top >= SAFE.top && r.bottom <= SAFE.bottom && r.left >= SAFE.left && r.right <= SAFE.right;
+  const need = (sel, what, text) => {
+    const r = box(sel);
+    if (!r) return probs.push(`${what} missing`);
+    if (!inSafe(r)) probs.push(`${what} outside safe area (${Math.round(r.top)}-${Math.round(r.bottom)})`);
+    if (text && !ad.querySelector(sel).textContent.includes(text)) probs.push(`${what} text wrong`);
+  };
+  const logo = ad.querySelector(".brand img");
+  if (!logo || !logo.naturalWidth) probs.push("logo image did not load");
+  else if (box(".brand img")?.width < 150) probs.push("logo too small");
+  need(".brand img", "logo");
+  need(".brand .wm b", "brand name", "MOTHER");
+  need(".brand .slogan", "slogan", "Healthy Mom");
+  need(".shop span", "website", "amotherspassion.ca");
+  return probs;
+}
+
 async function render(items, outDir) {
   const { chromium } = require("playwright");
   fs.mkdirSync(P(outDir), { recursive: true });
@@ -299,6 +329,10 @@ async function render(items, outDir) {
     const images = LOCAL ? it.images.map((_, j) => placeholders[(i + j) % placeholders.length]) : it.images.map((s) => sized(s));
     const logo = pathToFileURL(P("assets/site/header-logo.png")).href; // the logo on the website and TikTok profile
     await page.evaluate((d) => window.render(d), { ...it, images, logo });
+    // Hard gate (Hunter, Dec 12): never produce an image without the logo, brand name,
+    // slogan and website inside the area TikTok and Facebook never cover. Fails the run.
+    const bad = await page.evaluate(brandCheck);
+    if (bad.length) throw new Error(`Brand check failed for ${file}: ${bad.join("; ")}`);
     const broken = await page.evaluate(
       () => [...document.querySelectorAll(".ad img")].filter((im) => im.offsetParent && !im.naturalWidth).length,
     );
@@ -333,7 +367,7 @@ const copy = readJson("ads/copy.json");
 // Daily mix (buffer.mjs SLOT_KIND): 3 explainer carousels, 1 category carousel, 1 single.
 const WANT = { explain: 12, carousel: 4, single: 4, info: 0 };
 const slotOf = (a) => a.slot || "single";
-const STYLE = 2; // bump when the look changes so unposted old-look ads are re-made
+const STYLE = 3; // bump when the look changes so unposted old-look ads are re-made (3: slogan + brand gate, Dec 12)
 
 if (cmd === "sample") {
   const st = { count: 0, col_i: 0, cat_i: 0, used: [] };
