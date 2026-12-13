@@ -1,7 +1,7 @@
 {
-  "count": 102,
-  "col_i": 17,
-  "cat_i": 12,
+  "count": 127,
+  "col_i": 1,
+  "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
     "teepee-hideout-deluxe-2-level-cat-tree",
@@ -56,10 +56,29 @@
     "digital-product-2",
     "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
     "eucalyptus-peppermint-magnesium-bath-soak",
-    "womens-lightweight-hooded-windbreaker"
+    "womens-lightweight-hooded-windbreaker",
+    "robe-a-bretelles",
+    "alpha-protocol-trouser-war-black",
+    "lavender-lemongrass-magnesium-bath-soak",
+    "ribbed-ball-candle-trendy-handmade-decoration",
+    "noba-scoop-premium-cat-litter-scoop",
+    "rockstar-jacket-stylish-dog-jacket-fashion-pet-outerwear",
+    "pothos-n-joy",
+    "the-original-mossify-mistr™",
+    "energy-tea-citrus-rose-herbal-blend",
+    "jardin-italian-umbrella-br-210-cm-diameter-br-upf50",
+    "wall-mounted-cat-hammock-felt-replacement",
+    "spiro",
+    "mully-snapback-black",
+    "pro-3600",
+    "kivo-mask-replacement-straps",
+    "hut-hideout-2-level-deluxe-cat-tree",
+    "robe-casual",
+    "phase-09-top-iron-forest",
+    "bergamot-chamomile-magnesium-bath-soak"
   ],
-  "prod_n": 158,
-  "car_i": 26,
+  "prod_n": 197,
+  "car_i": 31,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -135,31 +154,51 @@
       "felt-carpet-replacement-post-with-screw-15-inch",
       "wall-mounted-scratchable-cat-hammock",
       "fique-rope-replacement-post-with-screw-15-inch",
-      "teepee-hideout-deluxe-2-level-cat-tree"
+      "teepee-hideout-deluxe-2-level-cat-tree",
+      "noba-scoop-premium-cat-litter-scoop",
+      "the-noba-cottage-scratchable-cat-house",
+      "wall-mounted-cat-hammock-felt-replacement",
+      "noba-modern-plywood-3-level-cat-tree"
     ],
     "jewelry-1": [
       "ocina",
       "spira",
       "la-nocerra-or",
-      "spiro"
+      "spiro",
+      "la-lydia-beige-nacre",
+      "pimento-x-tatoueusee",
+      "la-ciato-argent",
+      "bark-elegance-jewelry-set"
     ],
     "kitchen-1": [
       "classic-medium-wood-reversible-cutting-board",
       "classic-large-wood-reversible-cutting-board",
       "mizu-cutting-board",
-      "classic-extra-large-wood-reversible-cutting-board"
+      "classic-extra-large-wood-reversible-cutting-board",
+      "hatsukokoro-shirasagi-migaki-deba-165-mm",
+      "hatsukokoro-hikari-sld-gyuto-210-mm",
+      "hatsukokoro-hikari-petty-130-mm-gyuto-195-mm",
+      "hatsukokoro-hikari-sld-petty-130mm"
     ],
     "men-s-clothing": [
       "frostbite-large",
       "united-by-blue-mens-selby-organic-cotton-shorts",
       "mully-snapback-black",
-      "royal-robbins-mens-classic-billy-goat-shorts-size-30"
+      "royal-robbins-mens-classic-billy-goat-shorts-size-30",
+      "snake-eyes-large",
+      "united-by-blue-mens-spence-cotton-stretch-athletic-shorts-8-inseam",
+      "maple-camo-large",
+      "columbia-mens-zero-rules-ii-running-shorts-small"
     ],
     "new-age-beauty-technology": [
       "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
       "embers-sauna-blanket",
       "pro-2400",
-      "pro-3600"
+      "pro-3600",
+      "orion-edge-2",
+      "pro-600",
+      "pro-1500",
+      "two-way-stand-1"
     ],
     "partner-promo-check-out-digital-book-library": [
       "digital-product",
@@ -205,7 +244,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
-  "single_n": 5
+  "single_n": 10
 }
