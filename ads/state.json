@@ -283,13 +283,42 @@
     },
     "2026-12-14 07:30": {
       "ad": "g0033-sultan-herbal-tea-cubes",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 12:15": {
+      "ad": "g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 15:30": {
+      "ad": "g0092-car-fur-baby-fits",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 17:30": {
+      "ad": "g0097-digital-product-2",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 20:30": {
+      "ad": "g0078-exp-breakfast-ball-snapback",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 34,
-    "carousel": 12,
-    "info": 6
+    "single": 35,
+    "carousel": 13,
+    "info": 6,
+    "explain": 2
   }
 }
