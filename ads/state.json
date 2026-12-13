@@ -425,6 +425,13 @@
     },
     "2026-12-14 11:00": {
       "ad": "g0143-xone-easter-bunny-set-festive-luxury-pet-acce",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 13:00": {
+      "ad": "g0135-xmas-the-herbalist-s-box",
       "done": []
     }
   },
@@ -434,7 +441,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 8,
+    "xmas": 9,
     "xmas-car": 1,
     "xmas-single": 2
   }
