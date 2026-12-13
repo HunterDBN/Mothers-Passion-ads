@@ -48,7 +48,11 @@ function shortTitle(t) {
 // Prices alternate between the lower and upper half of the catalog so every day mixes both.
 // Every image uses templates/ad.html, which keeps the logo, headline, price and website
 // inside the area TikTok and Facebook never cover (see the comment at the top of it).
-export const KINDS = ["explain", "carousel", "single", "info"];
+export const KINDS = ["explain", "carousel", "single", "info", "xmas", "xmas-car", "xmas-single"];
+// Holiday sale kinds (Hunter, Dec 13 2026): Christmas look, sale-focused, scheduled through
+// HOLIDAY_END (Vancouver date) by buffer.mjs, then the normal mix comes back by itself.
+export const HOLIDAY_END = "2026-12-28";
+const vancouverToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Vancouver" }).format(new Date());
 
 function ctx(catalog, copy) {
   if (ctx.cache) return ctx.cache;
@@ -279,9 +283,86 @@ function planExplain(c, copy, st) {
   };
 }
 
+// ---------- holiday sale ----------
+const onSale = (p) => p.compare_at && Number(p.compare_at) > Number(p.price);
+const pctOff = (p) => Math.round((1 - p.price / p.compare_at) * 100);
+const XM = (sl) => ({ ...sl, cls: `${sl.cls || ""} xmas`.trim() });
+const notDigital = (p) => !p.collections.every((h) => h === "partner-promo-check-out-digital-book-library");
+const XTAGS = "#HolidaySale #ChristmasGifts #GiftsForMom";
+const salePriceLine = (p) => (onSale(p) ? `${money(p.price)} CAD (was ${money(p.compare_at)})` : priceText(p));
+
+function planXmas(c, copy, st) {
+  st.tier = st.tier === "high" ? "low" : "high";
+  const { product, col } = nextProduct(c, st, st.tier, (p) => onSale(p) && notDigital(p) && richness(p) >= 2);
+  const cc = { ...copy.default, ...(copy.collections[col.handle] || {}) };
+  const name = shortTitle(product.title);
+  const img = (i) => [product.images[i % product.images.length]];
+  const what = whatItDoes(product, cc), how = howToUse(product, cc), why = whyLove(product, cc);
+  const priceLine = salePriceLine(product);
+  const save = onSale(product) && pctOff(product) >= 5 ? `Save ${pctOff(product)}% this Christmas` : "Gift it this Christmas";
+  const slides = [
+    productSlide(product, col, copy, st, { eyebrow: "HOLIDAY SALE", note: "SWIPE FOR THE DETAILS  →", count: "1/5" }),
+    { template: "text", eyebrow: name.toUpperCase(), headline: "What it does", para: what, images: img(1), count: "2/5" },
+    { template: "text", eyebrow: name.toUpperCase(), headline: "How to use it", steps: how, images: img(2), count: "3/5" },
+    { template: "text", eyebrow: name.toUpperCase(), headline: "Why it's the perfect gift", steps: why, ticks: true, images: img(3), count: "4/5" },
+    { template: "end", cls: "one", headline: save, range: priceLine, sub: "Order early for Christmas · link in bio", images: img(0), count: "5/5" },
+  ].map(XM);
+  return {
+    id: idFor(st, `xmas-${slug(product.handle)}`), slot: "xmas", kind: "xmas", ref: product.handle, slides,
+    caption: `🎄 HOLIDAY SALE: ${name}, now ${priceLine}\n\nWhat it does: ${what}\n\nHow to use it:\n${how.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nWhy it's the perfect gift:\n${why.map((x) => `• ${x}`).join("\n")}\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/${product.handle}`,
+    tags: `${cc.tags} ${XTAGS}`,
+  };
+}
+
+const X_HEADS = ["Holiday Gifts She'll Love", "Stocking Stuffers on Sale", "Merry & Bright Deals", "Wrapped Up With Love", "Gifts Under the Tree"];
+function planXmasCar(c, copy, st) {
+  const cols = c.catCols.filter((x) => c.byCol[x.handle].filter(onSale).length >= 4 && x.handle !== "partner-promo-check-out-digital-book-library");
+  const pool = cols.length ? cols : c.catCols;
+  st.xcar_i = (st.xcar_i || 0) + 1;
+  const col = pool[st.xcar_i % pool.length];
+  const cc = copy.collections[col.handle] || copy.default;
+  const list = [...c.byCol[col.handle].filter(onSale), ...c.byCol[col.handle].filter((p) => !onSale(p))];
+  st.xcar_used ||= {};
+  const used = new Set(st.xcar_used[col.handle] || []);
+  const take = () => {
+    let p = list.find((x) => !used.has(x.handle));
+    if (!p) { used.clear(); p = list[0]; }
+    used.add(p.handle);
+    return p;
+  };
+  const picks = [take(), take(), take(), take()];
+  st.xcar_used[col.handle] = [...used];
+  const best = Math.max(0, ...picks.filter(onSale).map(pctOff));
+  const n = picks.length + 2;
+  const head = X_HEADS[st.xcar_i % X_HEADS.length];
+  const title = cc.eyebrow.toLowerCase().replace(/(^|[\s&-])\S/g, (m) => m.toUpperCase());
+  const slides = [
+    { template: "grid", eyebrow: `HOLIDAY SALE · ${cc.eyebrow}`, headline: head, sub: `${best >= 5 ? `Up to ${best}% off ${title}` : title}  ·  Swipe →`, images: picks.map((p) => p.image), count: `1/${n}` },
+    ...picks.map((p, i) => productSlide(p, col, copy, st, { eyebrow: "HOLIDAY SALE", count: `${i + 2}/${n}` })),
+    { template: "end", headline: "Shop the Holiday Sale", range: best >= 5 ? `Up to ${best}% off until Dec 28` : "On now until Dec 28", sub: "Order early for Christmas · link in bio", images: picks.map((p) => p.image), count: `${n}/${n}` },
+  ].map(XM);
+  return {
+    id: idFor(st, `xcar-${slug(col.handle)}`), slot: "xmas-car", kind: "xmas-car", ref: col.handle, slides,
+    caption: `🎄 ${head}! Holiday sale on ${title}:\n\n${picks.map((p) => `• ${shortTitle(p.title)}: ${salePriceLine(p)}`).join("\n")}\n\n🎁 Shop them all at amotherspassion.ca/collections/${col.handle}`,
+    tags: `${cc.tags} ${XTAGS}`,
+  };
+}
+
+function planXmasSingle(c, copy, st) {
+  st.tier = st.tier === "high" ? "low" : "high";
+  const { product, col } = nextProduct(c, st, st.tier, (p) => onSale(p) && notDigital(p));
+  const cc = copy.collections[col.handle] || copy.default;
+  const s = XM(productSlide(product, col, copy, st, { eyebrow: "HOLIDAY SALE", note: "ON NOW UNTIL DEC 28" }));
+  return {
+    id: idFor(st, `xone-${slug(product.handle)}`), slot: "xmas-single", kind: "xmas-single", ref: product.handle, ...s,
+    caption: `🎄 HOLIDAY SALE: ${s.name}\n\n${cc.line}\n\nNow ${salePriceLine(product)}\n\n🎁 Shop now at amotherspassion.ca/products/${product.handle}`,
+    tags: `${cc.tags} ${XTAGS}`,
+  };
+}
+
 function plan(kind, n, catalog, copy, st) {
   const c = ctx(catalog, copy);
-  const f = { single: planSingle, carousel: planCarousel, info: planInfo, explain: planExplain }[kind];
+  const f = { single: planSingle, carousel: planCarousel, info: planInfo, explain: planExplain, xmas: planXmas, "xmas-car": planXmasCar, "xmas-single": planXmasSingle }[kind];
   return Array.from({ length: n }, () => f(c, copy, st));
 }
 
@@ -365,14 +446,19 @@ const catalog = loadCatalog();
 const copy = readJson("ads/copy.json");
 // How many unposted ads of each kind to keep ready (2 days of queue + margin).
 // Daily mix (buffer.mjs SLOT_KIND): 3 explainer carousels, 1 category carousel, 1 single.
-const WANT = { explain: 12, carousel: 4, single: 4, info: 0 };
+const HOLIDAY = vancouverToday() <= HOLIDAY_END;
+// Holiday (8 a day, buffer.mjs HOLIDAY_KIND): 6 holiday explainers, 1 holiday category carousel, 1 holiday single.
+const WANT = HOLIDAY
+  ? { xmas: 10, "xmas-car": 2, "xmas-single": 2, explain: 3, carousel: 1, single: 1, info: 0 }
+  : { explain: 12, carousel: 4, single: 4, info: 0, xmas: 0, "xmas-car": 0, "xmas-single": 0 };
 const slotOf = (a) => a.slot || "single";
 const STYLE = 3; // bump when the look changes so unposted old-look ads are re-made (3: slogan + brand gate, Dec 12)
 
 if (cmd === "sample") {
   const st = { count: 0, col_i: 0, cat_i: 0, used: [] };
   const n = Number(nArg || 2);
-  const items = KINDS.flatMap((k) => plan(k, k === "explain" ? n * 2 : n, catalog, copy, st));
+  const kinds = process.env.SAMPLE_KINDS ? process.env.SAMPLE_KINDS.split(",") : KINDS;
+  const items = kinds.flatMap((k) => plan(k, k === "explain" || k === "xmas" ? n * 2 : n, catalog, copy, st));
   await render(items, process.env.SAMPLE_DIR || "ads/samples");
 } else if (cmd === "ensure") {
   const scale = Number(nArg || 0) ? Number(nArg) / 20 : 1;
@@ -419,7 +505,7 @@ if (cmd === "sample") {
 // Per-kind position of the next unposted generated ad. Older state used one
 // counter (gen_next) when every generated ad was a single image.
 export function nextByKind(state, ads) {
-  const n = { single: 0, carousel: 0, info: 0, explain: 0, ...(state.gen_next_by_kind || {}) };
+  const n = { ...Object.fromEntries(KINDS.map((k) => [k, 0])), ...(state.gen_next_by_kind || {}) };
   if (!state.gen_next_by_kind && state.gen_next) n.single = ads.slice(0, state.gen_next).filter((a) => slotOf(a) === "single").length;
   return n;
 }

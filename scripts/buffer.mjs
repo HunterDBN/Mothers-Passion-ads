@@ -25,6 +25,16 @@ const SLOTS = ["07:30", "12:15", "15:30", "17:30", "20:30"];
 // What runs in each slot (Hunter, Dec 8 2026: carousel-first, explaining each product):
 // 3 explainer carousels (what it does / how to use / why buy), 1 category carousel, 1 single.
 const SLOT_KIND = { "07:30": "explain", "12:15": "explain", "15:30": "carousel", "17:30": "single", "20:30": "explain" };
+// Holiday sale (Hunter, Dec 13 2026): 8 posts a day spread through the day, Christmas look,
+// sale-focused, through HOLIDAY_END (Vancouver date). After that the normal 5 come back.
+const HOLIDAY_END = "2026-12-28";
+const HOLIDAY_SLOTS = ["07:00", "09:00", "11:00", "13:00", "15:00", "17:00", "19:00", "21:00"];
+const HOLIDAY_KIND = { "07:00": "xmas", "09:00": "xmas", "11:00": "xmas-single", "13:00": "xmas", "15:00": "xmas-car", "17:00": "xmas", "19:00": "xmas", "21:00": "xmas" };
+const isHoliday = (date) => date <= HOLIDAY_END;
+const slotsFor = (date) => (isHoliday(date) ? HOLIDAY_SLOTS : SLOTS);
+const kindsFor = (date, slot) => (isHoliday(date)
+  ? [HOLIDAY_KIND[slot], "xmas", "xmas-car", "xmas-single", "explain", "carousel", "single"]
+  : [SLOT_KIND[slot] || "single", "explain", "carousel", "single"]);
 
 const TOKEN = process.env.BUFFER_ACCESS_TOKEN || "";
 const DRY = process.env.DRY_RUN === "1";
@@ -227,7 +237,7 @@ async function fill(daysArg) {
   const ads = [...generated, ...legacy];
   const state = loadState();
   // Per-kind position in generated.json (older state had one gen_next counter for singles only).
-  const nextKind = { single: 0, carousel: 0, info: 0, explain: 0, ...(state.gen_next_by_kind || {}) };
+  const nextKind = { single: 0, carousel: 0, info: 0, explain: 0, xmas: 0, "xmas-car": 0, "xmas-single": 0, ...(state.gen_next_by_kind || {}) };
   if (!state.gen_next_by_kind && state.gen_next) nextKind.single = generated.slice(0, state.gen_next).filter((a) => (a.slot || "single") === "single").length;
   const channels = DRY
     ? SERVICES.map((s) => ({ service: s, name: "dry-run", id: "-" }))
@@ -243,7 +253,7 @@ async function fill(daysArg) {
 
   outer: for (let i = 0; i < days; i++) {
     const date = addDays(today, i);
-    for (const slot of SLOTS) {
+    for (const slot of slotsFor(date)) {
       const key = `${date} ${slot}`;
       const due = vancouverToUtc(date, slot);
       const rec = state.slots[key];
@@ -257,7 +267,7 @@ async function fill(daysArg) {
         // Next on-brand generated ad of this slot's kind, else of another kind. Never the old
         // Canva ads and never an ad made before the current look (Hunter, Dec 12).
         let picked = null;
-        for (const kind of [SLOT_KIND[slot] || "single", "explain", "carousel", "single"]) {
+        for (const kind of kindsFor(date, slot)) {
           const list = generated.filter((a) => (a.slot || "single") === kind);
           let gi = nextKind[kind] || 0;
           while (gi < list.length && !onBrand(list[gi])) gi += 1;
@@ -427,7 +437,10 @@ async function purge() {
     const key = Object.keys(state.slots).find((k) => Math.abs(vancouverToUtc(k.slice(0, 10), k.slice(11)).getTime() - t) <= 2 * 60 * 1000);
     const rec = key && state.slots[key];
     if (!rec || !rec.ad) { console.log(`::warning::Scheduled post ${post.id} (${post.dueAt}, ${svc[post.channelId]}) is not one of ours; left alone.`); continue; }
-    if (onBrand(generated.find((a) => a.id === rec.ad))) { kept += 1; continue; }
+    // Also remove our posts at times that are not slots of that day any more (e.g. the normal
+    // 5-a-day times on holiday-sale days), so the day gets the right schedule.
+    const inSchedule = slotsFor(key.slice(0, 10)).includes(key.slice(11));
+    if (inSchedule && onBrand(generated.find((a) => a.id === rec.ad))) { kept += 1; continue; }
     if (DRY) { console.log(`[dry] would delete ${key} ${svc[post.channelId]} :: ${rec.ad}`); continue; }
     try {
       await deletePost(post.id);
