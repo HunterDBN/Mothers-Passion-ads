@@ -307,114 +307,6 @@
       "template": "frame"
     },
     {
-      "id": "g0034-cat-home-furniture-bed-light",
-      "image": "gen/g0034-cat-home-furniture-bed-light.jpg",
-      "caption": "Cozy Spaces, Calm Minds 💗\n\nBeds, furniture and lighting for a home that feels like a hug.\n\nShop Home Furniture & Bed at amotherspassion.ca/collections/home-furniture-bed-light",
-      "tags": "#CozyHome #HomeDecor",
-      "kind": "category",
-      "ref": "home-furniture-bed-light",
-      "template": "cat"
-    },
-    {
-      "id": "g0035-modern-2-panel-folding-adirondack-chair",
-      "image": "gen/g0035-modern-2-panel-folding-adirondack-chair.jpg",
-      "caption": "Modern 2-Panel Folding Adirondack Chair ✨\n\nMade for slow evenings together.\n\nOn sale: $299.00 CAD (was $381.00 CAD)\n\nShop now at amotherspassion.ca/products/modern-2-panel-folding-adirondack-chair",
-      "tags": "#OutdoorLiving #HomeSweetHome",
-      "kind": "product",
-      "ref": "modern-2-panel-folding-adirondack-chair",
-      "template": "sale"
-    },
-    {
-      "id": "g0036-noba-modern-plywood-3-level-cat-tree",
-      "image": "gen/g0036-noba-modern-plywood-3-level-cat-tree.jpg",
-      "caption": "Noba Modern Plywood 3-Level Cat Tree ✨\n\nFor a home that feels like a hug.\n\n$229.99 CAD\n\nShop now at amotherspassion.ca/products/noba-modern-plywood-3-level-cat-tree",
-      "tags": "#CozyHome #HomeDecor",
-      "kind": "product",
-      "ref": "noba-modern-plywood-3-level-cat-tree",
-      "template": "frame"
-    },
-    {
-      "id": "g0037-la-nocerra-or",
-      "image": "gen/g0037-la-nocerra-or.jpg",
-      "caption": "La Nocerra Or ✨\n\nA little sparkle for every day.\n\n$35.00 CAD\n\nShop now at amotherspassion.ca/products/la-nocerra-or",
-      "tags": "#JewelryLover #GiftsForHer",
-      "kind": "product",
-      "ref": "la-nocerra-or",
-      "template": "arch"
-    },
-    {
-      "id": "g0038-cat-jewelry-1",
-      "image": "gen/g0038-cat-jewelry-1.jpg",
-      "caption": "Little Treasures, Just for You 💗\n\nDelicate pieces for everyday elegance, or the perfect gift.\n\nShop Jewelry at amotherspassion.ca/collections/jewelry-1",
-      "tags": "#JewelryLover #GiftsForHer",
-      "kind": "category",
-      "ref": "jewelry-1",
-      "template": "cat"
-    },
-    {
-      "id": "g0039-classic-large-wood-reversible-cutting-bo",
-      "image": "gen/g0039-classic-large-wood-reversible-cutting-bo.jpg",
-      "caption": "Classic Large Wood Reversible Cutting Board ✨\n\nBeautiful pieces for the heart of your home.\n\n$149.95 CAD\n\nShop now at amotherspassion.ca/products/classic-large-wood-reversible-cutting-board",
-      "tags": "#KitchenEssentials #HomeCooking",
-      "kind": "product",
-      "ref": "classic-large-wood-reversible-cutting-board",
-      "template": "frame"
-    },
-    {
-      "id": "g0040-royal-robbins-mens-classic-billy-goat-sh",
-      "image": "gen/g0040-royal-robbins-mens-classic-billy-goat-sh.jpg",
-      "caption": "Royal Robbins Men's Classic Billy Goat Shorts ✨\n\nQuality basics for the guys in your life.\n\n$74.99 CAD\n\nShop now at amotherspassion.ca/products/royal-robbins-mens-classic-billy-goat-shorts-size-30",
-      "tags": "#MensStyle #GiftsForHim",
-      "kind": "product",
-      "ref": "royal-robbins-mens-classic-billy-goat-shorts-size-30",
-      "template": "arch"
-    },
-    {
-      "id": "g0041-embers-sauna-blanket",
-      "image": "gen/g0041-embers-sauna-blanket.jpg",
-      "caption": "Embers Sauna Blanket ✨\n\nSpa-level self-care, right at home.\n\nOn sale: $595.00 CAD (was $699.00 CAD)\n\nShop now at amotherspassion.ca/products/embers-sauna-blanket",
-      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
-      "kind": "product",
-      "ref": "embers-sauna-blanket",
-      "template": "sale"
-    },
-    {
-      "id": "g0042-cat-kitchen-1",
-      "image": "gen/g0042-cat-kitchen-1.jpg",
-      "caption": "The Heart of the Home 💗\n\nBeautiful, natural kitchen pieces made to last.\n\nShop Kitchen at amotherspassion.ca/collections/kitchen-1",
-      "tags": "#KitchenEssentials #HomeCooking",
-      "kind": "category",
-      "ref": "kitchen-1",
-      "template": "cat"
-    },
-    {
-      "id": "g0043-digital-product-1",
-      "image": "gen/g0043-digital-product-1.jpg",
-      "caption": "From Chaos to Sales Success ✨\n\nGrow your skills at your own pace.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/digital-product-1",
-      "tags": "#eBooks #MomBoss #KeepLearning",
-      "kind": "product",
-      "ref": "digital-product-1",
-      "template": "arch"
-    },
-    {
-      "id": "g0044-blisspod-vienna-far-infrared-sauna-canad",
-      "image": "gen/g0044-blisspod-vienna-far-infrared-sauna-canad.jpg",
-      "caption": "Blisspod Vienna ✨\n\nSmart tools for recovery and calm.\n\n$1,999.00 CAD\n\nShop now at amotherspassion.ca/products/blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
-      "tags": "#WellnessTech #Sauna #Recovery",
-      "kind": "product",
-      "ref": "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
-      "template": "frame"
-    },
-    {
-      "id": "g0045-unicorn-poop-bath-dust",
-      "image": "gen/g0045-unicorn-poop-bath-dust.jpg",
-      "caption": "Unicorn Poop Bath Dust ✨\n\nOne of our most-loved finds right now.\n\n$13.00 CAD\n\nShop now at amotherspassion.ca/products/unicorn-poop-bath-dust",
-      "tags": "#TrendingNow #Deals",
-      "kind": "product",
-      "ref": "unicorn-poop-bath-dust",
-      "template": "arch"
-    },
-    {
       "id": "g0046-car-candles-self-care",
       "slot": "carousel",
       "image": "gen/g0046-car-candles-self-care-1.jpg",
@@ -691,206 +583,424 @@
       "template": "carousel"
     },
     {
-      "id": "g0064-car-partner-promo-check-out-digital-book-lib",
-      "slot": "carousel",
-      "image": "gen/g0064-car-partner-promo-check-out-digital-book-lib-1.jpg",
+      "id": "g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat",
+      "slot": "explain",
+      "image": "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-1.jpg",
       "images": [
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-1.jpg",
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-2.jpg",
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-3.jpg",
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-4.jpg",
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-5.jpg",
-        "gen/g0064-car-partner-promo-check-out-digital-book-lib-6.jpg"
+        "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-1.jpg",
+        "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-2.jpg",
+        "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-3.jpg",
+        "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-4.jpg",
+        "gen/g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat-5.jpg"
       ],
-      "caption": "Learn Something New Tonight 💗 Swipe through our picks, from $14.99 to $49.99 CAD:\n\n• 8 Days to Authentic Marketing: $14.99 CAD\n• Complete Business Reset Package: $49.99 CAD\n• From Chaos to Sales Success: $14.99 CAD\n• Feminine Empowerment Bundle: $49.99 CAD\n\nShop them all at amotherspassion.ca/collections/partner-promo-check-out-digital-book-library",
-      "tags": "#eBooks #MomBoss #KeepLearning",
-      "kind": "carousel",
-      "ref": "partner-promo-check-out-digital-book-library",
-      "template": "carousel"
-    },
-    {
-      "id": "g0065-car-technology",
-      "slot": "carousel",
-      "image": "gen/g0065-car-technology-1.jpg",
-      "images": [
-        "gen/g0065-car-technology-1.jpg",
-        "gen/g0065-car-technology-2.jpg",
-        "gen/g0065-car-technology-3.jpg",
-        "gen/g0065-car-technology-4.jpg",
-        "gen/g0065-car-technology-5.jpg",
-        "gen/g0065-car-technology-6.jpg"
-      ],
-      "caption": "Wellness, Upgraded 💗 Swipe through our picks, from $17.95 to $1,999.00 CAD:\n\n• Kivo Mask Replacement Straps: $29.95 CAD\n• Blisspod Portable: $249.00 CAD\n• Kivo Black-Out Eye Guards: $17.95 CAD\n• Blisspod Vienna: $1,999.00 CAD\n\nShop them all at amotherspassion.ca/collections/technology",
-      "tags": "#WellnessTech #Sauna #Recovery",
-      "kind": "carousel",
-      "ref": "technology",
-      "template": "carousel"
-    },
-    {
-      "id": "g0066-info-citrus-calamondin-orange",
-      "slot": "info",
-      "image": "gen/g0066-info-citrus-calamondin-orange.jpg",
-      "caption": "Why We Love Citrus Calamondin Orange 🌿\n\n1. Citrus Key Lime – Classic tangy lime flavor, perfect for container growing and pie-making.\n2. Citrus Meyer Lemon – Sweet, thin-skinned culinary favorite that blooms profusely indoors.\n3. Citrus Persian Lime – Large, seedless, juicy lime variety with robust growth.\n\n$55.00 CAD at amotherspassion.ca/products/citrus-calamondin-orange",
-      "tags": "#GreenHome #HealthyHome #LowTox",
-      "kind": "info",
-      "ref": "citrus-calamondin-orange",
-      "template": "info"
-    },
-    {
-      "id": "g0067-car-trending-deals-1",
-      "slot": "carousel",
-      "image": "gen/g0067-car-trending-deals-1-1.jpg",
-      "images": [
-        "gen/g0067-car-trending-deals-1-1.jpg",
-        "gen/g0067-car-trending-deals-1-2.jpg",
-        "gen/g0067-car-trending-deals-1-3.jpg",
-        "gen/g0067-car-trending-deals-1-4.jpg",
-        "gen/g0067-car-trending-deals-1-5.jpg",
-        "gen/g0067-car-trending-deals-1-6.jpg"
-      ],
-      "caption": "This Week's Favourite Finds 💗 Swipe through our picks, from $7.50 to $219.99 CAD:\n\n• Birthday Cake Bath Bomb: $7.50 CAD\n• Wall Mounted Scratchable Cat Hammock: $69.99 CAD\n• Eucalyptus + Peppermint Magnesium Bath Soak: $19.00 CAD\n• Teepee Hideout: $219.99 CAD\n\nShop them all at amotherspassion.ca/collections/trending-deals-1",
-      "tags": "#TrendingNow #Deals",
-      "kind": "carousel",
-      "ref": "trending-deals-1",
-      "template": "carousel"
-    },
-    {
-      "id": "g0068-car-womens-fancy-dress",
-      "slot": "carousel",
-      "image": "gen/g0068-car-womens-fancy-dress-1.jpg",
-      "images": [
-        "gen/g0068-car-womens-fancy-dress-1.jpg",
-        "gen/g0068-car-womens-fancy-dress-2.jpg",
-        "gen/g0068-car-womens-fancy-dress-3.jpg",
-        "gen/g0068-car-womens-fancy-dress-4.jpg",
-        "gen/g0068-car-womens-fancy-dress-5.jpg",
-        "gen/g0068-car-womens-fancy-dress-6.jpg"
-      ],
-      "caption": "Feel Beautiful Tonight 💗 Swipe through our picks, from $79.99 to $159.99 CAD:\n\n• Women's Printed 3D-Effect Knitted Cardigan Coat: $79.99 CAD\n• Men’s Fleece-Lined Hooded Cardigan Sweater: $159.99 CAD\n• Women's Lightweight Hooded Windbreaker: $99.99 CAD\n• Women’s Long Cardigan Sweater Coat: $159.99 CAD\n\nShop them all at amotherspassion.ca/collections/womens-fancy-dress",
+      "caption": "Men’s Fleece-Lined Hooded Cardigan Sweater ✨\n\nWhat it does: Designed for youth and adult men, this versatile winter outerwear piece combines practical warmth with a contemporary casual look.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with simple heels and a clutch.\n3. Steam lightly before wearing.\n\nWhy you'll love it:\n• Thick Wool-Style Construction: Made with coarse yarn for a warm, substantial feel.\n• Winter-Ready Design: Designed specifically for colder-season wear.\n• Feel beautiful at your next event.\n\n$159.99 CAD at amotherspassion.ca/products/men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
       "tags": "#WomensFashion #OOTD",
-      "kind": "carousel",
-      "ref": "womens-fancy-dress",
-      "template": "carousel"
+      "kind": "explain",
+      "ref": "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
+      "template": "carousel",
+      "style": 2
     },
     {
-      "id": "g0069-info-propolis-energy-herbal-tea-cubes",
-      "slot": "info",
-      "image": "gen/g0069-info-propolis-energy-herbal-tea-cubes.jpg",
-      "caption": "How to Use Propolis Energy Herbal Tea Cubes 🌿\n\n1. Add 2–3 cubes into a cup of boiling water.\n2. Stir well and enjoy warm once daily.\n\n$14.99 CAD at amotherspassion.ca/products/propolis-energy-herbal-tea-cubes",
-      "tags": "#HerbalTea #NaturalWellness",
-      "kind": "info",
-      "ref": "propolis-energy-herbal-tea-cubes",
-      "template": "info"
-    },
-    {
-      "id": "g0070-car-fashion",
-      "slot": "carousel",
-      "image": "gen/g0070-car-fashion-1.jpg",
+      "id": "g0078-exp-breakfast-ball-snapback",
+      "slot": "explain",
+      "image": "gen/g0078-exp-breakfast-ball-snapback-1.jpg",
       "images": [
-        "gen/g0070-car-fashion-1.jpg",
-        "gen/g0070-car-fashion-2.jpg",
-        "gen/g0070-car-fashion-3.jpg",
-        "gen/g0070-car-fashion-4.jpg",
-        "gen/g0070-car-fashion-5.jpg",
-        "gen/g0070-car-fashion-6.jpg"
+        "gen/g0078-exp-breakfast-ball-snapback-1.jpg",
+        "gen/g0078-exp-breakfast-ball-snapback-2.jpg",
+        "gen/g0078-exp-breakfast-ball-snapback-3.jpg",
+        "gen/g0078-exp-breakfast-ball-snapback-4.jpg",
+        "gen/g0078-exp-breakfast-ball-snapback-5.jpg"
       ],
-      "caption": "Effortless Style for Real Moms 💗 Swipe through our picks, from $9.99 to $159.99 CAD:\n\n• Breakfast Ball: $29.99 CAD\n• Women's Printed 3D-Effect Knitted Cardigan Coat: $79.99 CAD\n• Robe à bretelles: $9.99 CAD\n• Men’s Fleece-Lined Hooded Cardigan Sweater: $159.99 CAD\n\nShop them all at amotherspassion.ca/collections/fashion",
+      "caption": "Breakfast Ball ✨\n\nWhat it does: The Breakfast Ball Snapback is inspired by one of golf’s most relatable moments — the do-over off the first tee.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy you'll love it:\n• Comfortable style for real mom life.\n• Easy pieces that mix and match.\n• Feel put-together in seconds.\n\n$29.99 CAD (was $34.99) at amotherspassion.ca/products/breakfast-ball-snapback",
       "tags": "#MomStyle #WomensFashion",
-      "kind": "carousel",
-      "ref": "fashion",
-      "template": "carousel"
+      "kind": "explain",
+      "ref": "breakfast-ball-snapback",
+      "template": "carousel",
+      "style": 2
     },
     {
-      "id": "g0071-car-womens-fitness",
-      "slot": "carousel",
-      "image": "gen/g0071-car-womens-fitness-1.jpg",
+      "id": "g0079-exp-ctrlform-01-full-zip-top-alpha-forest",
+      "slot": "explain",
+      "image": "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-1.jpg",
       "images": [
-        "gen/g0071-car-womens-fitness-1.jpg",
-        "gen/g0071-car-womens-fitness-2.jpg",
-        "gen/g0071-car-womens-fitness-3.jpg",
-        "gen/g0071-car-womens-fitness-4.jpg",
-        "gen/g0071-car-womens-fitness-5.jpg",
-        "gen/g0071-car-womens-fitness-6.jpg"
+        "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-1.jpg",
+        "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-2.jpg",
+        "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-3.jpg",
+        "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-4.jpg",
+        "gen/g0079-exp-ctrlform-01-full-zip-top-alpha-forest-5.jpg"
       ],
-      "caption": "Move for You 💗 Swipe through our picks, from $34.99 to $59.99 CAD:\n\n• Apexmode Oversized T-Shirt: $34.99 CAD\n• LOCKFEM_05 Hoodie: $59.99 CAD\n• Silencer 09 Oversize TEE: $34.99 CAD\n• CTRLFORM_01 Full ZIP TOP: $42.99 CAD\n\nShop them all at amotherspassion.ca/collections/womens-fitness",
+      "caption": "CTRLFORM_01 Full ZIP TOP ✨\n\nWhat it does: Form Built for Tension. Engineered to perform under pressure — the CTRLFORM_01 Full Zip Top fuses precision design with second-skin mobility.\n\nHow to use it:\n1. Start with a short warm-up.\n2. Use it for a few minutes a day, at your pace.\n3. Stretch afterwards and stay hydrated.\n\nWhy you'll love it:\n• Fits into a busy mom schedule.\n• Helps you feel strong and energized.\n• Comfortable, supportive and easy to use.\n\n$42.99 CAD at amotherspassion.ca/products/ctrlform_01-full-zip-top-alpha-forest",
       "tags": "#FitMom #Activewear",
-      "kind": "carousel",
-      "ref": "womens-fitness",
-      "template": "carousel"
+      "kind": "explain",
+      "ref": "ctrlform_01-full-zip-top-alpha-forest",
+      "template": "carousel",
+      "style": 2
     },
     {
-      "id": "g0072-tip-fur-baby-fits",
-      "slot": "info",
-      "image": "gen/g0072-tip-fur-baby-fits.jpg",
-      "caption": "Getting Your Pet Comfortable in Clothes 💡\n\n1. Measure neck, chest and back length before ordering.\n2. Start with a few minutes at a time, with treats.\n3. Always check they can move, sit and breathe freely.\n\nFind fur baby fits (outfits) favourites at amotherspassion.ca/collections/fur-baby-fits",
-      "tags": "#DogFashion #FurBabyFits #DogMom",
-      "kind": "tip",
-      "ref": "fur-baby-fits",
-      "template": "info"
-    },
-    {
-      "id": "g0073-car-beauty-1",
-      "slot": "carousel",
-      "image": "gen/g0073-car-beauty-1-1.jpg",
+      "id": "g0080-exp-grapefruit-spearmint-magnesium-bath-soak",
+      "slot": "explain",
+      "image": "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-1.jpg",
       "images": [
-        "gen/g0073-car-beauty-1-1.jpg",
-        "gen/g0073-car-beauty-1-2.jpg",
-        "gen/g0073-car-beauty-1-3.jpg",
-        "gen/g0073-car-beauty-1-4.jpg",
-        "gen/g0073-car-beauty-1-5.jpg",
-        "gen/g0073-car-beauty-1-6.jpg"
+        "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-1.jpg",
+        "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-2.jpg",
+        "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-3.jpg",
+        "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-4.jpg",
+        "gen/g0080-exp-grapefruit-spearmint-magnesium-bath-soak-5.jpg"
       ],
-      "caption": "Beauty That Feels Like Self-Care 💗 Swipe through our picks, from $7.50 to $72.00 CAD:\n\n• Birthday Cake Bath Bomb: $7.50 CAD\n• Xyon Nourish Perfecting Hair Oil for Women: $66.00 CAD\n• Vanilla Eclipse Bath Bomb: $7.50 CAD\n• Xyon Revitalize Hair-Boosting Serum for Women: $72.00 CAD\n\nShop them all at amotherspassion.ca/collections/beauty-1",
+      "caption": "Grapefruit+ Spearmint Magnesium Bath Soak ✨\n\nWhat it does: A mineral-rich magnesium bath soak designed to leave skin feeling soft, smooth, and refreshed.\n\nHow to use it:\n1. Start with clean skin, morning or night.\n2. Apply a small amount and press gently into skin.\n3. Follow with moisturizer, and SPF by day.\n\nWhy you'll love it:\n• Gentle on skin, made for everyday use.\n• Turns a busy morning into two minutes of self-care.\n• A little luxury that doesn't cost a spa day.\n\n$19.00 CAD at amotherspassion.ca/products/grapefruit-spearmint-magnesium-bath-soak",
       "tags": "#CleanBeauty #SelfCareRoutine",
-      "kind": "carousel",
-      "ref": "beauty-1",
-      "template": "carousel"
+      "kind": "explain",
+      "ref": "grapefruit-spearmint-magnesium-bath-soak",
+      "template": "carousel",
+      "style": 2
     },
     {
-      "id": "g0074-car-candles-self-care",
-      "slot": "carousel",
-      "image": "gen/g0074-car-candles-self-care-1.jpg",
+      "id": "g0081-exp-event-bulk-classic-taper-beeswax-candle",
+      "slot": "explain",
+      "image": "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-1.jpg",
       "images": [
-        "gen/g0074-car-candles-self-care-1.jpg",
-        "gen/g0074-car-candles-self-care-2.jpg",
-        "gen/g0074-car-candles-self-care-3.jpg",
-        "gen/g0074-car-candles-self-care-4.jpg",
-        "gen/g0074-car-candles-self-care-5.jpg",
-        "gen/g0074-car-candles-self-care-6.jpg"
+        "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-1.jpg",
+        "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-2.jpg",
+        "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-3.jpg",
+        "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-4.jpg",
+        "gen/g0081-exp-event-bulk-classic-taper-beeswax-candle-5.jpg"
       ],
-      "caption": "Light a Candle. Take a Breath. 💗 Swipe through our picks, from $7.50 to $76.44 CAD:\n\n• Vanilla Eclipse Bath Bomb: $7.50 CAD\n• Flower Heart Soy Candle: $52.35 CAD\n• Unicorn Farts Bubble Bath: $15.00 CAD\n• Flower Pillar Soy Candle: $76.44 CAD\n\nShop them all at amotherspassion.ca/collections/candles-self-care",
+      "caption": "Event Bulk Classic Taper Beeswax Candle ✨\n\nWhat it does: If you would like to add a personalized message to your orders, please leave a message at checkout.\n\nHow to use it:\n1. Pick a quiet moment: after bedtime works wonders.\n2. Light it, run it, or pour it, and put your phone away.\n3. Breathe slowly and let ten minutes be just yours.\n\nWhy you'll love it:\n• Turns an ordinary evening into a ritual.\n• Lovely scents and simple, feel-good ingredients.\n• An easy gift, for her or for yourself.\n\n$118.89 CAD at amotherspassion.ca/products/event-bulk-classic-taper-beeswax-candle",
       "tags": "#SelfCareSunday #CandleLover",
-      "kind": "carousel",
-      "ref": "candles-self-care",
-      "template": "carousel"
+      "kind": "explain",
+      "ref": "event-bulk-classic-taper-beeswax-candle",
+      "template": "carousel",
+      "style": 2
     },
     {
-      "id": "g0075-info-alphafire-oversized-t-shirt-war-black",
-      "slot": "info",
-      "image": "gen/g0075-info-alphafire-oversized-t-shirt-war-black.jpg",
-      "caption": "Why We Love Alphafire Oversized T-Shirt 🌿\n\n1. Product category: women's oversized gym tee and pump-cover tee.\n2. Material and build: heavyweight cotton, based on the existing product description.\n3. Fit and closure: ApexWolf signature oversized fit.\n\n$34.99 CAD at amotherspassion.ca/products/alphafire-oversized-t-shirt-war-black",
-      "tags": "#TrendingNow #Deals",
-      "kind": "info",
-      "ref": "alphafire-oversized-t-shirt-war-black",
-      "template": "info"
-    },
-    {
-      "id": "g0076-car-dogs-cats",
-      "slot": "carousel",
-      "image": "gen/g0076-car-dogs-cats-1.jpg",
+      "id": "g0082-exp-felt-carpet-replacement-post-with-screw-",
+      "slot": "explain",
+      "image": "gen/g0082-exp-felt-carpet-replacement-post-with-screw--1.jpg",
       "images": [
-        "gen/g0076-car-dogs-cats-1.jpg",
-        "gen/g0076-car-dogs-cats-2.jpg",
-        "gen/g0076-car-dogs-cats-3.jpg",
-        "gen/g0076-car-dogs-cats-4.jpg",
-        "gen/g0076-car-dogs-cats-5.jpg",
-        "gen/g0076-car-dogs-cats-6.jpg"
+        "gen/g0082-exp-felt-carpet-replacement-post-with-screw--1.jpg",
+        "gen/g0082-exp-felt-carpet-replacement-post-with-screw--2.jpg",
+        "gen/g0082-exp-felt-carpet-replacement-post-with-screw--3.jpg",
+        "gen/g0082-exp-felt-carpet-replacement-post-with-screw--4.jpg",
+        "gen/g0082-exp-felt-carpet-replacement-post-with-screw--5.jpg"
       ],
-      "caption": "For the Fur Babies You Love 💗 Swipe through our picks, from $19.99 to $229.99 CAD:\n\n• Wall-Mounted Cat Hammock Felt Replacement: $29.99 CAD\n• The Noba Cottage Scratchable Cat House: $149.99 CAD\n• Noba Zero Cat litter Waste Management System: $19.99 CAD\n• Noba Modern Plywood 3-Level Cat Tree: $229.99 CAD\n\nShop them all at amotherspassion.ca/collections/dogs-cats",
+      "caption": "Felt Carpet Replacement Post with Screw ✨\n\nWhat it does: Why Choose Felt Carpet?\n\nHow to use it:\n1. Set it up somewhere your pet already loves to be.\n2. Let them sniff and explore it at their own pace.\n3. Add a treat or favourite toy to make it theirs.\n\nWhy you'll love it:\n• Made for happy, comfy fur babies.\n• Looks good in your home, not just theirs.\n• Built to last through daily play.\n\n$19.99 CAD at amotherspassion.ca/products/felt-carpet-replacement-post-with-screw-15-inch",
       "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "explain",
+      "ref": "felt-carpet-replacement-post-with-screw-15-inch",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0083-exp-cindirella-dress-hat-set-luxury-fantasy-",
+      "slot": "explain",
+      "image": "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--1.jpg",
+      "images": [
+        "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--1.jpg",
+        "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--2.jpg",
+        "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--3.jpg",
+        "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--4.jpg",
+        "gen/g0083-exp-cindirella-dress-hat-set-luxury-fantasy--5.jpg"
+      ],
+      "caption": "Cindirella Dress & Hat Set ✨\n\nWhat it does: Cindirella Dress & Hat Set The Cinderella Dress & Hat Set is a fantasy-inspired luxury dog outfit designed for fairytale-worthy moments.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy you'll love it:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n$55.00 CAD (was $70.00) at amotherspassion.ca/products/cindirella-dress-hat-set-luxury-fantasy-dog-outfit",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
+      "kind": "explain",
+      "ref": "cindirella-dress-hat-set-luxury-fantasy-dog-outfit",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0084-exp-pothos-majula-epipremnum-aureum-manjula",
+      "slot": "explain",
+      "image": "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-1.jpg",
+      "images": [
+        "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-1.jpg",
+        "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-2.jpg",
+        "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-3.jpg",
+        "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-4.jpg",
+        "gen/g0084-exp-pothos-majula-epipremnum-aureum-manjula-5.jpg"
+      ],
+      "caption": "Pothos Majula Epipremnum Aureum Manjula ✨\n\nWhat it does: Each leaf looks a little different from the last, which makes this one a favorite for collectors who still want an easy plant to care for.\n\nHow to use it:\n1. Find a spot with the right light for it.\n2. Water when the top inch of soil feels dry.\n3. Turn it now and then so it grows evenly.\n\nWhy you'll love it:\n• Light: Bright, indirect light brings out the best variegation. In lower light the plant will lean more green.\n• Water: Let the top couple inches of soil dry before watering again, and make sure the pot drains well.\n• Brings calm, green life into your space.\n\n$25.00 CAD at amotherspassion.ca/products/pothos-majula-epipremnum-aureum-manjula",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "explain",
+      "ref": "pothos-majula-epipremnum-aureum-manjula",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0085-exp-begonia-maculata",
+      "slot": "explain",
+      "image": "gen/g0085-exp-begonia-maculata-1.jpg",
+      "images": [
+        "gen/g0085-exp-begonia-maculata-1.jpg",
+        "gen/g0085-exp-begonia-maculata-2.jpg",
+        "gen/g0085-exp-begonia-maculata-3.jpg",
+        "gen/g0085-exp-begonia-maculata-4.jpg",
+        "gen/g0085-exp-begonia-maculata-5.jpg"
+      ],
+      "caption": "Begonia Maculata ✨\n\nWhat it does: This striking, artistic foliage makes it a standout centerpiece for any room. Compact Rosette Form Grows in a tidy pattern, perfect as a standalone centerpiece.\n\nHow to use it:\n1. Swap it in where you'd use the usual version.\n2. Use it daily as part of your home routine.\n3. Rinse, refill or reuse to make it last.\n\nWhy you'll love it:\n• Light: Thrives in bright, indirect light. Avoid direct sun, which can scorch the leaves.\n• Water: Water sparingly, allowing the soil to dry slightly between waterings, typically every 1-2 weeks.\n• Fewer harsh chemicals in your home.\n\n$40.00 CAD at amotherspassion.ca/products/begonia-maculata",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "explain",
+      "ref": "begonia-maculata",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0086-exp-valerian-root-100-natural-pure-dried-her",
+      "slot": "explain",
+      "image": "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-1.jpg",
+      "images": [
+        "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-1.jpg",
+        "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-2.jpg",
+        "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-3.jpg",
+        "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-4.jpg",
+        "gen/g0086-exp-valerian-root-100-natural-pure-dried-her-5.jpg"
+      ],
+      "caption": "Valerian Root 100% Natural & Pure Dried Herb ✨\n\nWhat it does: Dried valerian leaves carefully selected for herbal tea and wellness blends. Known for their calming properties, valerian leaves are often combined with herbs like chamomile or lemon balm to support relaxation and rest.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy you'll love it:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n$9.99 CAD at amotherspassion.ca/products/valerian-root-100-natural-pure-dried-herb-loose-tea",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "explain",
+      "ref": "valerian-root-100-natural-pure-dried-herb-loose-tea",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0087-exp-regatta-umbrella-br-200-cm-square-br-upf",
+      "slot": "explain",
+      "image": "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-1.jpg",
+      "images": [
+        "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-1.jpg",
+        "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-2.jpg",
+        "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-3.jpg",
+        "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-4.jpg",
+        "gen/g0087-exp-regatta-umbrella-br-200-cm-square-br-upf-5.jpg"
+      ],
+      "caption": "Regatta Umbrella<br> 200 cm square<br> UPF50+ ✨\n\nWhat it does: The Regatta umbrella is a perfect harmony of elegance and strength.\n\nHow to use it:\n1. Pick the spot where you'll use it most.\n2. Set it up following the included guide.\n3. Add a cushion, throw or plant to make it yours.\n\nWhy you'll love it:\n• 79\" / 200cm square canopy.\n• UPF50+ protection.\n• Makes outdoor time more comfortable.\n\n$1,399.00 CAD at amotherspassion.ca/products/regatta-umbrella-br-200-cm-square-br-upf50",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "explain",
+      "ref": "regatta-umbrella-br-200-cm-square-br-upf50",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0088-exp-fique-rope-replacement-post-with-screw-1",
+      "slot": "explain",
+      "image": "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-1.jpg",
+      "images": [
+        "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-1.jpg",
+        "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-2.jpg",
+        "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-3.jpg",
+        "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-4.jpg",
+        "gen/g0088-exp-fique-rope-replacement-post-with-screw-1-5.jpg"
+      ],
+      "caption": "Fique Rope Replacement Post with screw ✨\n\nWhat it does: Extend the life of your cat’s favorite scratching post with the Fique Rope Replacement Post with screw- 15 Inch .\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy you'll love it:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n$28.99 CAD at amotherspassion.ca/products/fique-rope-replacement-post-with-screw-15-inch",
+      "tags": "#CozyHome #HomeDecor",
+      "kind": "explain",
+      "ref": "fique-rope-replacement-post-with-screw-15-inch",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0089-exp-spira",
+      "slot": "explain",
+      "image": "gen/g0089-exp-spira-1.jpg",
+      "images": [
+        "gen/g0089-exp-spira-1.jpg",
+        "gen/g0089-exp-spira-2.jpg",
+        "gen/g0089-exp-spira-3.jpg",
+        "gen/g0089-exp-spira-4.jpg",
+        "gen/g0089-exp-spira-5.jpg"
+      ],
+      "caption": "Spira ✨\n\nWhat it does: Boucles d'oreilles de type anneaux avec pendentif composé d'une forme de spirale et d'une petite perle.\n\nHow to use it:\n1. Pair it with a simple neckline or everyday outfit.\n2. Layer it with your favourites for a fuller look.\n3. Store it dry and away from perfume to keep it shining.\n\nWhy you'll love it:\n• Évitez la douche, le bain et la piscine.\n• Enlevez votre bijou lors d’activités physiques intenses.\n• An easy everyday piece that feels special.\n\n$45.00 CAD at amotherspassion.ca/products/spira",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "explain",
+      "ref": "spira",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0090-exp-frostbite-large",
+      "slot": "explain",
+      "image": "gen/g0090-exp-frostbite-large-1.jpg",
+      "images": [
+        "gen/g0090-exp-frostbite-large-1.jpg",
+        "gen/g0090-exp-frostbite-large-2.jpg",
+        "gen/g0090-exp-frostbite-large-3.jpg",
+        "gen/g0090-exp-frostbite-large-4.jpg",
+        "gen/g0090-exp-frostbite-large-5.jpg"
+      ],
+      "caption": "Frostbite Large) ✨\n\nWhat it does: Never lose your towel, even when your ball has other plans. Our magnetic golf towels are built for the golfer who somehow ends up two fairways over and still wants clean clubs.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy you'll love it:\n• Premium waffle weave microfiber.\n• Fast drying and highly absorbent material.\n• Comfortable, well-made basics he'll reach for.\n\n$24.99 CAD (was $34.99) at amotherspassion.ca/products/frostbite-large",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "explain",
+      "ref": "frostbite-large",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0091-exp-pro-2400",
+      "slot": "explain",
+      "image": "gen/g0091-exp-pro-2400-1.jpg",
+      "images": [
+        "gen/g0091-exp-pro-2400-1.jpg",
+        "gen/g0091-exp-pro-2400-2.jpg",
+        "gen/g0091-exp-pro-2400-3.jpg",
+        "gen/g0091-exp-pro-2400-4.jpg",
+        "gen/g0091-exp-pro-2400-5.jpg"
+      ],
+      "caption": "Pro 2400 ✨\n\nWhat it does: Four Pro 600 panels linked as one system. Flexible mounting — Two Way+ Stand, wall, or door — with full vertical or horizontal use.\n\nHow to use it:\n1. Start on clean, dry skin.\n2. Glide the device slowly over each area as directed.\n3. Use a few times a week for best results.\n\nWhy you'll love it:\n• 480 medical-grade LEDs across four synchronized Pro 600 panels.\n• Wide-field continuous coverage for extended-zone or full-body treatment.\n• Spa-style results at home.\n\n$4,399.00 CAD at amotherspassion.ca/products/pro-2400",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "explain",
+      "ref": "pro-2400",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0092-car-fur-baby-fits",
+      "slot": "carousel",
+      "image": "gen/g0092-car-fur-baby-fits-1.jpg",
+      "images": [
+        "gen/g0092-car-fur-baby-fits-1.jpg",
+        "gen/g0092-car-fur-baby-fits-2.jpg",
+        "gen/g0092-car-fur-baby-fits-3.jpg",
+        "gen/g0092-car-fur-baby-fits-4.jpg",
+        "gen/g0092-car-fur-baby-fits-5.jpg",
+        "gen/g0092-car-fur-baby-fits-6.jpg"
+      ],
+      "caption": "Dressed Up & Adorable 💗 Swipe through our picks, from $28.00 to $62.00 CAD:\n\n• Easter Bunny Shirt: $34.00 CAD\n• Rockstar Jacket: $62.00 CAD\n• Easter Bunny Set: $28.00 CAD\n• Coco Chewnel Dress: $48.00 CAD\n\nShop them all at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom",
       "kind": "carousel",
-      "ref": "dogs-cats",
-      "template": "carousel"
+      "ref": "fur-baby-fits",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0093-car-garden-outdoor",
+      "slot": "carousel",
+      "image": "gen/g0093-car-garden-outdoor-1.jpg",
+      "images": [
+        "gen/g0093-car-garden-outdoor-1.jpg",
+        "gen/g0093-car-garden-outdoor-2.jpg",
+        "gen/g0093-car-garden-outdoor-3.jpg",
+        "gen/g0093-car-garden-outdoor-4.jpg",
+        "gen/g0093-car-garden-outdoor-5.jpg",
+        "gen/g0093-car-garden-outdoor-6.jpg"
+      ],
+      "caption": "Grow Something Beautiful 💗 Swipe through our picks, from $25.00 to $429.00 CAD:\n\n• Pothos Majula Epipremnum Aureum Manjula: $25.00 CAD\n• 32\" Tall Garden Bed Kit 9 in 1: $429.00 CAD\n• Pothos N’Joy: $30.00 CAD\n• 17\" Tall L-Shape Garden Bed Kit: $415.00 CAD\n\nShop them all at amotherspassion.ca/collections/garden-outdoor",
+      "tags": "#GardenLife #PlantMom",
+      "kind": "carousel",
+      "ref": "garden-outdoor",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0094-car-frontpage",
+      "slot": "carousel",
+      "image": "gen/g0094-car-frontpage-1.jpg",
+      "images": [
+        "gen/g0094-car-frontpage-1.jpg",
+        "gen/g0094-car-frontpage-2.jpg",
+        "gen/g0094-car-frontpage-3.jpg",
+        "gen/g0094-car-frontpage-4.jpg",
+        "gen/g0094-car-frontpage-5.jpg",
+        "gen/g0094-car-frontpage-6.jpg"
+      ],
+      "caption": "A Healthier, Greener Home 💗 Swipe through our picks, from $12.00 to $275.00 CAD:\n\n• Dracaena Reflexa 'Song of India' Indoor Plant: $30.00 CAD\n• The Original Mossify mistr™: $39.97 CAD\n• Monstera Adansonii: $12.00 CAD\n• 17\" Tall Garden Bed Kit 9 in 1: $275.00 CAD\n\nShop them all at amotherspassion.ca/collections/frontpage",
+      "tags": "#GreenHome #HealthyHome #LowTox",
+      "kind": "carousel",
+      "ref": "frontpage",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0095-car-herbs",
+      "slot": "carousel",
+      "image": "gen/g0095-car-herbs-1.jpg",
+      "images": [
+        "gen/g0095-car-herbs-1.jpg",
+        "gen/g0095-car-herbs-2.jpg",
+        "gen/g0095-car-herbs-3.jpg",
+        "gen/g0095-car-herbs-4.jpg",
+        "gen/g0095-car-herbs-5.jpg",
+        "gen/g0095-car-herbs-6.jpg"
+      ],
+      "caption": "Herbs, Teas & Oils for Calm 💗 Swipe through our picks, from $7.99 to $216.00 CAD:\n\n• Valerian Root 100% Natural & Pure Dried Herb: $9.99 CAD\n• Warm Earth Chaga Turmeric Tea: $48.00 CAD\n• Chamomile Herbal Tea Rayhana: $7.99 CAD\n• The Herbalist’s Box: $216.00 CAD\n\nShop them all at amotherspassion.ca/collections/herbs",
+      "tags": "#HerbalTea #NaturalWellness",
+      "kind": "carousel",
+      "ref": "herbs",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0096-car-home-outdoor",
+      "slot": "carousel",
+      "image": "gen/g0096-car-home-outdoor-1.jpg",
+      "images": [
+        "gen/g0096-car-home-outdoor-1.jpg",
+        "gen/g0096-car-home-outdoor-2.jpg",
+        "gen/g0096-car-home-outdoor-3.jpg",
+        "gen/g0096-car-home-outdoor-4.jpg",
+        "gen/g0096-car-home-outdoor-5.jpg",
+        "gen/g0096-car-home-outdoor-6.jpg"
+      ],
+      "caption": "Make Home Your Happy Place 💗 Swipe through our picks, from $74.00 to $599.00 CAD:\n\n• Luxury Umbrella<br> 190 cm diameter<br> UPF50+: $599.00 CAD\n• Bean Bag<br> Indoor & Outdoor Use: $459.00 CAD\n• Slim Olefin Bean Bag<br> Indoor & Outdoor Use: $399.00 CAD\n• Throw Cushion 50x30cm<br> Indoor & Outdoor Use: $74.00 CAD\n\nShop them all at amotherspassion.ca/collections/home-outdoor",
+      "tags": "#OutdoorLiving #HomeSweetHome",
+      "kind": "carousel",
+      "ref": "home-outdoor",
+      "template": "carousel",
+      "style": 2
+    },
+    {
+      "id": "g0097-digital-product-2",
+      "slot": "single",
+      "image": "gen/g0097-digital-product-2.jpg",
+      "caption": "Transform Your Small business w AI ✨\n\nGrow your skills at your own pace.\n\n$14.99 CAD\n\nShop now at amotherspassion.ca/products/digital-product-2",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "product",
+      "ref": "digital-product-2",
+      "template": "hero",
+      "style": 2
+    },
+    {
+      "id": "g0098-blisspod-vienna-corner-spacious-far-infr",
+      "slot": "single",
+      "image": "gen/g0098-blisspod-vienna-corner-spacious-far-infr.jpg",
+      "caption": "Blisspod Vienna ✨\n\nSmart tools for recovery and calm.\n\nOn sale: $6,448.00 CAD (was $6,499.00 CAD)\n\nShop now at amotherspassion.ca/products/blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "product",
+      "ref": "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
+      "template": "hero",
+      "style": 2
+    },
+    {
+      "id": "g0099-eucalyptus-peppermint-magnesium-bath-soa",
+      "slot": "single",
+      "image": "gen/g0099-eucalyptus-peppermint-magnesium-bath-soa.jpg",
+      "caption": "Eucalyptus + Peppermint Magnesium Bath Soak ✨\n\nOne of our most-loved finds right now.\n\n$19.00 CAD\n\nShop now at amotherspassion.ca/products/eucalyptus-peppermint-magnesium-bath-soak",
+      "tags": "#TrendingNow #Deals",
+      "kind": "product",
+      "ref": "eucalyptus-peppermint-magnesium-bath-soak",
+      "template": "hero",
+      "style": 2
+    },
+    {
+      "id": "g0100-cat-men-s-clothing",
+      "slot": "single",
+      "image": "gen/g0100-cat-men-s-clothing.jpg",
+      "caption": "Something for Him, Too 💗\n\nComfortable, quality pieces for the guys in your life.\n\n• Frostbite Large): $24.99 CAD\n• United By Blue Mens Selby Organic Cotton Shorts: $69.99 CAD\n• Royal Robbins Men's Classic Billy Goat Shorts: $74.99 CAD\n• Mully Snapback: $29.99 CAD\n\nShop Men’s Clothing at amotherspassion.ca/collections/men-s-clothing",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "category",
+      "ref": "men-s-clothing",
+      "template": "grid",
+      "style": 2
+    },
+    {
+      "id": "g0101-womens-lightweight-hooded-windbreaker",
+      "slot": "single",
+      "image": "gen/g0101-womens-lightweight-hooded-windbreaker.jpg",
+      "caption": "Women's Lightweight Hooded Windbreaker ✨\n\nFor nights out and family photo days.\n\n$99.99 CAD\n\nShop now at amotherspassion.ca/products/womens-lightweight-hooded-windbreaker",
+      "tags": "#WomensFashion #OOTD",
+      "kind": "product",
+      "ref": "womens-lightweight-hooded-windbreaker",
+      "template": "hero",
+      "style": 2
     }
   ]
 }
