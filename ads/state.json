@@ -311,76 +311,120 @@
     },
     "2026-12-14 20:30": {
       "ad": "g0102-exp-robe-a-bretelles",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-15 07:30": {
       "ad": "g0103-exp-alpha-protocol-trouser-war-black",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-15 12:15": {
       "ad": "g0104-exp-lavender-lemongrass-magnesium-bath-soak",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-15 15:30": {
       "ad": "g0117-car-home-furniture-bed-light",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-15 17:30": {
       "ad": "g0122-hut-hideout-2-level-deluxe-cat-tree",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-15 20:30": {
       "ad": "g0105-exp-ribbed-ball-candle-trendy-handmade-decor",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-16 07:30": {
       "ad": "g0106-exp-noba-scoop-premium-cat-litter-scoop",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-16 12:15": {
       "ad": "g0107-exp-rockstar-jacket-stylish-dog-jacket-fashi",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-16 15:30": {
       "ad": "g0118-car-jewelry-1",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
+      "done": []
     },
     "2026-12-16 17:30": {
       "ad": "g0123-robe-casual",
+      "done": []
+    },
+    "2026-12-16 20:30": {
+      "ad": "g0108-exp-pothos-n-joy",
+      "done": []
+    },
+    "2026-12-13 07:00": {
+      "ad": "g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g",
       "done": [
         "facebook",
         "tiktok"
       ]
     },
-    "2026-12-16 20:30": {
-      "ad": "g0108-exp-pothos-n-joy",
+    "2026-12-13 09:00": {
+      "ad": "g0128-xmas-saint-patrick-s-day-collar-festive-luxur",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 11:00": {
+      "ad": "g0142-xone-maple-camo-sleeveless",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 13:00": {
+      "ad": "g0129-xmas-extra-virgin-olive-oil-15000ml",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 15:00": {
+      "ad": "g0139-xcar-herbs",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 17:00": {
+      "ad": "g0130-xmas-maple-camo-large",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 19:00": {
+      "ad": "g0131-xmas-pro-300",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-13 21:00": {
+      "ad": "g0132-xmas-oh-canada-large",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 07:00": {
+      "ad": "g0133-xmas-dead-center-short-sleeve",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 09:00": {
+      "ad": "g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 11:00": {
+      "ad": "g0143-xone-easter-bunny-set-festive-luxury-pet-acce",
       "done": []
     }
   },
@@ -389,6 +433,9 @@
     "single": 37,
     "carousel": 15,
     "info": 6,
-    "explain": 9
+    "explain": 9,
+    "xmas": 8,
+    "xmas-car": 1,
+    "xmas-single": 2
   }
 }
