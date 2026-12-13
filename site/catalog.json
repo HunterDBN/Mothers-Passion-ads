@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T23:20:26.942Z",
+ "fetched": "2026-12-13T07:58:55.106Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -328,7 +328,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 656,
+   "count": 659,
    "sample": [
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
@@ -19097,6 +19097,29 @@
    ]
   },
   {
+   "handle": "tablette-en-bois-2epaisseur-plusieurs-dimensions-disponible",
+   "title": "Tablette en bois 2\"Épaisseur Plusieurs dimensions disponible.",
+   "type": "Tablette en bois récupéré",
+   "vendor": "Entrepot La Grange",
+   "tags": [
+    "Entrepot La Grange",
+    "Shopify Collective"
+   ],
+   "price": "50.67",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SHWO2462BR_LIFESTYLE_2048x2048_1b122101-d329-46af-b49d-29d659f898ec.png?v=1788237586",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SHWO2462BR_LIFESTYLE_2048x2048_1b122101-d329-46af-b49d-29d659f898ec.png?v=1788237586",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/F3DF9040-B96E-466B-B997-47C38D7250AF_2_-PhotoRoom_1_2048x2048_f1f72d1b-875e-4367-be28-589c576cdb95.png?v=1788237586",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/2inchWhiskey_2048x2048_fd1745d5-1892-4e70-8800-3b7bd68768e5.png?v=1788237586",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/F3DF9040-B96E-466B-B997-47C38D7250AF_2_-PhotoRoom_2048x2048_a4474cef-eb27-48ee-998f-50c4e83a5d99.png?v=1788237586"
+   ],
+   "blurb": "Ces tablettes en bois recyclé sont magnifiquement peintes à la main et offrent différentes tailles et couleurs. Chaque pièce bénéficie d'une finition lisse et est peinte manuellement. Elles ajouteront un look rustique chic à n'importe quelle pièce et apporteront plus d'organisation et d'efficacité.",
+   "points": [],
+   "howto": null,
+   "collections": []
+  },
+  {
    "handle": "revetement-mural-noyer-moyen-paquet-de-10pi2",
    "title": "Revêtement mural \"Noyer Moyen\" paquet de 10pi2.",
    "type": "Revêtement mural en bois",
@@ -19160,6 +19183,29 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lbracket_2048x2048_834d9414-ed33-4702-a1ec-b7fd9c058c52.jpg?v=1788237584"
    ],
    "blurb": "Le support chic en métal noir aux dimensions inégalées (4\" a 12\") ! Avec des vis de montage noires et des capuchons Gyp, cette équerre a tablette de style \"L\" ne manquera pas de vous impressionner ! Vendu à l'unité",
+   "points": [],
+   "howto": null,
+   "collections": []
+  },
+  {
+   "handle": "tablette-flottante-en-bois-reclamer-2",
+   "title": "Tablette flottante en bois reclamer 2''",
+   "type": "",
+   "vendor": "Entrepot La Grange",
+   "tags": [
+    "Entrepot La Grange",
+    "Shopify Collective"
+   ],
+   "price": "69.95",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SHWO3682FBR_LIFESTYLE1.png?v=1788237584",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SHWO3682FBR_LIFESTYLE1.png?v=1788237584",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/colorswatch_whiskey.png?v=1788237584",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SHWO24368F_EMPTY.png?v=1788237584",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/shwo3682FHNY_lifestyle.png?v=1788237585"
+   ],
+   "blurb": "Magnifiques tablettes flottantes de 2\" d'épaisseur, de différentes tailles et couleurs. Une belle touche et un économiseur d'espace pour n'importe quelle chambre de votre maison ou bureau. Taille 24\" -36\" de long X 6-8\" de large X 2\" d'épaisseur Couleurs disponibles - Whiskey Brun, et Miel L’ensemble inclus une tablette repercé, les équerres Phantom, encrage en plastique pour mur en gyproc. Installation très simple",
    "points": [],
    "howto": null,
    "collections": []
@@ -45807,6 +45853,31 @@
    ]
   },
   {
+   "handle": "bilbao-gold-fabric-flush-mount-ceiling-light-for-bedroom-hallway-living-room",
+   "title": "BILBAO Gold Fabric Flush Mount Ceiling Light for Bedroom, Hallway & Living Room",
+   "type": "Ceiling Light Fixtures",
+   "vendor": "LumoCrafts",
+   "tags": [
+    "LumoCrafts",
+    "Shopify Collective"
+   ],
+   "price": "349.97",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bilbao_e_v5syu8v5syu8v5sy.png?v=1788162909",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bilbao_e_v5syu8v5syu8v5sy.png?v=1788162909",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4399_BILBAO_A.jpg?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4399_BILBAO_D.jpg?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/3432_BILBAO_A.jpg?v=1788162908"
+   ],
+   "blurb": "A refined fabric flush mount featuring premium Dutch textiles and a gold-lined interior that creates a warm, inviting glow. The BILBAO flush mount combines clean proportions, premium fabric, and a gold-lined interior to create lighting that feels warm and inviting from the moment it is switched on. The oversized drum shade is wrapped in high-quality fabric sourced from Amsterdam. Unlike glass or metal ceiling lights, the fabric introduces texture and softness, helping the fixture feel more connected to the furnishings and materials in the room. Inside the shade, a gold reflector warms the light before it enters the space. The effect is subtle but noticeable. Walls feel warmer, shadows feel s",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "trending-deals-1"
+   ]
+  },
+  {
    "handle": "ballo-6-light-scandinavian-pendant-light-for-dining-table-kitchen-island",
    "title": "Ballo 6-Light Scandinavian Pendant Light for Dining Table & Kitchen Island",
    "type": "Chandeliers",
@@ -45887,6 +45958,68 @@
     "Adds warmth and texture to neutral interiors",
     "Low-profile design works well with standard ceiling heights",
     "Comfortable everyday lighting for living spaces"
+   ],
+   "howto": null,
+   "collections": [
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "oslo-white-scandinavian-pendant-light-for-kitchen-island-dining",
+   "title": "OSLO White Scandinavian Pendant Light for Kitchen Island & Dining",
+   "type": "Pendant Light Fixtures",
+   "vendor": "LumoCrafts",
+   "tags": [
+    "LumoCrafts",
+    "Shopify Collective"
+   ],
+   "price": "299.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/oslo_qrxkxrqrxkxrqrxk.png?v=1788162908",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/oslo_qrxkxrqrxkxrqrxk.png?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4980_OSLO_WHITE_A.jpg?v=1788162907",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/OSLO_sv8k2ysv8k2ysv8k.png?v=1788162909",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4980_OSLO_WHITE_O.jpg?v=1788162907"
+   ],
+   "blurb": "A clean, balanced pendant that brings warmth and structure to the space. The OSLO pendant pairs soft white metal shades with a natural wood detail, creating a look that feels calm, grounded, and easy to place in modern interiors. The shades direct light downward, giving you focused illumination over the table or island, while still keeping the overall glow soft and comfortable. It's the kind of light that works just as well for everyday use as it does when the space is meant to feel relaxed and inviting. The wood element adds warmth and contrast, breaking up the white finish and tying the fixture into natural materials like oak tables, floors, and cabinetry. This balance is what makes it wor",
+   "points": [
+    "Focused downward light for dining tables and kitchen islands",
+    "Wood detail adds warmth and contrast to clean interiors",
+    "Simple, balanced form that feels calm and intentional",
+    "Works well with light wood, neutral palettes, and modern spaces",
+    "Adjustable height for flexible placement"
+   ],
+   "howto": null,
+   "collections": [
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "miki-modern-glass-globe-table-lamp-for-bedroom-living-room-nightstand",
+   "title": "MIKI Modern Glass Globe Table Lamp for Bedroom, Living Room & Nightstand",
+   "type": "Table Lamps",
+   "vendor": "LumoCrafts",
+   "tags": [
+    "LumoCrafts",
+    "Shopify Collective"
+   ],
+   "price": "99.97",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MIKI_wmrbulwmrbulwmrb.png?v=1788162908",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MIKI_wmrbulwmrbulwmrb.png?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16037_MIKI_WHITE_A.jpg?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16037_MIKI_WHITE_O1.jpg?v=1788162907",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/16037_MIKI_WHITE_D.jpg?v=1788162908"
+   ],
+   "blurb": "A compact sculptural table lamp that adds a soft atmospheric glow and playful modern character to the room. The MIKI table lamp combines a glowing glass globe with a clean geometric base, creating a piece that feels both minimal and expressive. Its compact sculptural form gives it the presence of a decorative object during the day, while the frosted glass softly illuminates the room with a warm ambient glow at night. Beyond lighting, MIKI works beautifully as an accent piece within neutral interiors. Designers often use colorful glass lamps like this to break up monochromatic spaces, adding a subtle pop of color, personality, and visual softness without overwhelming the room. The rounded sil",
+   "points": [
+    "Frosted glass softly diffuses the light for a warm ambient glow",
+    "Sculptural globe shape doubles as a decorative object",
+    "Compact size works well on nightstands, shelves, and consoles",
+    "Creates a softer atmosphere than exposed bulb table lamps",
+    "Minimal geometric form feels clean yet playful"
    ],
    "howto": null,
    "collections": [
