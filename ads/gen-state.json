@@ -1,6 +1,6 @@
 {
-  "count": 145,
-  "col_i": 7,
+  "count": 156,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -90,9 +90,19 @@
     "autumn",
     "maple-camo-sleeveless",
     "easter-bunny-set-festive-luxury-pet-accessory-set-1",
-    "argivit-classic-vitamins-and-minerals-30pcs"
+    "argivit-classic-vitamins-and-minerals-30pcs",
+    "birdie-time",
+    "kivo-elite-red-light-therapy-flashlight",
+    "blank",
+    "baby-blue-short-sleeve",
+    "shake-your-bunny-easter-dress-festive-luxury-dog-dress",
+    "ensemble-de-tisane-ensemble-complet-pack-de-varietes",
+    "paint-splatter",
+    "kivo-pro-red-blue-light-therapy-flashlight",
+    "blackout",
+    "oh-canada-short-sleeve"
   ],
-  "prod_n": 224,
+  "prod_n": 238,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -262,7 +272,7 @@
   "tier": "high",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 3,
+  "xcar_i": 4,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -281,6 +291,12 @@
       "harmony-solid-wood-bed-frame",
       "legacy-solid-wood-dresser",
       "harmony-solid-wood-nightstand"
+    ],
+    "men-s-clothing": [
+      "columbia-mens-silver-ridge-cargo-shorts",
+      "quarter-zip-long-sleeve-sweater-style-ogkse004",
+      "lifesaver-print-polo-style-ogksf018",
+      "petes-travel-tags-print-polo-style-ogksf014"
     ]
   }
 }

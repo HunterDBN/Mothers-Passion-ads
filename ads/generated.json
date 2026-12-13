@@ -1373,6 +1373,191 @@
       "ref": "argivit-classic-vitamins-and-minerals-30pcs",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0145-xmas-birdie-time",
+      "slot": "xmas",
+      "image": "gen/g0145-xmas-birdie-time-1.jpg",
+      "images": [
+        "gen/g0145-xmas-birdie-time-1.jpg",
+        "gen/g0145-xmas-birdie-time-2.jpg",
+        "gen/g0145-xmas-birdie-time-3.jpg",
+        "gen/g0145-xmas-birdie-time-4.jpg",
+        "gen/g0145-xmas-birdie-time-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Birdie Time, now $24.99 CAD (was $69.99)\n\nWhat it does: Birds and florals share a colourful all-over print built around the best score on the card. Birdie Time feels upbeat, detailed and ready for a memorable round.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy it's the perfect gift:\n• Athletic, slimmer men’s fit; size up one for a looser or more relaxed fit.\n• Lightweight and breathable.\n• Comfortable, well-made basics he'll reach for.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/birdie-time",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "birdie-time",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0146-xmas-kivo-elite-red-light-therapy-flashlight",
+      "slot": "xmas",
+      "image": "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-1.jpg",
+      "images": [
+        "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-1.jpg",
+        "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-2.jpg",
+        "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-3.jpg",
+        "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-4.jpg",
+        "gen/g0146-xmas-kivo-elite-red-light-therapy-flashlight-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Kivo Elite Red Light Therapy Flashlight, now $184.00 CAD (was $429.00)\n\nWhat it does: Packed with features such as a dimmer and pulse modes, the flashlight design allows easy use at home, on the go, or during daily activities.\n\nHow to use it:\n1. Charge it fully before first use.\n2. Follow the quick-start guide to set it up.\n3. Use it daily to make life a bit easier.\n\nWhy it's the perfect gift:\n• Smart tech that simplifies busy days.\n• Easy to use, no tech skills needed.\n• A practical gift anyone will use.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/kivo-elite-red-light-therapy-flashlight",
+      "tags": "#WellnessTech #Sauna #Recovery #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "kivo-elite-red-light-therapy-flashlight",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0147-xmas-blank",
+      "slot": "xmas",
+      "image": "gen/g0147-xmas-blank-1.jpg",
+      "images": [
+        "gen/g0147-xmas-blank-1.jpg",
+        "gen/g0147-xmas-blank-2.jpg",
+        "gen/g0147-xmas-blank-3.jpg",
+        "gen/g0147-xmas-blank-4.jpg",
+        "gen/g0147-xmas-blank-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Blank, now $24.99 CAD (was $34.99)\n\nWhat it does: Stretchy and comfortable with a bold style, our belts are crafted from stretch woven materials for a braided look and a perfect fit.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Braided woven stretchy material to ensure on and off course comfort.\n• No holes, punch through anywhere for the perfect fit every time.\n• Popular picks at a great price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/blank",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "blank",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0148-xmas-baby-blue-short-sleeve",
+      "slot": "xmas",
+      "image": "gen/g0148-xmas-baby-blue-short-sleeve-1.jpg",
+      "images": [
+        "gen/g0148-xmas-baby-blue-short-sleeve-1.jpg",
+        "gen/g0148-xmas-baby-blue-short-sleeve-2.jpg",
+        "gen/g0148-xmas-baby-blue-short-sleeve-3.jpg",
+        "gen/g0148-xmas-baby-blue-short-sleeve-4.jpg",
+        "gen/g0148-xmas-baby-blue-short-sleeve-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Baby Blue Short Sleeve, now $59.99 CAD (was $69.99)\n\nWhat it does: A soft baby-blue finish creates a fresh, easygoing alternative to traditional golf neutrals. The clean solid colour pairs naturally with almost anything in the bag.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Athletic women’s short-sleeve fit; consult the size guide before ordering.\n• Lightweight and breathable.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/baby-blue-short-sleeve",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "baby-blue-short-sleeve",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0149-xmas-shake-your-bunny-easter-dress-festive-lu",
+      "slot": "xmas",
+      "image": "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-1.jpg",
+      "images": [
+        "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-1.jpg",
+        "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-2.jpg",
+        "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-3.jpg",
+        "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-4.jpg",
+        "gen/g0149-xmas-shake-your-bunny-easter-dress-festive-lu-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Shake Your Bunny Easter Dress, now $38.00 CAD (was $50.00)\n\nWhat it does: This version features a yellow tutu-style skirt paired with a blue bow accent , creating a cheerful Easter look that feels fun, bright, and polished.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/shake-your-bunny-easter-dress-festive-luxury-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "shake-your-bunny-easter-dress-festive-luxury-dog-dress",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0150-xmas-ensemble-de-tisane-ensemble-complet-pack",
+      "slot": "xmas",
+      "image": "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-1.jpg",
+      "images": [
+        "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-1.jpg",
+        "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-2.jpg",
+        "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-3.jpg",
+        "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-4.jpg",
+        "gen/g0150-xmas-ensemble-de-tisane-ensemble-complet-pack-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Ensemble de tisane, now $123.50 CAD (was $130.00)\n\nWhat it does: OFFRE D'UNE DURÉE LIMITÉE Découvrez nos infusions innovantes conçues à partir d'aromates de la forêt boréale québécoise! Cet ensemble complet contient tout le nécessaire pour déguster les richesses de notre terroir.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/ensemble-de-tisane-ensemble-complet-pack-de-varietes",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "ensemble-de-tisane-ensemble-complet-pack-de-varietes",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0151-xmas-paint-splatter",
+      "slot": "xmas",
+      "image": "gen/g0151-xmas-paint-splatter-1.jpg",
+      "images": [
+        "gen/g0151-xmas-paint-splatter-1.jpg",
+        "gen/g0151-xmas-paint-splatter-2.jpg",
+        "gen/g0151-xmas-paint-splatter-3.jpg",
+        "gen/g0151-xmas-paint-splatter-4.jpg",
+        "gen/g0151-xmas-paint-splatter-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Paint Splatter, now $24.99 CAD (was $69.99)\n\nWhat it does: Scattered bursts of colour turn Paint Splatter into wearable controlled chaos. The energetic marks make every part of the print feel active and spontaneous.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy it's the perfect gift:\n• Athletic, slimmer men’s fit; size up one for a looser or more relaxed fit.\n• Lightweight and breathable.\n• Comfortable, well-made basics he'll reach for.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/paint-splatter",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "paint-splatter",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig",
+      "slot": "xmas",
+      "image": "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-1.jpg",
+      "images": [
+        "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-1.jpg",
+        "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-2.jpg",
+        "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-3.jpg",
+        "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-4.jpg",
+        "gen/g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Kivo Pro Red & Blue Light Therapy Flashlight, now $199.00 CAD (was $499.00)\n\nWhat it does: Equipped with dimmer and pulse settings, the flashlight form factor ensures convenient use at home, on the move, or during daily routines.\n\nHow to use it:\n1. Charge it fully before first use.\n2. Follow the quick-start guide to set it up.\n3. Use it daily to make life a bit easier.\n\nWhy it's the perfect gift:\n• Smart tech that simplifies busy days.\n• Easy to use, no tech skills needed.\n• A practical gift anyone will use.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/kivo-pro-red-blue-light-therapy-flashlight",
+      "tags": "#WellnessTech #Sauna #Recovery #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "kivo-pro-red-blue-light-therapy-flashlight",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0153-xcar-men-s-clothing",
+      "slot": "xmas-car",
+      "image": "gen/g0153-xcar-men-s-clothing-1.jpg",
+      "images": [
+        "gen/g0153-xcar-men-s-clothing-1.jpg",
+        "gen/g0153-xcar-men-s-clothing-2.jpg",
+        "gen/g0153-xcar-men-s-clothing-3.jpg",
+        "gen/g0153-xcar-men-s-clothing-4.jpg",
+        "gen/g0153-xcar-men-s-clothing-5.jpg",
+        "gen/g0153-xcar-men-s-clothing-6.jpg"
+      ],
+      "caption": "🎄 Gifts Under the Tree! Holiday sale on For Him:\n\n• Columbia Mens Silver Ridge Cargo Shorts: $48.74 CAD (was $74.99)\n• Quarter Zip Long Sleeve Sweater Style#OGKSE004: $84.00 CAD (was $105.00)\n• Lifesaver Print Polo Style #OGKSF018: $77.00 CAD (was $105.00)\n• Pete's Travel Tags Print Polo Style #OGKSF014: $77.00 CAD (was $105.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/men-s-clothing",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "men-s-clothing",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0154-xone-blackout",
+      "slot": "xmas-single",
+      "image": "gen/g0154-xone-blackout.jpg",
+      "caption": "🎄 HOLIDAY SALE: Blackout\n\nOne of our most-loved finds right now.\n\nNow $24.99 CAD (was $34.99)\n\n🎁 Shop now at amotherspassion.ca/products/blackout",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "blackout",
+      "template": "hero",
+      "style": 3
+    },
+    {
+      "id": "g0155-xone-oh-canada-short-sleeve",
+      "slot": "xmas-single",
+      "image": "gen/g0155-xone-oh-canada-short-sleeve.jpg",
+      "caption": "🎄 HOLIDAY SALE: Oh Canada Short Sleeve\n\nComfortable, pretty pieces for real life.\n\nNow $49.99 CAD (was $69.99)\n\n🎁 Shop now at amotherspassion.ca/products/oh-canada-short-sleeve",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "oh-canada-short-sleeve",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
