@@ -3,6 +3,7 @@
 //
 // Commands:
 //   node scripts/buffer.mjs discover            List the Buffer channels this token can post to.
+//   node scripts/buffer.mjs purge               Delete scheduled posts whose ad is off-brand (old look) and free their slots.
 //   node scripts/buffer.mjs check               Fail (exit 1) if any channel has fewer than MIN_QUEUED posts scheduled.
 //   node scripts/buffer.mjs fill [days]         Queue 5 posts/day (3 explainer carousels, 1 category carousel, 1 single) from today through N days ahead (default 14),
 //                                               stopping at Buffer's queue limit. Safe to run repeatedly.
@@ -47,6 +48,15 @@ function vancouverToUtc(dateStr, hhmm) {
 function vancouverToday() {
   const parts = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   return parts; // YYYY-MM-DD
+}
+
+// ---------- brand gate ----------
+// Only ads rendered by scripts/generate.mjs in the current look (STYLE there) may be posted:
+// those passed its brand check (logo, name, slogan, website inside the platform-safe area).
+const MIN_STYLE = 3;
+function onBrand(ad) {
+  if (!ad || (ad.style || 1) < MIN_STYLE) return false;
+  return (ad.images || [ad.image]).every((im) => im && fs.existsSync(path.join(ROOT, "ads", im)));
 }
 
 // ---------- Buffer API (GraphQL first, legacy v1 fallback) ----------
@@ -241,24 +251,34 @@ async function fill(daysArg) {
       if (pending.length === 0) { lastCovered = key; continue; }
       if (due.getTime() < now + 10 * 60 * 1000) continue;
       const entry = rec || { ad: null, done: [] };
+      // A slot holding an off-brand ad that no channel has posted yet gets a new ad.
+      if (entry.ad && !entry.done.length && !onBrand(generated.find((a) => a.id === entry.ad))) entry.ad = null;
       if (!entry.ad) {
-        // Next generated ad of this slot's kind; a single if none of that kind is ready.
+        // Next on-brand generated ad of this slot's kind, else of another kind. Never the old
+        // Canva ads and never an ad made before the current look (Hunter, Dec 12).
         let picked = null;
-        for (const kind of [SLOT_KIND[slot] || "single", "single"]) {
+        for (const kind of [SLOT_KIND[slot] || "single", "explain", "carousel", "single"]) {
           const list = generated.filter((a) => (a.slot || "single") === kind);
-          const gi = nextKind[kind] || 0;
+          let gi = nextKind[kind] || 0;
+          while (gi < list.length && !onBrand(list[gi])) gi += 1;
           if (gi < list.length) { picked = list[gi]; nextKind[kind] = gi + 1; break; }
+          nextKind[kind] = gi;
         }
         state.gen_next_by_kind = nextKind;
-        if (picked) {
-          entry.ad = picked.id;
-        } else {
-          entry.ad = legacy[state.next_index % legacy.length].id;
-          state.next_index = (state.next_index + 1) % legacy.length;
+        if (!picked) {
+          console.log(`::error::No on-brand ad ready for ${key}; left empty rather than post an off-brand image.`);
+          failures.push(key);
+          continue;
         }
+        entry.ad = picked.id;
       }
       state.slots[key] = entry;
-      const ad = ads.find((a) => a.id === entry.ad) || ads[0];
+      const ad = ads.find((a) => a.id === entry.ad);
+      if (!onBrand(ad)) {
+        console.log(`::error::${key} holds ${entry.ad}, which is not on-brand; not posting it. Run purge.`);
+        failures.push(key);
+        continue;
+      }
       const text = `${ad.caption}\n\n${hashtags} ${ad.tags || ""}`.trim();
       const base = IMAGE_BASE.replace(/\/images\/?$/, "");
       const imageUrl = ad.images
@@ -352,9 +372,72 @@ async function check() {
   }
 }
 
+// Every scheduled post in Buffer on these channels: [{ id, channelId, dueAt }].
+async function scheduledPosts(channels) {
+  const out = [];
+  const data = await gql(`query { account { organizations { id } } }`);
+  for (const org of data.account.organizations || []) {
+    let after = null;
+    for (let page = 0; ; page++) {
+      if (page >= 40) throw new Error("too many pages of scheduled posts");
+      const d = await gql(
+        `query Q($input: PostsInput!, $first: Int, $after: String) { posts(input: $input, first: $first, after: $after) { edges { node { id channelId dueAt } } pageInfo { hasNextPage endCursor } } }`,
+        { first: 50, after, input: { organizationId: org.id, filter: { status: ["scheduled"], channelIds: channels.map((c) => c.id) }, sort: [{ field: "dueAt", direction: "asc" }] } },
+      );
+      for (const e of d.posts?.edges || []) out.push(e.node);
+      if (!d.posts?.pageInfo?.hasNextPage) break;
+      after = d.posts.pageInfo.endCursor;
+    }
+  }
+  return out;
+}
+
+async function deletePost(id) {
+  const d = await gql(
+    `mutation D($input: DeletePostInput!) { deletePost(input: $input) { __typename ... on DeletePostSuccess { id } ... on MutationError { message } } }`,
+    { input: { id } },
+  );
+  if (d.deletePost?.message) throw new Error(d.deletePost.message);
+  if (d.deletePost?.__typename !== "DeletePostSuccess") throw new Error(`unexpected ${JSON.stringify(d.deletePost)}`);
+}
+
+// Remove every scheduled post whose slot holds an off-brand ad (old look, old Canva ads,
+// or anything that did not pass the brand check), then free the slot so fill re-queues
+// it with an on-brand ad. Posts Buffer has that we did not schedule are left alone.
+async function purge() {
+  const generated = fs.existsSync(path.join(ROOT, "ads/generated.json")) ? readJson("ads/generated.json").ads : [];
+  const state = loadState();
+  const channels = (await listChannels()).filter((c) => SERVICES.includes(c.service));
+  const svc = Object.fromEntries(channels.map((c) => [c.id, c.service]));
+  const posts = await scheduledPosts(channels);
+  let removed = 0, kept = 0, failed = 0;
+  for (const post of posts) {
+    const t = new Date(post.dueAt).getTime();
+    const key = Object.keys(state.slots).find((k) => Math.abs(vancouverToUtc(k.slice(0, 10), k.slice(11)).getTime() - t) <= 2 * 60 * 1000);
+    const rec = key && state.slots[key];
+    if (!rec || !rec.ad) { console.log(`::warning::Scheduled post ${post.id} (${post.dueAt}, ${svc[post.channelId]}) is not one of ours; left alone.`); continue; }
+    if (onBrand(generated.find((a) => a.id === rec.ad))) { kept += 1; continue; }
+    if (DRY) { console.log(`[dry] would delete ${key} ${svc[post.channelId]} :: ${rec.ad}`); continue; }
+    try {
+      await deletePost(post.id);
+      rec.done = (rec.done || []).filter((s) => s !== svc[post.channelId]);
+      removed += 1;
+      console.log(`Deleted off-brand post ${key} ${svc[post.channelId]} :: ${rec.ad}`);
+    } catch (e) {
+      failed += 1;
+      console.log(`::error::Could not delete ${post.id} (${key} ${svc[post.channelId]}): ${e.message.slice(0, 300)}`);
+    }
+  }
+  for (const rec of Object.values(state.slots)) if (rec.ad && !(rec.done || []).length && !onBrand(generated.find((a) => a.id === rec.ad))) rec.ad = null;
+  if (!DRY) writeJson("ads/state.json", state);
+  console.log(`Purge: ${removed} off-brand post(s) deleted, ${kept} on-brand kept, ${failed} failed.`);
+  if (failed) process.exitCode = 1;
+}
+
 const [cmd, arg] = process.argv.slice(2);
 if (!TOKEN && !DRY) { console.error("BUFFER_ACCESS_TOKEN is not set"); process.exit(1); }
 if (cmd === "discover") await discover();
 else if (cmd === "fill" || cmd === "schedule-day") await fill(arg);
 else if (cmd === "check") await check();
+else if (cmd === "purge") await purge();
 else { console.error("usage: buffer.mjs discover | fill [days] | check"); process.exit(2); }

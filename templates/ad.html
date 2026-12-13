@@ -8,7 +8,9 @@
       covers everything below ~1680 with the caption, and has buttons on the right (x>920) below ~1100.
     - TikTok profile grid shows a 3:4 centre crop (y 240-1680) with view counts over its bottom fifth.
     - Facebook feed shows a 4:5 centre crop (y 285-1635).
-  So the logo, headline, price and website all sit between y=350 and y=1590, and nothing
+  scripts/generate.mjs checks every render (brandCheck) and fails the run if the logo,
+  name, slogan or website is missing or outside that area.
+  So the logo, slogan, headline, price and website all sit between y=350 and y=1590, and nothing
   important sits at the right edge below y=1100. The bands above and below are decoration only.
 -->
 <style>
@@ -25,7 +27,6 @@ body{font-family:'Jost',sans-serif;color:var(--body);-webkit-font-smoothing:anti
 /* decoration bands (may be hidden by app UI) */
 .band-top{position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(180deg,var(--rose) 0%,rgba(233,207,197,0) 100%);opacity:.55}
 .band-bot{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(0deg,var(--rose) 0%,rgba(233,207,197,0) 100%);opacity:.55}
-.tagline{position:absolute;left:0;right:0;bottom:150px;text-align:center;font-size:24px;letter-spacing:.5em;color:var(--terra);opacity:.6;font-weight:500}
 
 /* brand lock-up: always at the same place, always full strength */
 .brand{position:absolute;left:0;right:0;top:350px;height:170px;display:flex;align-items:center;justify-content:center;gap:26px}
@@ -33,6 +34,7 @@ body{font-family:'Jost',sans-serif;color:var(--body);-webkit-font-smoothing:anti
 .brand .wm{display:flex;flex-direction:column;align-items:flex-start;color:var(--terra-d)}
 .brand .wm b{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:62px;letter-spacing:.06em;line-height:.95}
 .brand .wm i{font-style:normal;font-family:'Jost';font-weight:500;font-size:28px;letter-spacing:.62em;margin-top:8px;margin-left:4px}
+.brand .wm em{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:38px;color:var(--sage);margin-top:8px;margin-left:2px;letter-spacing:.01em;line-height:1}
 
 .eyebrow{top:548px;text-align:center;font-size:26px;letter-spacing:.38em;font-weight:500;color:var(--terra)}
 .chip{display:inline-block;background:var(--terra);color:#fff;font-size:26px;letter-spacing:.26em;font-weight:500;padding:13px 30px;border-radius:999px}
@@ -94,8 +96,7 @@ body{font-family:'Jost',sans-serif;color:var(--body);-webkit-font-smoothing:anti
 <body>
 <template id="chrome">
   <div class="band-top"></div><div class="band-bot"></div>
-  <div class="tagline">HEALTHY MOM &nbsp;·&nbsp; HAPPY HOME</div>
-  <div class="brand"><img data-logo><div class="wm"><b>A MOTHER'S</b><i>PASSION</i></div></div>
+  <div class="brand"><img data-logo><div class="wm"><b>A MOTHER'S</b><i>PASSION</i><em class="slogan">Healthy Mom. Happy Home.</em></div></div>
   <div class="shop"><span><small>SHOP</small>amotherspassion.ca</span></div>
 </template>
 
