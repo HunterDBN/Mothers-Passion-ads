@@ -286,6 +286,17 @@ async function fill(daysArg) {
         : ad.image
           ? `${base}/${ad.image}`
           : `${IMAGE_BASE}/${ad.id}.jpg`;
+      // Buffer fetches images from GitHub; make sure they are really there first.
+      if (!DRY) {
+        const urls = Array.isArray(imageUrl) ? imageUrl : [imageUrl];
+        const missing = [];
+        for (const u of urls) { try { const r = await fetch(u, { method: "HEAD" }); if (!r.ok) missing.push(u); } catch { missing.push(u); } }
+        if (missing.length) {
+          console.log(`::error::${key} ${ad.id}: ${missing.length} image(s) not reachable yet (${missing[0]}); not scheduling it this run.`);
+          failures.push(key);
+          continue;
+        }
+      }
       for (const ch of pending) {
         const label = `${key} ${TZ} -> ${ch.service}:${ch.name} :: ${ad.id}`;
         if (DRY) { console.log(`[dry] ${label}`); entry.done.push(ch.service); continue; }
