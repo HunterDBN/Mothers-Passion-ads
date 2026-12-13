@@ -1067,6 +1067,312 @@
       "ref": "bergamot-chamomile-magnesium-bath-soak",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g",
+      "slot": "xmas",
+      "image": "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-1.jpg",
+      "images": [
+        "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-1.jpg",
+        "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-2.jpg",
+        "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-3.jpg",
+        "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-4.jpg",
+        "gen/g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Jane Iredale Colorluxe High Impact Lip Glaze, now $56.95 CAD (was $67.00)\n\nWhat it does: Each shade delivers rich colour with a cushiony, never-sticky feel and a mirror-like finish that enhances the natural look of lips. Perfect for trying multiple shades or taking your glow on the go.\n\nHow to use it:\n1. Pick a quiet moment: after bedtime works wonders.\n2. Light it, run it, or pour it, and put your phone away.\n3. Breathe slowly and let ten minutes be just yours.\n\nWhy it's the perfect gift:\n• Au Naturel – Light pink nude.\n• Siren – Vibrant red.\n• Turns an ordinary evening into a ritual.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/jane-iredale-colorluxe-high-impact-lip-glaze-mini-trio",
+      "tags": "#SelfCareSunday #CandleLover #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "jane-iredale-colorluxe-high-impact-lip-glaze-mini-trio",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0128-xmas-saint-patrick-s-day-collar-festive-luxur",
+      "slot": "xmas",
+      "image": "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-1.jpg",
+      "images": [
+        "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-1.jpg",
+        "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-2.jpg",
+        "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-3.jpg",
+        "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-4.jpg",
+        "gen/g0128-xmas-saint-patrick-s-day-collar-festive-luxur-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Saint Patrick’s Day Collar, now $29.00 CAD (was $45.00)\n\nWhat it does: This version features a green clover design , adding a classic holiday touch that feels playful yet polished.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/saint-patrick-s-day-collar-festive-luxury-dog-collar",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "saint-patrick-s-day-collar-festive-luxury-dog-collar",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0129-xmas-extra-virgin-olive-oil-15000ml",
+      "slot": "xmas",
+      "image": "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-1.jpg",
+      "images": [
+        "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-1.jpg",
+        "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-2.jpg",
+        "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-3.jpg",
+        "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-4.jpg",
+        "gen/g0129-xmas-extra-virgin-olive-oil-15000ml-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Extra Virgin Olive Oil, now $249.99 CAD (was $429.99)\n\nWhat it does: A large 15,000 ML tin of cold-pressed extra virgin olive oil, carefully sourced from the sun-kissed groves of Antakya, Turkey.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/extra-virgin-olive-oil-15000ml",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "extra-virgin-olive-oil-15000ml",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0130-xmas-maple-camo-large",
+      "slot": "xmas",
+      "image": "gen/g0130-xmas-maple-camo-large-1.jpg",
+      "images": [
+        "gen/g0130-xmas-maple-camo-large-1.jpg",
+        "gen/g0130-xmas-maple-camo-large-2.jpg",
+        "gen/g0130-xmas-maple-camo-large-3.jpg",
+        "gen/g0130-xmas-maple-camo-large-4.jpg",
+        "gen/g0130-xmas-maple-camo-large-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Maple Camo Large), now $29.99 CAD (was $34.99)\n\nWhat it does: Never lose your towel, even when your ball has other plans. Our magnetic golf towels are built for the golfer who somehow ends up two fairways over and still wants clean clubs.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy it's the perfect gift:\n• Premium waffle weave microfiber.\n• Fast drying and highly absorbent material.\n• Comfortable, well-made basics he'll reach for.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/maple-camo-large",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "maple-camo-large",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0131-xmas-pro-300",
+      "slot": "xmas",
+      "image": "gen/g0131-xmas-pro-300-1.jpg",
+      "images": [
+        "gen/g0131-xmas-pro-300-1.jpg",
+        "gen/g0131-xmas-pro-300-2.jpg",
+        "gen/g0131-xmas-pro-300-3.jpg",
+        "gen/g0131-xmas-pro-300-4.jpg",
+        "gen/g0131-xmas-pro-300-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pro 300, now $719.00 CAD (was $799.00)\n\nWhat it does: The most compact panel in the Pro 2 Series, built for focused recovery — a shoulder, a lower back, the face at the end of a long week.\n\nHow to use it:\n1. Start on clean, dry skin.\n2. Glide the device slowly over each area as directed.\n3. Use a few times a week for best results.\n\nWhy it's the perfect gift:\n• 60 medical-grade LEDs across red and near-infrared wavelengths.\n• 13\" × 9\" footprint on a weighted tabletop stand — fits a desk, a nightstand, the corner of a room.\n• Spa-style results at home.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pro-300",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pro-300",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0132-xmas-oh-canada-large",
+      "slot": "xmas",
+      "image": "gen/g0132-xmas-oh-canada-large-1.jpg",
+      "images": [
+        "gen/g0132-xmas-oh-canada-large-1.jpg",
+        "gen/g0132-xmas-oh-canada-large-2.jpg",
+        "gen/g0132-xmas-oh-canada-large-3.jpg",
+        "gen/g0132-xmas-oh-canada-large-4.jpg",
+        "gen/g0132-xmas-oh-canada-large-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Oh Canada Large), now $29.99 CAD (was $34.99)\n\nWhat it does: Never lose your towel, even when your ball has other plans. Our magnetic golf towels are built for the golfer who somehow ends up two fairways over and still wants clean clubs.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Premium waffle weave microfiber.\n• Fast drying and highly absorbent material.\n• Popular picks at a great price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/oh-canada-large",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "oh-canada-large",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0133-xmas-dead-center-short-sleeve",
+      "slot": "xmas",
+      "image": "gen/g0133-xmas-dead-center-short-sleeve-1.jpg",
+      "images": [
+        "gen/g0133-xmas-dead-center-short-sleeve-1.jpg",
+        "gen/g0133-xmas-dead-center-short-sleeve-2.jpg",
+        "gen/g0133-xmas-dead-center-short-sleeve-3.jpg",
+        "gen/g0133-xmas-dead-center-short-sleeve-4.jpg",
+        "gen/g0133-xmas-dead-center-short-sleeve-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Dead Center Short Sleeve, now $49.99 CAD (was $69.99)\n\nWhat it does: Bold pink skulls give Dead Center a darkly playful identity. The high-contrast repeat balances rebellious energy with a pattern clean enough to wear for a full round.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Athletic women’s short-sleeve fit; consult the size guide before ordering.\n• Lightweight and breathable.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/dead-center-short-sleeve",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "dead-center-short-sleeve",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh",
+      "slot": "xmas",
+      "image": "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-1.jpg",
+      "images": [
+        "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-1.jpg",
+        "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-2.jpg",
+        "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-3.jpg",
+        "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-4.jpg",
+        "gen/g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Easter Bunny Shirt, now $34.00 CAD (was $40.00)\n\nWhat it does: This version features a dark blue base accented with a peach bow and playful rabbit details in peach, green, and blue , creating a cheerful yet polished Easter look.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/easter-bunny-shirt-festive-luxury-dog-shirt",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "easter-bunny-shirt-festive-luxury-dog-shirt",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0135-xmas-the-herbalist-s-box",
+      "slot": "xmas",
+      "image": "gen/g0135-xmas-the-herbalist-s-box-1.jpg",
+      "images": [
+        "gen/g0135-xmas-the-herbalist-s-box-1.jpg",
+        "gen/g0135-xmas-the-herbalist-s-box-2.jpg",
+        "gen/g0135-xmas-the-herbalist-s-box-3.jpg",
+        "gen/g0135-xmas-the-herbalist-s-box-4.jpg",
+        "gen/g0135-xmas-the-herbalist-s-box-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: The Herbalist’s Box, now $216.00 CAD (was $246.00)\n\nWhat it does: What is The Herbalist’s Box? The Herbalist’s Box is our ultimate wellness collection, featuring an 18-piece curated selection of our finest wildcrafted remedies.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/the-herbalist-s-box",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "the-herbalist-s-box",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0136-xmas-royal",
+      "slot": "xmas",
+      "image": "gen/g0136-xmas-royal-1.jpg",
+      "images": [
+        "gen/g0136-xmas-royal-1.jpg",
+        "gen/g0136-xmas-royal-2.jpg",
+        "gen/g0136-xmas-royal-3.jpg",
+        "gen/g0136-xmas-royal-4.jpg",
+        "gen/g0136-xmas-royal-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Royal, now $14.99 CAD (was $34.99)\n\nWhat it does: Stretchy and comfortable with a bold style, our belts are crafted from stretch woven materials for a braided look and a perfect fit.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy it's the perfect gift:\n• Braided woven stretchy material to ensure on and off course comfort.\n• No holes, punch through anywhere for the perfect fit every time.\n• Comfortable, well-made basics he'll reach for.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/royal",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "royal",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0137-xmas-blisspod-prague-canadian-red-cedar-outdo",
+      "slot": "xmas",
+      "image": "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-1.jpg",
+      "images": [
+        "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-1.jpg",
+        "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-2.jpg",
+        "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-3.jpg",
+        "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-4.jpg",
+        "gen/g0137-xmas-blisspod-prague-canadian-red-cedar-outdo-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Blisspod Prague, now $8,999.00 CAD (was $12,499.00)\n\nWhat it does: Prague has full glass back for relaxing while enjoying the scenery outside.\n\nHow to use it:\n1. Charge it fully before first use.\n2. Follow the quick-start guide to set it up.\n3. Use it daily to make life a bit easier.\n\nWhy it's the perfect gift:\n• Smart tech that simplifies busy days.\n• Easy to use, no tech skills needed.\n• A practical gift anyone will use.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person",
+      "tags": "#WellnessTech #Sauna #Recovery #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0138-xmas-autumn",
+      "slot": "xmas",
+      "image": "gen/g0138-xmas-autumn-1.jpg",
+      "images": [
+        "gen/g0138-xmas-autumn-1.jpg",
+        "gen/g0138-xmas-autumn-2.jpg",
+        "gen/g0138-xmas-autumn-3.jpg",
+        "gen/g0138-xmas-autumn-4.jpg",
+        "gen/g0138-xmas-autumn-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Autumn, now $14.99 CAD (was $34.99)\n\nWhat it does: Stretchy and comfortable with a bold style, our belts are crafted from stretch woven materials for a braided look and a perfect fit.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Braided woven stretchy material to ensure on and off course comfort.\n• No holes, punch through anywhere for the perfect fit every time.\n• Popular picks at a great price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/autumn",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "autumn",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0139-xcar-herbs",
+      "slot": "xmas-car",
+      "image": "gen/g0139-xcar-herbs-1.jpg",
+      "images": [
+        "gen/g0139-xcar-herbs-1.jpg",
+        "gen/g0139-xcar-herbs-2.jpg",
+        "gen/g0139-xcar-herbs-3.jpg",
+        "gen/g0139-xcar-herbs-4.jpg",
+        "gen/g0139-xcar-herbs-5.jpg",
+        "gen/g0139-xcar-herbs-6.jpg"
+      ],
+      "caption": "🎄 Stocking Stuffers on Sale! Holiday sale on Herbs, Teas & Oils:\n\n• Energy Tea Citrus Rose Herbal Blend: $7.99 CAD (was $10.49)\n• Tea Tree Natural Soap: $12.99 CAD (was $15.99)\n• Extra Virgin Olive Oil: $249.99 CAD (was $429.99)\n• Silver Natural Soap: $12.99 CAD (was $15.99)\n\n🎁 Shop them all at amotherspassion.ca/collections/herbs",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "herbs",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0140-xcar-home-outdoor",
+      "slot": "xmas-car",
+      "image": "gen/g0140-xcar-home-outdoor-1.jpg",
+      "images": [
+        "gen/g0140-xcar-home-outdoor-1.jpg",
+        "gen/g0140-xcar-home-outdoor-2.jpg",
+        "gen/g0140-xcar-home-outdoor-3.jpg",
+        "gen/g0140-xcar-home-outdoor-4.jpg",
+        "gen/g0140-xcar-home-outdoor-5.jpg",
+        "gen/g0140-xcar-home-outdoor-6.jpg"
+      ],
+      "caption": "🎄 Merry & Bright Deals! Holiday sale on Home & Outdoor:\n\n• Modern 2-Panel Folding Adirondack Chair: $299.00 CAD (was $381.00)\n• Blisspod Portable: $249.00 CAD (was $329.00)\n• Blisspod Vienna: $6,448.00 CAD (was $6,499.00)\n• Blisspod Prague: $8,999.00 CAD (was $12,499.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/home-outdoor",
+      "tags": "#OutdoorLiving #HomeSweetHome #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "home-outdoor",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0141-xcar-home-furniture-bed-light",
+      "slot": "xmas-car",
+      "image": "gen/g0141-xcar-home-furniture-bed-light-1.jpg",
+      "images": [
+        "gen/g0141-xcar-home-furniture-bed-light-1.jpg",
+        "gen/g0141-xcar-home-furniture-bed-light-2.jpg",
+        "gen/g0141-xcar-home-furniture-bed-light-3.jpg",
+        "gen/g0141-xcar-home-furniture-bed-light-4.jpg",
+        "gen/g0141-xcar-home-furniture-bed-light-5.jpg",
+        "gen/g0141-xcar-home-furniture-bed-light-6.jpg"
+      ],
+      "caption": "🎄 Wrapped Up With Love! Holiday sale on Home, Furniture & Bed:\n\n• Elara Solid Wood Bed Frame: $749.89 CAD (was $1,183.08)\n• Harmony Solid Wood Bed Frame: $749.99 CAD (was $1,183.08)\n• Legacy Solid Wood Dresser: $649.99 CAD (was $1,119.26)\n• Harmony Solid Wood Nightstand: $249.99 CAD (was $444.62)\n\n🎁 Shop them all at amotherspassion.ca/collections/home-furniture-bed-light",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "home-furniture-bed-light",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0142-xone-maple-camo-sleeveless",
+      "slot": "xmas-single",
+      "image": "gen/g0142-xone-maple-camo-sleeveless.jpg",
+      "caption": "🎄 HOLIDAY SALE: Maple Camo Sleeveless\n\nComfortable, pretty pieces for real life.\n\nNow $59.99 CAD (was $69.99)\n\n🎁 Shop now at amotherspassion.ca/products/maple-camo-sleeveless",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "maple-camo-sleeveless",
+      "template": "hero",
+      "style": 3
+    },
+    {
+      "id": "g0143-xone-easter-bunny-set-festive-luxury-pet-acce",
+      "slot": "xmas-single",
+      "image": "gen/g0143-xone-easter-bunny-set-festive-luxury-pet-acce.jpg",
+      "caption": "🎄 HOLIDAY SALE: Easter Bunny Set\n\nThe cutest outfits for your fur baby.\n\nNow $28.00 CAD (was $35.00)\n\n🎁 Shop now at amotherspassion.ca/products/easter-bunny-set-festive-luxury-pet-accessory-set-1",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "easter-bunny-set-festive-luxury-pet-accessory-set-1",
+      "template": "hero",
+      "style": 3
+    },
+    {
+      "id": "g0144-xone-argivit-classic-vitamins-and-minerals-30",
+      "slot": "xmas-single",
+      "image": "gen/g0144-xone-argivit-classic-vitamins-and-minerals-30.jpg",
+      "caption": "🎄 HOLIDAY SALE: Argivit Classic Vitamins and Minerals\n\nSteep, sip and slow down.\n\nNow $55.99 CAD (was $59.99)\n\n🎁 Shop now at amotherspassion.ca/products/argivit-classic-vitamins-and-minerals-30pcs",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "argivit-classic-vitamins-and-minerals-30pcs",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
