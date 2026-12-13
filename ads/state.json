@@ -310,15 +310,85 @@
       ]
     },
     "2026-12-14 20:30": {
-      "ad": "g0078-exp-breakfast-ball-snapback",
+      "ad": "g0102-exp-robe-a-bretelles",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 07:30": {
+      "ad": "g0103-exp-alpha-protocol-trouser-war-black",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 12:15": {
+      "ad": "g0104-exp-lavender-lemongrass-magnesium-bath-soak",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 15:30": {
+      "ad": "g0117-car-home-furniture-bed-light",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 17:30": {
+      "ad": "g0122-hut-hideout-2-level-deluxe-cat-tree",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 20:30": {
+      "ad": "g0105-exp-ribbed-ball-candle-trendy-handmade-decor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 07:30": {
+      "ad": "g0106-exp-noba-scoop-premium-cat-litter-scoop",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 12:15": {
+      "ad": "g0107-exp-rockstar-jacket-stylish-dog-jacket-fashi",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 15:30": {
+      "ad": "g0118-car-jewelry-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 17:30": {
+      "ad": "g0123-robe-casual",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 20:30": {
+      "ad": "g0108-exp-pothos-n-joy",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 35,
-    "carousel": 13,
+    "single": 37,
+    "carousel": 15,
     "info": 6,
-    "explain": 2
+    "explain": 9
   }
 }
