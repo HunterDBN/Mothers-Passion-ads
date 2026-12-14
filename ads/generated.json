@@ -1558,6 +1558,24 @@
       "ref": "oh-canada-short-sleeve",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0156-xmas-easter-bunny-collar-festive-luxury-dog-c",
+      "slot": "xmas",
+      "image": "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-1.jpg",
+      "images": [
+        "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-1.jpg",
+        "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-2.jpg",
+        "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-3.jpg",
+        "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-4.jpg",
+        "gen/g0156-xmas-easter-bunny-collar-festive-luxury-dog-c-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Easter Bunny Collar, now $21.00 CAD (was $38.00)\n\nWhat it does: This version features a multi-colour design with bunny and carrot details , creating a playful yet polished look perfect for Easter celebrations.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/easter-bunny-collar-festive-luxury-dog-collar",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "easter-bunny-collar-festive-luxury-dog-collar",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "count": 156,
-  "col_i": 18,
+  "count": 157,
+  "col_i": 4,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -100,9 +100,10 @@
     "paint-splatter",
     "kivo-pro-red-blue-light-therapy-flashlight",
     "blackout",
-    "oh-canada-short-sleeve"
+    "oh-canada-short-sleeve",
+    "easter-bunny-collar-festive-luxury-dog-collar"
   ],
-  "prod_n": 238,
+  "prod_n": 239,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -269,7 +270,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 4,

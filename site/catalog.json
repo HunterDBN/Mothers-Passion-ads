@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T07:58:55.106Z",
+ "fetched": "2026-12-14T06:20:30.228Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -8,18 +8,18 @@
    "description": "",
    "count": 102,
    "sample": [
+    "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
+    "natural-cellulose-scrub-sponges-2-pack-plastic-free-cleaning-made-easy",
+    "natural-laundry-stain-remover-bar-plastic-free-powerful",
+    "honey-almond-deep-hydration",
+    "lavender-rosemary-conditioner-bar-smooth-strengthen",
     "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
-    "vanilla-eclipse-bath-bomb",
-    "bergamot-chamomile-magnesium-bath-soak",
-    "unicorn-poop-bath-dust",
-    "unicorn-farts-bubble-bath",
-    "bergamot-chamomile-bubble-bath",
-    "orange-creamsicle-bubble-bath",
-    "salt-sage-bath-bomb"
+    "bergamot-chamomile-magnesium-bath-soak"
    ]
   },
   {
@@ -27,8 +27,11 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 209,
+   "count": 207,
    "sample": [
+    "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
+    "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
     "rayhana-root-tea-spiced-herbal-citrus-blend",
@@ -37,10 +40,7 @@
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
     "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
-    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
-    "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics",
-    "sultan-herbal-tea-cubes",
-    "valerian-root-100-natural-pure-dried-herb-loose-tea"
+    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat"
    ]
   },
   {
@@ -132,8 +132,10 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 177,
+   "count": 174,
    "sample": [
+    "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
+    "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
     "rayhana-root-tea-spiced-herbal-citrus-blend",
@@ -143,9 +145,7 @@
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
     "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "grapefruit-spearmint-magnesium-bath-soak",
-    "bergamot-chamomile-bubble-bath",
-    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
-    "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics"
+    "bergamot-chamomile-bubble-bath"
    ]
   },
   {
@@ -216,7 +216,7 @@
    "title": "Kitchen",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/kitchen-logo_49612f7a-550e-4b0c-9ffc-da341c9e1955.png?v=1788232751",
    "description": "",
-   "count": 11,
+   "count": 10,
    "sample": [
     "classic-medium-wood-reversible-cutting-board",
     "classic-large-wood-reversible-cutting-board",
@@ -227,8 +227,7 @@
     "hatsukokoro-hikari-petty-130-mm-gyuto-195-mm",
     "hatsukokoro-hikari-sld-petty-130mm",
     "naniwa-standard-1000",
-    "masamoto-ks-kiritsuke-gyuto-220-mm",
-    "hatsukokoro-aokitae-gyuto-210mm"
+    "masamoto-ks-kiritsuke-gyuto-220-mm"
    ]
   },
   {
@@ -330,14 +329,14 @@
    "description": "",
    "count": 659,
    "sample": [
+    "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
-    "vanilla-eclipse-bath-bomb",
     "bergamot-chamomile-magnesium-bath-soak",
     "unicorn-poop-bath-dust",
-    "unicorn-farts-bubble-bath",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
     "salt-sage-bath-bomb",
@@ -370,7 +369,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 311,
+   "count": 310,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -599,32 +598,6 @@
    ]
   },
   {
-   "handle": "winter-tea-herbal-wellness-blend-by-rayhana-organics",
-   "title": "Winter Tea – Herbal Wellness Blend by Rayhana Organics",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "8.49",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea02.jpg?v=1788443723",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea02.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea01.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea03.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/winter-tea-SM.jpg?v=1788443723"
-   ],
-   "blurb": "A warm, comforting herbal blend crafted with whole flowers, leaves, and citrus elements to support wellness during the cold season. Rayhana Organics’ Winter Tea offers a soothing, aromatic experience that’s perfect for cozy evenings and seasonal rituals. Ingredients: Linden, Sage, Marshmallow Root, Calendula, Mallow Flower, Chamomile, Lemon Balm, Thyme, Apple, Cinnamon, Hibiscus, Rose Petals, Dried Lemon Slices, and other seasonal herbs. Preparation: Steep 1 tablespoon of tea in hot water (90°C) for 6–8 minutes. Best enjoyed hot. Storage: Store in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Herbal, citrusy, slightly floral Flavor Mellow, lemony, ",
-   "points": [],
-   "howto": "Steep 1 tablespoon of tea in hot water (90°C) for 6–8 minutes. Best enjoyed hot.",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
    "handle": "st-john-s-wort-herbal-tea",
    "title": "St. John’s Wort Herbal Tea",
    "type": "",
@@ -642,29 +615,6 @@
    "blurb": "A classic calming infusion, St. John's Wort Tea by Rayhana is made from carefully dried Hypericum perforatum leaves and flowers. Known for its soothing nature, this herbal tea offers a golden-hued brew with mild earthy flavor, ideal for unwinding in the evening or during stressful days. Ingredients: Dried St. John's Wort (Hypericum perforatum) Preparation: Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm. Storage: Store in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Herbal, slightly woody Flavor Mild, earthy with faint bitter undertones Appearance Light golden infusion with green floral flecks Aftertaste Dry",
    "points": [],
    "howto": "Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm.",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
-   "handle": "cacao-coffee-herbal-toothpaste-90-ml-gentle-whitening-fresh-breath",
-   "title": "Cacao & Coffee Herbal Toothpaste – 90 ml | Gentle Whitening & Fresh Breath",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "13.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cacao-coffee-herbal-toothpaste-90-ml-gentle-whitening.jpg?v=1788443722",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/cacao-coffee-herbal-toothpaste-90-ml-gentle-whitening.jpg?v=1788443722"
-   ],
-   "blurb": "Enjoy a unique twist on natural oral care with this herbal toothpaste infused with cacao and coffee extracts. Formulated without fluoride, it gently supports enamel and helps remove surface stains while delivering a fresh, naturally energizing feel. The blend of mint and menthol ensures long-lasting freshness. All ingredients are halal, vegan, and gluten-free—perfect for daily use. Made with natural cacao and coffee extracts Helps gently remove surface stains for a brighter smile Freshens breath with mint oil and menthol Fluoride-free, SLS/SLES-free, and paraben-free No artificial colors, titanium dioxide, sugar, salt, or gluten Sweetened with 100% plant-based stevia Vegan, halal, and gluten",
-   "points": [],
-   "howto": null,
    "collections": [
     "candles-self-care",
     "herbs"
@@ -23603,31 +23553,6 @@
    ]
   },
   {
-   "handle": "tisane-en-sachet-individuel-rose-camomille",
-   "title": "Tisane en sachet individuel - Rose & Camomille",
-   "type": "Tisane",
-   "vendor": "Floèm",
-   "tags": [
-    "Floem",
-    "Shopify Collective"
-   ],
-   "price": "1.40",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-904610.jpg?v=1788235841",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-904610.jpg?v=1788235841",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-885114.jpg?v=1788235840",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-931567.jpg?v=1788235841",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-792572.jpg?v=1788235840"
-   ],
-   "blurb": "Infusion délicate au ruban floral subtil, avec un côté sauvage rustique. Un doux mélange rappelant les herbes des champs en floraison.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
    "handle": "meleze-aiguille",
    "title": "Mélèze, aiguille",
    "type": "Ingrédients",
@@ -42717,31 +42642,6 @@
    "collections": []
   },
   {
-   "handle": "out-about-bag",
-   "title": "Out & About Bag",
-   "type": "Accessories",
-   "vendor": "bäre activewear",
-   "tags": [
-    "bare activewear",
-    "Shopify Collective"
-   ],
-   "price": "65.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_24972.jpg?v=1788165644",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_24972.jpg?v=1788165644",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_2493.jpg?v=1788165643",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_2495.jpg?v=1788165644",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_2479.jpg?v=1788165644"
-   ],
-   "blurb": "Sporty meets chic in this perfectly designed sling bag that will compliment everyone of your athleisure looks.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "oasis-sport-bra-long-cut",
    "title": "OASIS SPORT BRA - LONG CUT",
    "type": "",
@@ -45817,36 +45717,6 @@
    ],
    "blurb": "Blade Length 220 mm Total Length 370 mm Steel White #2 carbon steel Handle Magnolia Ferrule Buffalo Horn Rockwell 61-62 Height Spine to heel 45 mm Width at Spine 2.9 mm Weight 148 grams Bevel Double (50/50)",
    "points": [],
-   "howto": null,
-   "collections": [
-    "kitchen-1"
-   ]
-  },
-  {
-   "handle": "hatsukokoro-aokitae-gyuto-210mm",
-   "title": "Hatsukokoro Aokitae Gyuto 210mm",
-   "type": "Gyuto",
-   "vendor": "SHARP Knife Shop",
-   "tags": [
-    "SHARP Knife Shop",
-    "Shopify Collective"
-   ],
-   "price": "179.95",
-   "compare_at": "199.95",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HatsukokoroKurouchiGyuto210mm.jpg?v=1788162957",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HatsukokoroKurouchiGyuto210mm.jpg?v=1788162957",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HatsukokoroKurouchiGyuto210mmbox.jpg?v=1788162957",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HatsukokoroKurouchiGyuto210mminhand.jpg?v=1788162957",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HatsukokoroKurouchiGyuto210mmblade.jpg?v=1788162957"
-   ],
-   "blurb": "Blade Length 215 mm Total Length 365 mm Steel Aogami (Blue #2) Handle Stabilized Birch Ferrule Stabilized Birch (G10 liner) Rockwell 61-63 Height Spine to heel 50 mm Width at Spine 2.8 mm Weight 189 grams Bevel Double (50/50) The Blacksmith Hatsukokoro brings in masters of smithing, sharpening, and handle making to ensure quality, and a high attention to detail on their knives, so you know that you will be getting an amazing work knife. At the price these Kurouchi finish knives are a must have workhorse for any kit, the blue #2 steel will take an amazing edge, while being slightly more durable and rust resistant than a White steel (but we still wouldn’t push our luck). The dark octagonal woo",
-   "points": [
-    "Simply wipe the knife with a damp cloth immediately after use.",
-    "Wash with regular dish soap and warm water using a none abrasive sponge or cloth.",
-    "Never put your knife in the dishwasher! The extreme heat will ruin the wooden handle.",
-    "Avoid Bones, Frozen foods, nuts and hard candies or anything other than fruits, vegetables and proteins."
-   ],
    "howto": null,
    "collections": [
     "kitchen-1"
