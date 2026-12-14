@@ -432,6 +432,55 @@
     },
     "2026-12-14 13:00": {
       "ad": "g0135-xmas-the-herbalist-s-box",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 15:00": {
+      "ad": "g0140-xcar-home-outdoor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 17:00": {
+      "ad": "g0136-xmas-royal",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 19:00": {
+      "ad": "g0137-xmas-blisspod-prague-canadian-red-cedar-outdo",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-14 21:00": {
+      "ad": "g0138-xmas-autumn",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 07:00": {
+      "ad": "g0145-xmas-birdie-time",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 09:00": {
+      "ad": "g0146-xmas-kivo-elite-red-light-therapy-flashlight",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 11:00": {
+      "ad": "g0144-xone-argivit-classic-vitamins-and-minerals-30",
       "done": []
     }
   },
@@ -441,8 +490,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 9,
-    "xmas-car": 1,
-    "xmas-single": 2
+    "xmas": 14,
+    "xmas-car": 2,
+    "xmas-single": 3
   }
 }
