@@ -1,41 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-06 07:30": {
-      "ad": "g0011-the-noba-cottage-scratchable-cat-house",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-06 12:15": {
-      "ad": "g0012-ocina",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-06 15:30": {
-      "ad": "g0013-classic-medium-wood-reversible-cutting-b",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-06 17:30": {
-      "ad": "g0014-cat-fur-baby-fits",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-06 20:30": {
-      "ad": "g0015-united-by-blue-mens-selby-organic-cotton",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-07 07:30": {
       "ad": "g0016-foreo-faq-102-rf-radio-frequency-ems-led",
       "done": [
@@ -481,6 +446,62 @@
     },
     "2026-12-15 11:00": {
       "ad": "g0144-xone-argivit-classic-vitamins-and-minerals-30",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 13:00": {
+      "ad": "g0147-xmas-blank",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 15:00": {
+      "ad": "g0141-xcar-home-furniture-bed-light",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 17:00": {
+      "ad": "g0148-xmas-baby-blue-short-sleeve",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 19:00": {
+      "ad": "g0149-xmas-shake-your-bunny-easter-dress-festive-lu",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-15 21:00": {
+      "ad": "g0150-xmas-ensemble-de-tisane-ensemble-complet-pack",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 07:00": {
+      "ad": "g0151-xmas-paint-splatter",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 09:00": {
+      "ad": "g0152-xmas-kivo-pro-red-blue-light-therapy-flashlig",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 11:00": {
+      "ad": "g0154-xone-blackout",
       "done": []
     }
   },
@@ -490,8 +511,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 14,
-    "xmas-car": 2,
-    "xmas-single": 3
+    "xmas": 20,
+    "xmas-car": 3,
+    "xmas-single": 4
   }
 }
