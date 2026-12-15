@@ -1,5 +1,5 @@
 {
-  "count": 157,
+  "count": 164,
   "col_i": 4,
   "cat_i": 13,
   "used": [
@@ -101,9 +101,15 @@
     "kivo-pro-red-blue-light-therapy-flashlight",
     "blackout",
     "oh-canada-short-sleeve",
-    "easter-bunny-collar-festive-luxury-dog-collar"
+    "easter-bunny-collar-festive-luxury-dog-collar",
+    "ensemble-aromates-nordiques",
+    "safari-nights",
+    "kivo-elite-led-light-therapy-face-mask",
+    "glizzy-king-snapback-white",
+    "pink-short-sleeve",
+    "lucky-bloom-chinese-new-year-dog-shirt-red-gold-cheongsam-inspired-top-1"
   ],
-  "prod_n": 239,
+  "prod_n": 249,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -273,7 +279,7 @@
   "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 4,
+  "xcar_i": 5,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -298,6 +304,12 @@
       "quarter-zip-long-sleeve-sweater-style-ogkse004",
       "lifesaver-print-polo-style-ogksf018",
       "petes-travel-tags-print-polo-style-ogksf014"
+    ],
+    "technology": [
+      "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
+      "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
+      "blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person",
+      "embers-sauna-blanket"
     ]
   }
 }

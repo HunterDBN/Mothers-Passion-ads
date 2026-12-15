@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-14T06:20:30.228Z",
+ "fetched": "2026-12-15T04:56:49.632Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 102,
+   "count": 91,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -14,12 +14,12 @@
     "natural-laundry-stain-remover-bar-plastic-free-powerful",
     "honey-almond-deep-hydration",
     "lavender-rosemary-conditioner-bar-smooth-strengthen",
-    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
-    "bergamot-chamomile-magnesium-bath-soak"
+    "bergamot-chamomile-magnesium-bath-soak",
+    "unicorn-poop-bath-dust"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 207,
+   "count": 208,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "vanilla-eclipse-bath-bomb",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 174,
+   "count": 175,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -195,7 +195,7 @@
    "title": "Jewelry",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/jewelry-logo_8c6e3fee-4070-47ce-9462-aca5d0bbc20f.png?v=1788232635",
    "description": "",
-   "count": 223,
+   "count": 224,
    "sample": [
     "bark-elegance-jewelry-set",
     "seashell-radiance-jewelry-set",
@@ -256,9 +256,8 @@
    "title": "New Age Beauty Technology",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/new-age-beauty-technology-collection-icon.png?v=1788241002",
    "description": "",
-   "count": 35,
+   "count": 24,
    "sample": [
-    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "foreo-faq™102-rf-radio-frequency-ems-led-device-topaz",
     "pro-2400",
     "pro-3600",
@@ -269,7 +268,8 @@
     "pro-3000",
     "pro-300",
     "one-plus-floor-stand",
-    "orion-one-plus"
+    "orion-one-plus",
+    "orion-gift-card"
    ]
   },
   {
@@ -306,9 +306,8 @@
    "title": "Technology",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/technology-logo.png?v=1788233232",
    "description": "",
-   "count": 79,
+   "count": 69,
    "sample": [
-    "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
     "blisspod-vienna-far-infrared-sauna-canadian-hemlock-very-low-emf-72-8h-x-35-4w-x-25-6d-1-person",
     "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
     "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
@@ -319,7 +318,8 @@
     "pro-3600",
     "orion-edge-2",
     "pro-600",
-    "pro-1500"
+    "pro-1500",
+    "two-way-stand-1"
    ]
   },
   {
@@ -615,6 +615,29 @@
    "blurb": "A classic calming infusion, St. John's Wort Tea by Rayhana is made from carefully dried Hypericum perforatum leaves and flowers. Known for its soothing nature, this herbal tea offers a golden-hued brew with mild earthy flavor, ideal for unwinding in the evening or during stressful days. Ingredients: Dried St. John's Wort (Hypericum perforatum) Preparation: Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm. Storage: Store in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Herbal, slightly woody Flavor Mild, earthy with faint bitter undertones Appearance Light golden infusion with green floral flecks Aftertaste Dry",
    "points": [],
    "howto": "Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm.",
+   "collections": [
+    "candles-self-care",
+    "herbs"
+   ]
+  },
+  {
+   "handle": "miswak-herbal-toothpaste-90-ml-natural-care-for-gums-and-enamel",
+   "title": "Miswak Herbal Toothpaste – 90 ml | Natural Care for Gums and Enamel",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "13.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722"
+   ],
+   "blurb": "This herbal toothpaste harnesses the power of miswak extract for effective and natural oral care. Known for its traditional antibacterial properties, miswak helps reduce plaque, protect enamel, and support healthy gums. The fluoride-free formula gently cleanses while leaving your mouth fresh and balanced—perfect for daily use. All ingredients are halal and gluten-free. Contains natural miswak extract for gum and enamel care Helps reduce plaque and tartar buildup Freshens breath with mint oil and menthol Fluoride-free, SLS/SLES-free, and paraben-free No artificial colors, sugar, salt, or titanium dioxide Sweetened with 100% plant-based stevia Vegan-friendly, halal, and gluten-free Safe for da",
+   "points": [],
+   "howto": null,
    "collections": [
     "candles-self-care",
     "herbs"
@@ -7282,8 +7305,8 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "599.99",
-   "compare_at": "967.14",
+   "price": "549.99",
+   "compare_at": "897.14",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
@@ -25271,6 +25294,35 @@
    "howto": null,
    "collections": [
     "herbs"
+   ]
+  },
+  {
+   "handle": "ocina",
+   "title": "Ocina",
+   "type": "Colliers",
+   "vendor": "HoraceJewelry",
+   "tags": [
+    "HoraceJewelry",
+    "Shopify Collective"
+   ],
+   "price": "38.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-1975_866baed7-258e-4ff9-bfd2-fff9e1793455.jpg?v=1788235573",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-1975_866baed7-258e-4ff9-bfd2-fff9e1793455.jpg?v=1788235573",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_6473.jpg?v=1788235573",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Tezza-2253_c170d1d8-09f3-4958-8bf6-c1373f2b0e68.jpg?v=1788235573",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/whoarewe_1080x1080px_copie2_7a206b58-98e6-4e1b-b479-90fc9e64d260.png?v=1788235573"
+   ],
+   "blurb": "Collier avec chaîne délicate ornée d'un pendentif en forme de corne/demi-lune et petite perle d'eau douce. Un classique indémodable qui se porte avec tout. Matériaux Acier inoxydable Perle d'eau douce Dimensions Longueur minimum: 42cm Longueur maximum: 47cm Ajustable Entretien Ce bijou est résistant à l'eau. Même si l'acier inoxydable est très robuste, voici quelques conseils pour prendre soin de votre bijou: Enlevez votre bijou lors d’activités qui pourraient le tirer ou l’accrocher Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf Entreposez votre bijou à l’abri du soleil et de l’humidité Horace Jewelry",
+   "points": [
+    "Enlevez votre bijou lors d’activités qui pourraient le tirer ou l’accrocher",
+    "Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf",
+    "Entreposez votre bijou à l’abri du soleil et de l’humidité"
+   ],
+   "howto": null,
+   "collections": [
+    "jewelry-1"
    ]
   },
   {
@@ -46000,7 +46052,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "29.95",
+   "price": "19.99",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Bios_Herbal_Soap_Spray.jpg?v=1788162539",
    "images": [
@@ -47657,338 +47709,6 @@
     "garden-outdoor",
     "frontpage",
     "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "lumo-venus-phoenix-ultimate-trio-for-youthful-and-radiant-skin",
-   "title": "Lumo⁺ + Venus + Phoenix: Ultimate Trio for Youthful and Radiant Skin",
-   "type": "Anti-Aging Device Set",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "699.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_Pheonix_Venusbundlebyevenskyn_1.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_Pheonix_Venusbundlebyevenskyn_1.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Phoenix_Venus_Pro_Level_Skincare_b5ee2608-0a73-4e95-b97f-6b2d90fe8825.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Venus_Phoenix_White_5f3113c4-6a37-46b4-b526-1f421e96cf1e.webp?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_And_Venus_Andu_Conduction_Gel_6afb176b-f786-4570-88f1-1c47f934eded.webp?v=1788151008"
-   ],
-   "blurb": "Experience comprehensive anti-aging benefits with our Lumo, Venus & Phoenix bundle. This trio of devices combines cutting-edge technologies to stimulate collagen production, provide radiofrequency and thermal stimulation, and contour your face with microcurrents. The Venus and Lumo work together to target specific tissue, while the Phoenix provides additional physical stimulation to enhance overall results. The cumulative effects of these devices deliver impressive results in less time, providing a complete anti-aging solution that addresses all your skin concerns. ● Conduction Gel restocking the week of 7 September Choosing an option that includes the Conduction Gel? The gel bottle is tempo",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "lumo-phoenix-professional-grade-skin-tightening-and-lifting-duo",
-   "title": "Lumo⁺ + Phoenix: Professional-Grade Skin Tightening and Lifting Duo",
-   "type": "Anti-Aging Device Set",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "559.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_PhoenixcomboSkinfirmingathome_guashamassagingtoolbyevenskyn.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_PhoenixcomboSkinfirmingathome_guashamassagingtoolbyevenskyn.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_Before_After_2_6cd95bbd-180a-423b-aaab-749fc14abeaa.jpg?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Phoenix_Microcurrent_RFdevice.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Phoenix_Features_97a27046-0341-41ba-bc26-1bf73d860f0e.webp?v=1788151009"
-   ],
-   "blurb": "The Lumo & Phoenix bundle offers the opportunity for a user to keep their face, neck and décolletage skin in continuous improvement mode. By using the two devices together, a user is not only able to benefit from the powerful weekly (or twice-weekly) skin tightening dosages of RF and Microcurrent courtesy of the Lumo, but would also be able to contour, massage and gently stimulate the target areas with the Phoenix bar in the intervening period between Lumo sessions. ● Conduction Gel restocking the week of 7 September Choosing an option that includes the Conduction Gel? The gel bottle is temporarily out of stock. Order as normal — the devices in your order ship right away , and the gel follow",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-lumo-premium-anti-aging-skin-tightening-handset-2026",
-   "title": "EvenSkyn® Lumo⁺: Premium Anti-Aging & Skin Tightening Handset (2026)",
-   "type": "Anti-Aging Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "499.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Skintighteningandanti-agingbestsellingRFEMSMicrocurrentredlightathomehandsetmachine.jpg?v=1788151009",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Skintighteningandanti-agingbestsellingRFEMSMicrocurrentredlightathomehandsetmachine.jpg?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Lori_3.webp?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Jen_C_Before_After_2_1_5300d4d4-6803-4867-9644-10e2889c81ec.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Andu.webp?v=1788151009"
-   ],
-   "blurb": "EvenSkyn® Lumo⁺ - 3-in-1 At-Home Skin Tightening Handset The EvenSkyn® Lumo⁺ brings three skin-firming technologies together in one easy-to-use handset: radiofrequency (RF), microcurrent (EMS), and red and blue LED light therapy. It is designed to help the skin on your face and neck look firmer, smoother, and more lifted with short, gentle sessions at home. How It Works Radiofrequency (1 MHz, bipolar): gentle dermal warming that helps support the look of firmer, tighter skin. EMS (muscle stimulation, 3 to 15 mA): low-level currents that stimulate facial muscles to support a lifted, toned appearance. Red LED (623 nm) and Blue LED (465 nm): light therapy that helps support collagen and a smoot",
-   "points": [
-    "Radiofrequency (1 MHz, bipolar): gentle dermal warming that helps support the look of firmer, tighter skin.",
-    "Gentle 5-minute sessions, just 2 to 3 times a week",
-    "Suitable for all skin types and tones",
-    "An at-home alternative to in-clinic skin-tightening treatments",
-    "Rated 4.6 stars by 363 verified reviewers"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "lumo-venus-comprehensive-anti-aging-solution-for-face-and-eyes",
-   "title": "Lumo⁺ + Venus: Comprehensive Anti-Aging Solution for Face and Eyes",
-   "type": "Anti-Aging Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "594.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_Venus_bundles_by_evenskyn.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Lumo_Venus_bundles_by_evenskyn.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_And_Venus_Andu_D_7ccc7eb1-cd9e-4e52-9741-c3c82b599966.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_Before_After_8_42531d84-607c-419d-8d9d-5660ea3eba50.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Lumo_And_Venus_Andu_Conduction_Gel.webp?v=1788151008"
-   ],
-   "blurb": "The Lumo⁺ + Venus bundle combines two targeted anti-aging devices for the face, neck, and eye area. Lumo⁺ is designed for broader treatment across the cheeks, jawline, neck, and décolletage, while Venus focuses on the delicate under-eye area to help address the look of puffiness, dark circles, and fine lines. Together they create a simple at-home routine for treating multiple visible signs of aging, with more complete coverage than a single device alone. It is a strong option for anyone who wants firmer, smoother, and more refreshed-looking skin across both the face and eyes. ● Conduction Gel restocking the week of 7 September Choosing an option that includes the Conduction Gel? The gel bott",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-pulsar-at-home-ipl-laser-hair-removal-handset",
-   "title": "EvenSkyn® Pulsar: At-Home IPL Laser Hair Removal Handset",
-   "type": "Hair Removal Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "279.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/LASERIPLATHOMEHAIRREMOVALDEVICEBYEVENSKYN.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/LASERIPLATHOMEHAIRREMOVALDEVICEBYEVENSKYN.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pulsar2.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Pulsar_White_Amanda.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Pulsar_Black_Features_IPL_Hair_Removal.webp?v=1788151008"
-   ],
-   "blurb": "✔️ How It Actually Works: IPL (Intense Pulsed Light) sends pulses of broad-spectrum light that are absorbed by the melanin pigment inside the hair follicle. The follicle heats, and across a course of sessions its ability to regrow hair is progressively reduced. This is hair reduction over repeated treatments, not one-and-done removal. ✔️ Eight Intensity Levels, Sensor-Governed: A built-in skin sensor reads your skin before treatment, and eight intensity levels let you work within what your skin tolerates. Start at the lowest setting appropriate for your skin tone and build up only as comfort allows. ✔️ Skin Rejuvenation (SR) Mode: A second mode that targets dark spots and fine lines while su",
-   "points": [
-    "IPL targets melanin . It works best where there is clear contrast between dark hair and lighter surrounding skin.",
-    "It reduces hair across a course of sessions; it is not a single permanent removal",
-    "It will not work on grey, white, very light blonde or red hair",
-    "It is not suitable for the deepest skin tones — see above",
-    "Shave the treatment area first — do not wax, pluck or epilate, as IPL needs the follicle intact"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-venus-advanced-eyelid-anti-aging-device",
-   "title": "EvenSkyn® Venus: Advanced Eyelid Anti-Aging Device",
-   "type": "Anti-Aging Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "149.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Eyeanti-agingunder-eyebaganddarkcirclecorrectingandtreatingeyewandforhomeusebyevenskyn-Venus_1.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Eyeanti-agingunder-eyebaganddarkcirclecorrectingandtreatingeyewandforhomeusebyevenskyn-Venus_1.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Venus_Using_On_Eyelid.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Venus_Eye_Lift_Before_And_After.webp?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Venus_Eyelid_Device.webp?v=1788151009"
-   ],
-   "blurb": "The EvenSkyn® Venus is an under eye device built for the one area most full-face devices tell you to avoid. The skin inside the orbital bone is too thin for full-power radiofrequency, so the Venus runs fractional RF held at a steady 42°C (107°F), paired with red LED for collagen and elasticity, blue LED to soothe, and sonic massage for lymphatic drainage. Targets the look of Crepey, loose eyelid skin and hooded-looking upper lids Crow's feet and fine lines at the outer corner Under eye bags and morning puffiness Dark circles and tired-looking eyes Honest about what it will not do It addresses the look of loose eyelid skin. It cannot correct true ptosis, which is a muscle condition and needs ",
-   "points": [
-    "Crepey, loose eyelid skin and hooded-looking upper lids",
-    "Crow's feet and fine lines at the outer corner",
-    "Under eye bags and morning puffiness",
-    "Dark circles and tired-looking eyes",
-    "Thermal and light treatment is gradual. Expect weeks of consistent use, not days"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-cosmo-ultrasonic-facial-cleanser-scrubber",
-   "title": "EvenSkyn® Cosmo: Ultrasonic Facial Cleanser & Scrubber",
-   "type": "Facial Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "109.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Black_EVENSKYN_Cosmo.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Black_EVENSKYN_Cosmo.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Cosmo_Wireless_Charging.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Cosmo_Black.webp?v=1788151009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Cosmo_Clears_Pores_Prevents_Breakouts.webp?v=1788151008"
-   ],
-   "blurb": "The EvenSkyn® Cosmo is an ultrasonic skin scrubber, sometimes called a skin spatula: a stainless steel blade that vibrates at 24,000 Hz and glides flat across damp skin. The vibration loosens dead cells, oil and the softened contents of clogged pores, and the blade lifts them off the surface rather than squeezing them out. A 465nm blue LED runs alongside it to target acne-causing bacteria. Three modes Clean for daily exfoliation and surface debris Ultra for deeper pore purification and blackhead softening Nutrition to help serums and moisturizers absorb straight after Honest about what it will not do It exfoliates and lifts. It is not an extraction tool or a pore vacuum, and it will not clea",
-   "points": [
-    "Clean for daily exfoliation and surface debris",
-    "Ultra for deeper pore purification and blackhead softening",
-    "Nutrition to help serums and moisturizers absorb straight after",
-    "It exfoliates and lifts. It is not an extraction tool or a pore vacuum, and it will not clear deep or cystic blockages",
-    "Blue light addresses acne-causing bacteria on the surface. It does not treat hormonal or cystic acne"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-phoenix-premium-face-lifting-microcurrent-bar",
-   "title": "EvenSkyn® Phoenix: Premium Face Lifting Microcurrent Bar",
-   "type": "Anti-Aging Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "119.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Solarmicrocurrentfacemassagingwandforskinfirming_rejuvenationandanti-agingfirmingbyevenskyn-phoenix.jpg?v=1788151008",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Solarmicrocurrentfacemassagingwandforskinfirming_rejuvenationandanti-agingfirmingbyevenskyn-phoenix.jpg?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Phoenix_Microcurrent_Bar_Besa_3.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Phoenix_Microcurrent_Bar_Front.webp?v=1788151008",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Phoenix_Microcurrent_Bar_Roller.webp?v=1788151008"
-   ],
-   "blurb": "The EvenSkyn® Phoenix is an at-home microcurrent facial device built as a four-roller bar for daily face and neck use. Its stainless steel rollers sit at a 115° angle so they stay in contact with the jawline, cheeks and neck as they glide, and a solar cell converts natural and artificial light into a low-level microcurrent while you work. There is no battery to charge and no cable. What it is for Daily facial toning and lymphatic drainage, to de-puff and support the look of a firmer jawline Rolling massage that supports circulation and helps skincare absorb A face lifting device for maintenance between stronger treatments Honest about what it will not do The current is low-level and sub-sens",
-   "points": [
-    "Daily facial toning and lymphatic drainage, to de-puff and support the look of a firmer jawline",
-    "Rolling massage that supports circulation and helps skincare absorb",
-    "A face lifting device for maintenance between stronger treatments",
-    "It maintains and refreshes; it will not lift established sagging. That needs radiofrequency or clinical treatment",
-    "Results depend on near-daily use, and they fade if you stop"
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn®-eclipse-at-home-ultrasound-microcurrent-red-light-facial-device",
-   "title": "EvenSkyn® Eclipse: At-Home Ultrasound, Microcurrent & Red Light Facial Device",
-   "type": "Anti-Aging Handset",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "199.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Ultrasoundskinfirming_liftingmicrocurrent-basedEMSfacewandforhomeuseforskinmaintenance-EvenskynEclipse.jpg?v=1788151001",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Ultrasoundskinfirming_liftingmicrocurrent-basedEMSfacewandforhomeuseforskinmaintenance-EvenskynEclipse.jpg?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Eclipse_B1.webp?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Eclipse_6_Modes.webp?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Eclipse_Focused_Ultrasound_1.webp?v=1788151002"
-   ],
-   "blurb": "EvenSkyn® Eclipse: At-Home Ultrasound, Microcurrent & Red Light Facial Device The EvenSkyn® Eclipse combines five skincare technologies in one handset, so a single few-minute routine can lift, tone, and bring back glow. It pairs microcurrent (EMS) for facial toning with red light therapy for the look of firmer, more radiant skin, then adds ultrasound, sonic vibration, and gentle thermal warmth that most facial devices leave out. Most popular at-home tools do one thing. A microcurrent device tones; a red light wand adds glow. The Eclipse does both, then adds ultrasound to deep-clean pores and help your serums absorb. That makes it a genuinely multi-function device at an approachable price, an",
-   "points": [
-    "Cleansing (Ultrasound): high-frequency waves help lift dirt and impurities from pores for a deeper clean.",
-    "Nourishment (Thermal): gentle warmth helps your serums and moisturizers absorb more effectively.",
-    "Lifting (Microcurrent): low-level currents stimulate facial muscles to support a firmer, more lifted look.",
-    "Photorejuvenation (Red Light, 623 nm): red light helps support collagen and the look of smoother, firmer skin.",
-    "Massaging (Sonic): sonic vibrations relax facial muscles and support circulation for a radiant look."
-   ],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "evenskyn-conductive-gel-for-rf-microcurrent-ems-ultrasound-devices-hydrating-conducting-gel-300-ml",
-   "title": "EVENSKYN Conductive Gel for RF, Microcurrent, EMS & Ultrasound Devices | Hydrating Conducting Gel 300 mL",
-   "type": "Conduction Gel for Radiofrequency & Microcurrent devices",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "49.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Evenskynultrasoundrfradiofrequencyconductiongelmedium_1080x1080px.jpg?v=1788151001",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Evenskynultrasoundrfradiofrequencyconductiongelmedium_1080x1080px.jpg?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Conduction_Gel_Methylparaben.webp?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Conduction_Gel_1.webp?v=1788151002",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/EvenSkyn_Conduction_Gel_d99ca9df-bef0-4c03-8fd8-f09a8a0bfdf9.webp?v=1788151001"
-   ],
-   "blurb": "EVENSKYN Conductive Gel is a water-based conducting medium for at-home RF (radio frequency), microcurrent, EMS and ultrasound facial devices. It sits between the device head and your skin so energy transfers cleanly instead of scattering at the air gap, and so the device glides rather than drags. Lightweight, non-sticky, and easy to rinse. Supplied in a 300 mL bottle, single or two-pack. Suitable for face, neck and body use with devices whose manufacturer calls for a water-based conductive or coupling gel. What a conductive gel actually does Air blocks current and reflects ultrasound. The gel removes that air gap and adds slip. Energy-based skincare devices have to make contact with skin to ",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology",
-    "technology"
-   ]
-  },
-  {
-   "handle": "under-eye-micro-infusion-dissolving-hyaluronic-microneedle-eye-patches",
-   "title": "Under-Eye Micro Infusion Dissolving Hyaluronic Microneedle Eye Patches",
-   "type": "Anti-Aging Eye Patch",
-   "vendor": "EVENSKYN®",
-   "tags": [
-    "EVENSKYN(R)",
-    "Shopify Collective"
-   ],
-   "price": "69.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Evenskyn_microinfusion_microneedle_eye_patches_for_anti-aging.jpg?v=1788151001",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Evenskyn_microinfusion_microneedle_eye_patches_for_anti-aging.jpg?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChatGPTImageJun27_2025_09_03_27PM.jpg?v=1788151002",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/FullSizeRender_a0f0a9f4-f36d-406f-8f56-3dbf5c938fc1.jpg?v=1788151001",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG-3007.jpg?v=1788151001"
-   ],
-   "blurb": "Restore the Look of Tired, Aging Eyes ✔️ Helps the under-eye area look brighter, smoother, and firmer from the very first use with EvenSkyn's next-generation Under-Eye Micro-Infusion Patches. ✔️ Each under-eye patch is embedded with about 2,000 ultra-fine, dissolving microneedles, each roughly 0.25 mm long and about one-third the width of a hair, made from high-purity hyaluronic acid and skin-conditioning peptides. These micro-darts gently melt into the skin's surface, delivering targeted hydration right where you want it most. Targeted for the Look of • Smoother-looking fine lines and crow's feet • Less visible puffiness and under-eye bags • Brighter-looking dark circles • Deep hydration wi",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "new-age-beauty-technology"
    ]
   }
  ]
