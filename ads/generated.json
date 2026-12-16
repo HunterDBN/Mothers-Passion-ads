@@ -1696,6 +1696,144 @@
       "ref": "lucky-bloom-chinese-new-year-dog-shirt-red-gold-cheongsam-inspired-top-1",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0164-xmas-the-heritage-salve-collection",
+      "slot": "xmas",
+      "image": "gen/g0164-xmas-the-heritage-salve-collection-1.jpg",
+      "images": [
+        "gen/g0164-xmas-the-heritage-salve-collection-1.jpg",
+        "gen/g0164-xmas-the-heritage-salve-collection-2.jpg",
+        "gen/g0164-xmas-the-heritage-salve-collection-3.jpg",
+        "gen/g0164-xmas-the-heritage-salve-collection-4.jpg",
+        "gen/g0164-xmas-the-heritage-salve-collection-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: The Heritage Salve Collection, now $64.00 CAD (was $68.00)\n\nWhat it does: What is The Heritage Salve Collection? Rooted in Canadian home apothecary traditions, this trio uses wildcrafted botanicals like comfrey and calendula to soothe, nourish, and protect the skin.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Golden Fields = Brightening maintenance.\n• Back Kitchen = Troubleshooting comfort.\n• Natural ingredients you can feel good about.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/the-heritage-salve-collection",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "the-heritage-salve-collection",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0165-xmas-eh-snapback",
+      "slot": "xmas",
+      "image": "gen/g0165-xmas-eh-snapback-1.jpg",
+      "images": [
+        "gen/g0165-xmas-eh-snapback-1.jpg",
+        "gen/g0165-xmas-eh-snapback-2.jpg",
+        "gen/g0165-xmas-eh-snapback-3.jpg",
+        "gen/g0165-xmas-eh-snapback-4.jpg",
+        "gen/g0165-xmas-eh-snapback-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: EH Snapback, now $29.99 CAD (was $34.99)\n\nWhat it does: The EH Snapback combines clean Canadian-inspired style with everyday comfort and golf lifestyle appeal.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy it's the perfect gift:\n• Comfortable, well-made basics he'll reach for.\n• An easy gift for the guys in your life.\n• Quality fabrics that last.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/eh-snapback",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "eh-snapback",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0166-xmas-kivo-eight-elite-premium-extra-large-red",
+      "slot": "xmas",
+      "image": "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-1.jpg",
+      "images": [
+        "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-1.jpg",
+        "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-2.jpg",
+        "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-3.jpg",
+        "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-4.jpg",
+        "gen/g0166-xmas-kivo-eight-elite-premium-extra-large-red-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Kivo Eight-Elite, now $3,749.00 CAD (was $5,999.99)\n\nWhat it does: It's a feature packed light therapy panel ideal for 3/4 body usage at just under 4ft high and 1. These are heavy duty panels, we recommend purchasing a stand or mount to ensure safety and stability during use.\n\nHow to use it:\n1. Charge it fully before first use.\n2. Follow the quick-start guide to set it up.\n3. Use it daily to make life a bit easier.\n\nWhy it's the perfect gift:\n• Smart tech that simplifies busy days.\n• Easy to use, no tech skills needed.\n• A practical gift anyone will use.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/kivo-eight-elite-premium-extra-large-red-light-therapy-panel",
+      "tags": "#WellnessTech #Sauna #Recovery #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "kivo-eight-elite-premium-extra-large-red-light-therapy-panel",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0167-xmas-canada-black-snapback",
+      "slot": "xmas",
+      "image": "gen/g0167-xmas-canada-black-snapback-1.jpg",
+      "images": [
+        "gen/g0167-xmas-canada-black-snapback-1.jpg",
+        "gen/g0167-xmas-canada-black-snapback-2.jpg",
+        "gen/g0167-xmas-canada-black-snapback-3.jpg",
+        "gen/g0167-xmas-canada-black-snapback-4.jpg",
+        "gen/g0167-xmas-canada-black-snapback-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Canada Black) Snapback, now $29.99 CAD (was $34.99)\n\nWhat it does: A bold nod to Canada, this black snapback features a striking red maple leaf design that keeps things simple but unmistakably iconic.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Popular picks at a great price.\n• Handpicked finds that are trending now.\n• Deals like this don't last long.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/canada-black-snapback",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "canada-black-snapback",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0168-xmas-lucky-clover-sleeveless",
+      "slot": "xmas",
+      "image": "gen/g0168-xmas-lucky-clover-sleeveless-1.jpg",
+      "images": [
+        "gen/g0168-xmas-lucky-clover-sleeveless-1.jpg",
+        "gen/g0168-xmas-lucky-clover-sleeveless-2.jpg",
+        "gen/g0168-xmas-lucky-clover-sleeveless-3.jpg",
+        "gen/g0168-xmas-lucky-clover-sleeveless-4.jpg",
+        "gen/g0168-xmas-lucky-clover-sleeveless-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Lucky Clover Sleeveless, now $49.99 CAD (was $69.99)\n\nWhat it does: Repeating green shamrocks give Lucky Clover a crisp graphic pattern with an obvious streak of good fortune. It is festive enough for the occasion and wearable well beyond it.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Athletic women’s sleeveless fit; consult the size guide before ordering.\n• Lightweight and breathable.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/lucky-clover-sleeveless",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "lucky-clover-sleeveless",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0169-xmas-crystal-lace-dog-harness-leash-set-luxur",
+      "slot": "xmas",
+      "image": "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-1.jpg",
+      "images": [
+        "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-1.jpg",
+        "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-2.jpg",
+        "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-3.jpg",
+        "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-4.jpg",
+        "gen/g0169-xmas-crystal-lace-dog-harness-leash-set-luxur-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Crystal Lace Dog Harness & Leash Set, now $34.00 CAD (was $50.00)\n\nWhat it does: This version features a pink crystal-accented lace mesh design , offering a soft yet glamorous look that feels elegant and breathable.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear-1",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear-1",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0170-xcar-trending-deals-1",
+      "slot": "xmas-car",
+      "image": "gen/g0170-xcar-trending-deals-1-1.jpg",
+      "images": [
+        "gen/g0170-xcar-trending-deals-1-1.jpg",
+        "gen/g0170-xcar-trending-deals-1-2.jpg",
+        "gen/g0170-xcar-trending-deals-1-3.jpg",
+        "gen/g0170-xcar-trending-deals-1-4.jpg",
+        "gen/g0170-xcar-trending-deals-1-5.jpg",
+        "gen/g0170-xcar-trending-deals-1-6.jpg"
+      ],
+      "caption": "🎄 Stocking Stuffers on Sale! Holiday sale on Trending Deals:\n\n• Elara Solid Wood Bed Frame: $749.89 CAD (was $1,183.08)\n• Harmony Solid Wood Bed Frame: $749.99 CAD (was $1,183.08)\n• Legacy Solid Wood Dresser: $649.99 CAD (was $1,119.26)\n• Harmony Solid Wood Nightstand: $249.99 CAD (was $444.62)\n\n🎁 Shop them all at amotherspassion.ca/collections/trending-deals-1",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "trending-deals-1",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0171-xone-earth-ember-wild-ras-el-hanout",
+      "slot": "xmas-single",
+      "image": "gen/g0171-xone-earth-ember-wild-ras-el-hanout.jpg",
+      "caption": "🎄 HOLIDAY SALE: Earth + Ember Wild Ras El-Hanout\n\nSteep, sip and slow down.\n\nNow $46.00 CAD (was $49.00)\n\n🎁 Shop now at amotherspassion.ca/products/earth-ember-wild-ras-el-hanout",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "earth-ember-wild-ras-el-hanout",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
