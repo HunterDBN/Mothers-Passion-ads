@@ -1961,6 +1961,35 @@
       "ref": "fashion",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0179-xmas-crystal-lace-dog-harness-leash-set-luxur",
+      "slot": "xmas",
+      "image": "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-1.jpg",
+      "images": [
+        "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-1.jpg",
+        "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-2.jpg",
+        "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-3.jpg",
+        "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-4.jpg",
+        "gen/g0179-xmas-crystal-lace-dog-harness-leash-set-luxur-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Crystal Lace Dog Harness & Leash Set, now $34.00 CAD (was $50.00)\n\nWhat it does: This version features a black lace mesh design with crystal detailing , offering a sleek, refined look ideal for boy dogs who prefer understated elegance.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0180-xone-harmony-solid-wood-bed-frame",
+      "slot": "xmas-single",
+      "image": "gen/g0180-xone-harmony-solid-wood-bed-frame.jpg",
+      "caption": "🎄 HOLIDAY SALE: Harmony Solid Wood Bed Frame\n\nFor a home that feels like a hug.\n\nNow $749.99 CAD (was $1,183.08)\n\n🎁 Shop now at amotherspassion.ca/products/harmony-solid-wood-bed-frame",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "harmony-solid-wood-bed-frame",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
