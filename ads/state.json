@@ -495,6 +495,34 @@
     },
     "2026-12-17 13:00": {
       "ad": "g0164-xmas-the-heritage-salve-collection",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 15:00": {
+      "ad": "g0162-xcar-technology",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 17:00": {
+      "ad": "g0165-xmas-eh-snapback",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 19:00": {
+      "ad": "g0166-xmas-kivo-eight-elite-premium-extra-large-red",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 21:00": {
+      "ad": "g0167-xmas-canada-black-snapback",
       "done": []
     }
   },
@@ -504,8 +532,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 27,
-    "xmas-car": 4,
+    "xmas": 30,
+    "xmas-car": 5,
     "xmas-single": 5
   }
 }
