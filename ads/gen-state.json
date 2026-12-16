@@ -1,6 +1,6 @@
 {
-  "count": 172,
-  "col_i": 7,
+  "count": 179,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -81,7 +81,6 @@
     "extra-virgin-olive-oil-15000ml",
     "maple-camo-large",
     "pro-300",
-    "oh-canada-large",
     "dead-center-short-sleeve",
     "easter-bunny-shirt-festive-luxury-dog-shirt",
     "the-herbalist-s-box",
@@ -114,9 +113,15 @@
     "canada-black-snapback",
     "lucky-clover-sleeveless",
     "crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear-1",
-    "earth-ember-wild-ras-el-hanout"
+    "earth-ember-wild-ras-el-hanout",
+    "puppberry-dog-bone-toy-plush-dog-toy",
+    "royal-blue-short-sleeve",
+    "fortune-blessing-chinese-new-year-pet-bib-dog-cat-lunar-accessory",
+    "elara-solid-wood-bed-frame",
+    "pooch-vuition-dog-bone-toy-plush-dog-toy",
+    "robe-bleu"
   ],
-  "prod_n": 260,
+  "prod_n": 270,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -286,7 +291,7 @@
   "tier": "high",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 6,
+  "xcar_i": 7,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -323,6 +328,12 @@
       "harmony-solid-wood-bed-frame",
       "legacy-solid-wood-dresser",
       "harmony-solid-wood-nightstand"
+    ],
+    "fashion": [
+      "dead-center-short-sleeve",
+      "maple-camo-sleeveless",
+      "baby-blue-short-sleeve",
+      "oh-canada-short-sleeve"
     ]
   }
 }

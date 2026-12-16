@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T07:17:57.749Z",
+ "fetched": "2026-12-16T15:17:03.400Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 56,
+   "count": 58,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -99,11 +99,11 @@
     "bios-spray-top",
     "monstera-thai-constellation",
     "calathea-ornata-pinstripe",
+    "chinese-evergreen-cutlass",
     "begonia-maculata",
     "cactus-cereus-fairy-castle",
     "chinese-evergreen-silver-bay",
-    "pothos-majula-epipremnum-aureum-manjula",
-    "chinese-evergreen-spring-snow"
+    "pothos-majula-epipremnum-aureum-manjula"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 56,
+   "count": 58,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -120,11 +120,11 @@
     "bios-spray-top",
     "monstera-thai-constellation",
     "calathea-ornata-pinstripe",
+    "chinese-evergreen-cutlass",
     "begonia-maculata",
     "cactus-cereus-fairy-castle",
     "chinese-evergreen-silver-bay",
-    "pothos-majula-epipremnum-aureum-manjula",
-    "chinese-evergreen-spring-snow"
+    "pothos-majula-epipremnum-aureum-manjula"
    ]
   },
   {
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 175,
+   "count": 178,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -216,12 +216,11 @@
    "title": "Kitchen",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/kitchen-logo_49612f7a-550e-4b0c-9ffc-da341c9e1955.png?v=1788232751",
    "description": "",
-   "count": 10,
+   "count": 9,
    "sample": [
     "classic-medium-wood-reversible-cutting-board",
     "classic-large-wood-reversible-cutting-board",
     "mizu-cutting-board",
-    "classic-extra-large-wood-reversible-cutting-board",
     "hatsukokoro-shirasagi-migaki-deba-165-mm",
     "hatsukokoro-hikari-sld-gyuto-210-mm",
     "hatsukokoro-hikari-petty-130-mm-gyuto-195-mm",
@@ -235,7 +234,7 @@
    "title": "Men’s Clothing",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/men-s-clothing-cartoon-image-for-collection-thumbnail.png?v=1788233455",
    "description": "",
-   "count": 93,
+   "count": 92,
    "sample": [
     "united-by-blue-mens-selby-organic-cotton-shorts",
     "royal-robbins-mens-classic-billy-goat-shorts-size-30",
@@ -327,7 +326,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 659,
+   "count": 660,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -369,7 +368,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 310,
+   "count": 309,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -598,6 +597,32 @@
    ]
   },
   {
+   "handle": "winter-tea-herbal-wellness-blend-by-rayhana-organics",
+   "title": "Winter Tea – Herbal Wellness Blend by Rayhana Organics",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "8.49",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea02.jpg?v=1788443723",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea02.jpg?v=1788443723",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea01.jpg?v=1788443723",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rayhana-winter-tea03.jpg?v=1788443723",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/winter-tea-SM.jpg?v=1788443723"
+   ],
+   "blurb": "A warm, comforting herbal blend crafted with whole flowers, leaves, and citrus elements to support wellness during the cold season. Rayhana Organics’ Winter Tea offers a soothing, aromatic experience that’s perfect for cozy evenings and seasonal rituals. Ingredients: Linden, Sage, Marshmallow Root, Calendula, Mallow Flower, Chamomile, Lemon Balm, Thyme, Apple, Cinnamon, Hibiscus, Rose Petals, Dried Lemon Slices, and other seasonal herbs. Preparation: Steep 1 tablespoon of tea in hot water (90°C) for 6–8 minutes. Best enjoyed hot. Storage: Store in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Herbal, citrusy, slightly floral Flavor Mellow, lemony, ",
+   "points": [],
+   "howto": "Steep 1 tablespoon of tea in hot water (90°C) for 6–8 minutes. Best enjoyed hot.",
+   "collections": [
+    "candles-self-care",
+    "herbs"
+   ]
+  },
+  {
    "handle": "st-john-s-wort-herbal-tea",
    "title": "St. John’s Wort Herbal Tea",
    "type": "",
@@ -615,29 +640,6 @@
    "blurb": "A classic calming infusion, St. John's Wort Tea by Rayhana is made from carefully dried Hypericum perforatum leaves and flowers. Known for its soothing nature, this herbal tea offers a golden-hued brew with mild earthy flavor, ideal for unwinding in the evening or during stressful days. Ingredients: Dried St. John's Wort (Hypericum perforatum) Preparation: Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm. Storage: Store in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Herbal, slightly woody Flavor Mild, earthy with faint bitter undertones Appearance Light golden infusion with green floral flecks Aftertaste Dry",
    "points": [],
    "howto": "Steep 1 tablespoon of tea in hot water (90–95°C) for 5–7 minutes. Strain and enjoy warm.",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
-   "handle": "miswak-herbal-toothpaste-90-ml-natural-care-for-gums-and-enamel",
-   "title": "Miswak Herbal Toothpaste – 90 ml | Natural Care for Gums and Enamel",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "13.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/miswak-toothpaste-natural-rayhana.jpg?v=1788443722"
-   ],
-   "blurb": "This herbal toothpaste harnesses the power of miswak extract for effective and natural oral care. Known for its traditional antibacterial properties, miswak helps reduce plaque, protect enamel, and support healthy gums. The fluoride-free formula gently cleanses while leaving your mouth fresh and balanced—perfect for daily use. All ingredients are halal and gluten-free. Contains natural miswak extract for gum and enamel care Helps reduce plaque and tartar buildup Freshens breath with mint oil and menthol Fluoride-free, SLS/SLES-free, and paraben-free No artificial colors, sugar, salt, or titanium dioxide Sweetened with 100% plant-based stevia Vegan-friendly, halal, and gluten-free Safe for da",
-   "points": [],
-   "howto": null,
    "collections": [
     "candles-self-care",
     "herbs"
@@ -6727,7 +6729,7 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "649.99",
+   "price": "519.90",
    "compare_at": "1119.26",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Legacy-Walnut_005fed80-57fb-482d-9b67-d62d721d6e6e.png?v=1788285013",
    "images": [
@@ -7305,8 +7307,8 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "549.99",
-   "compare_at": "897.14",
+   "price": "599.99",
+   "compare_at": "967.14",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Haven_Walnut.png?v=1788285014",
@@ -15932,35 +15934,6 @@
    ]
   },
   {
-   "handle": "oh-canada-large",
-   "title": "Oh Canada (Large)",
-   "type": "Magnetic Towel",
-   "vendor": "Shop Out Of Bounds",
-   "tags": [
-    "Shop Out Of Bounds",
-    "Shopify Collective"
-   ],
-   "price": "29.99",
-   "compare_at": "34.99",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChatGPT_Image_May_14_2026_01_31_33_AM.png?v=1788238257",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChatGPT_Image_May_14_2026_01_31_33_AM.png?v=1788238257"
-   ],
-   "blurb": "Never lose your towel, even when your ball has other plans. Our magnetic golf towels are built for the golfer who somehow ends up two fairways over and still wants clean clubs. The heavy-duty magnet easily attaches to your club, cart, or any metal surface, so your towel is always within reach whether you’re walking, riding, or hunting down a questionable tee shot. Made with premium waffle weave microfiber, it’s soft, absorbent, fast drying, and designed to keep your clubs, balls, and hands clean throughout the round. Features: Premium waffle weave microfiber Fast drying and highly absorbent material Heavy-duty ultra-strength magnet Easily attaches to clubs, carts, and metal surfaces Includes",
-   "points": [
-    "Premium waffle weave microfiber",
-    "Fast drying and highly absorbent material",
-    "Heavy-duty ultra-strength magnet",
-    "Easily attaches to clubs, carts, and metal surfaces",
-    "Includes carabiner clip and webbing loop"
-   ],
-   "howto": null,
-   "collections": [
-    "men-s-clothing",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "trippy",
    "title": "Trippy",
    "type": "Polo",
@@ -21852,6 +21825,29 @@
    ]
   },
   {
+   "handle": "sidr-leaves-100-natural-dried-leaves-ورق-السدر",
+   "title": "Sidr Leaves – 100% Natural Dried Leaves ورق السدر",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "7.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana.jpg?v=1788236111",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana.jpg?v=1788236111",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-leaves-rayhana-benefits.jpg?v=1788236111"
+   ],
+   "blurb": "Sidr leaves are traditionally valued for their natural cleansing and purifying properties. These dried leaves can be used in herbal preparations, natural skincare routines, or as part of traditional practices in many cultures. Known for their fresh, earthy aroma, Sidr leaves are a versatile natural ingredient for those who prefer botanical alternatives in their daily rituals. Key Features 100% pure and natural dried Sidr leaves Suitable for use in herbal infusions, baths, or beauty routines Carefully sourced and sun-dried to preserve natural qualities Free from additives, preservatives, or artificial colors Suggested Uses Can be soaked in warm water and used as a natural hair or skin rinse O",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
    "handle": "fragrance-free-black-garlic-shampoo-300-ml-strengthening-anti-hair-loss-care",
    "title": "Fragrance-Free Black Garlic Shampoo – 300 ml | Strengthening & Anti-Hair Loss Care",
    "type": "",
@@ -22329,6 +22325,28 @@
    "blurb": "A balanced herbal blend crafted with green tea buds, ginger, fennel, apple and lemon peel, and cinnamon. Formulated to support metabolism and digestion , helping your body feel lighter, refreshed, and naturally in balance . A gentle daily companion for those maintaining a healthy lifestyle and weight management routine . Ingredients: Green Tea Buds, Ginger Root, Fennel Seeds, Apple Peel, Lemon Peel, Cinnamon Stick. Preparation: Use 1 tsp (2–3 g) per cup, steep 5–7 min in hot water (90–95 °C). Net Weight: 80 g",
    "points": [],
    "howto": "Use 1 tsp (2–3 g) per cup, steep 5–7 min in hot water (90–95 °C). Net Weight: 80 g",
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "premium-iranian-saffron",
+   "title": "Premium Iranian Saffron",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "10.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/saffron-rayhana-canada.jpg?v=1788236087",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/saffron-rayhana-canada.jpg?v=1788236087"
+   ],
+   "blurb": "Sourced from the fertile saffron fields of Kerman Province, this premium Iranian saffron delivers exceptional aroma, vivid red threads, and intense coloring power. Ideal for elevating rice, tea, desserts, and gourmet recipes with authentic Persian flavor.",
+   "points": [],
+   "howto": null,
    "collections": [
     "herbs"
    ]
@@ -23569,6 +23587,31 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-vrac-pomme-reine-des-pres-floem-694104.jpg?v=1788235841"
    ],
    "blurb": "Un mélange vibrant et fruité où la douceur de la pomme croise les notes chaleureuses du gingembre et de la cardamome. Évadez-vous le temps d'une tasse au cœur d'un verger québécois paré de ses couleurs d'automne. Délicieuse de jour comme de nuit, cette infusion sans caféine enveloppe le corps d'une douce chaleur tout en apaisant naturellement les tensions. Accordez-vous cette pause enveloppante pour ralentir le rythme et savourer pleinement l'instant.",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "tisane-en-sachet-individuel-rose-camomille",
+   "title": "Tisane en sachet individuel - Rose & Camomille",
+   "type": "Tisane",
+   "vendor": "Floèm",
+   "tags": [
+    "Floem",
+    "Shopify Collective"
+   ],
+   "price": "1.40",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-904610.jpg?v=1788235841",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-904610.jpg?v=1788235841",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-885114.jpg?v=1788235840",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-931567.jpg?v=1788235841",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachet-individuel-rose-camomille-floem-792572.jpg?v=1788235840"
+   ],
+   "blurb": "Infusion délicate au ruban floral subtil, avec un côté sauvage rustique. Un doux mélange rappelant les herbes des champs en floraison.",
    "points": [],
    "howto": null,
    "collections": [
@@ -42174,31 +42217,6 @@
    ]
   },
   {
-   "handle": "barely-there-pant-2-0-27-tall",
-   "title": "Barely There Pant 2.0 (27\") *Tall",
-   "type": "Pants",
-   "vendor": "bäre activewear",
-   "tags": [
-    "bare activewear",
-    "Shopify Collective"
-   ],
-   "price": "90.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/FB721838-87C5-4822-814B-DA8660E501E9.png?v=1788165653",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/FB721838-87C5-4822-814B-DA8660E501E9.png?v=1788165653",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05ADC7EC-7AD3-4447-A812-5B1663B680AC.png?v=1788165653",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/4EC234F0-701A-45D8-A6C1-6B72F06526C8.png?v=1788165653",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/B1115120-1F68-40A0-A4BD-A1140158CAB1.png?v=1788165653"
-   ],
-   "blurb": "Upgrade your wardrobe with the Barely There Pant 2.0! Specifically crafted for tall girls, you'll love the buttery smooth feel and luxurious touch. Say goodbye to ill-fitting pants and hello to comfort and style. Inseam 27\"",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "second-skin-short-sleeve",
    "title": "Second Skin Short Sleeve",
    "type": "Tops",
@@ -45407,6 +45425,35 @@
    ]
   },
   {
+   "handle": "handmade-ceramic-serving-plate-elegant-palestinian-kitchen-tableware",
+   "title": "Handmade Ceramic Serving Plate - Elegant Palestinian Kitchen Tableware",
+   "type": "Ceramics",
+   "vendor": "Watany Palestinian Products",
+   "tags": [
+    "Shopify Collective",
+    "Watany Palestinian Products"
+   ],
+   "price": "47.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/40.webp?v=1788164326",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/40.webp?v=1788164326",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/37.webp?v=1788164326",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/38.webp?v=1788164327",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/39.webp?v=1788164326"
+   ],
+   "blurb": "Transform Your Gatherings with Our Handmade Ceramic Serving Plate Elevate your dining experience with our Handmade Ceramic Serving Plate , handcrafted by skilled Palestinian artisans to infuse your meals with culture and warmth. This exquisite ceramic platter is more than just a serving dish; it's a piece of art that enhances every gathering, making it perfect for everything from holiday dinners to casual family meals. The elegant oval shape and integrated handles make serving easy and secure, while its stunning designs—Olive Branch, Blue Floral, and Vibrant Mediterranean—add a touch of authenticity to your table décor. Imagine impressing your guests with beautifully arranged appetizers, del",
+   "points": [
+    "Handmade Artisan Quality: Crafted with care by talented Palestinian artisans.",
+    "Integrated Handles: For secure and simple serving.",
+    "Large Serving Surface: Ideal for a variety of dishes.",
+    "Stylish Design Options: Choose from Olive, Floral, or Mediterranean designs.",
+    "Versatile Use: Perfect for appetizers, desserts, and more."
+   ],
+   "howto": null,
+   "collections": []
+  },
+  {
    "handle": "handcrafted-palestinian-spoon-rest-a-beautiful-addition-to-your-kitchen-experience",
    "title": "Handcrafted Palestinian Spoon Rest – A Beautiful Addition to Your Kitchen Experience",
    "type": "Ceramics",
@@ -45578,36 +45625,6 @@
    ],
    "blurb": "MINIMALIST DESIGN: The Mizu Board’s design draws inspiration from the calm flow of water, blending smooth curves and subtle simplicity for a refined modern look. Thoughtfully crafted for compact spaces and a minimalist lifestyle, the Mizu Board brings elegance to every urban homes, apartments, and minimalist kitchens. SOFT NATURAL FEEL: The rounded edge gives the board a softer more natural feel like a smooth river rock. It is easy to pick up and handle in the kitchen. The Mizu Board brings effortless elegance to everyday cooking with its rounded edges, lightweight form, and ultra-smooth finish. BALANCE BETWEEN PERFORMANCE & EASE OF MAINTENANCE: Edge grain wood cutting boards require less up",
    "points": [],
-   "howto": null,
-   "collections": [
-    "kitchen-1"
-   ]
-  },
-  {
-   "handle": "classic-extra-large-wood-reversible-cutting-board",
-   "title": "Classic Extra-Large Wood Reversible Cutting Board",
-   "type": "cutting-boards",
-   "vendor": "WoodForChef",
-   "tags": [
-    "Shopify Collective",
-    "WoodForChef"
-   ],
-   "price": "349.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/1-Classic-Maple-Image1-Produit_4f3e87ac-5220-4894-af32-c9180f716084.png?v=1788163010",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/1-Classic-Maple-Image1-Produit_4f3e87ac-5220-4894-af32-c9180f716084.png?v=1788163010",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/719S9QFs9wL._AC_SX679_4d6173a3-5a12-4467-a3a3-6acf0d85dbf1.jpg?v=1788163009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/71Q5jdSvG_L._AC_SX679_7b49705c-845e-43a4-97f1-f4bcecb436ea.jpg?v=1788163009",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/713Qr8iOlpL._AC_SX679_8dd463a5-e02f-47fb-96ad-dab7bf14c5b5.jpg?v=1788163009"
-   ],
-   "blurb": "The Classic is the go-to board for kitchen enthusiasts seeking the perfect balance between performance and easy maintenance. It is an edge grain construction butcher block. Heavy. Reversible board with deep juice groove and integrated side handles. Preseasoned with foodsafe mineral oil. Responsibly sourced FSC hardwoods, Made in Canada PERFECT BALANCE BETWEEN PERFORMANCE & EASE OF MAINTENANCE: Edge grain wood cutting boards require less upkeep than other grain and does not dull knives as quickly as glass or plastic cutting boards PREMIUM CRAFTSMANSHIP: This board is crafted by our team of expert craftspeople from the finest hardwoods into great butcher blocks. The board has our unique ultra ",
-   "points": [
-    "Easy to clean and maintain with simple oiling and occasional sanding",
-    "Hand wash only.",
-    "Dry board vertically on its edge.",
-    "Use mild soap."
-   ],
    "howto": null,
    "collections": [
     "kitchen-1"
@@ -46199,6 +46216,38 @@
    ]
   },
   {
+   "handle": "chinese-evergreen-cutlass",
+   "title": "Chinese Evergreen Cutlass",
+   "type": "Aglaonema",
+   "vendor": "Mygreenscape | Buy Plants Online",
+   "tags": [
+    "Mygreenscape | Buy Plants Online",
+    "Shopify Collective"
+   ],
+   "price": "35.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChineseEvergreenCutlass.jpg?v=1788162536",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChineseEvergreenCutlass.jpg?v=1788162536",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChineseEvergreenCutlass_Closeup.jpg?v=1788162536",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/ChineseEvergreenCutlass_TopSideView.jpg?v=1788162536"
+   ],
+   "blurb": "Level: Easy / Silver-Green Blade Leaves ☀️ Bright Indirect to Low Light 💧 Let Top Inch Dry 🧡 Silver-Green Leaves 🍃 Air Purifying Chinese Evergreen Cutlass Chinese Evergreen Cutlass brings a quiet elegance to any indoor space. With its long, narrow, silver-green leaves brushed with deep green edges, it creates a soft, tropical look that feels calm and refined. Known for being one of the most adaptable and forgiving houseplants. Why People Like Cutlass 🧡 Silver-Green Blade Leaves Long, narrow, sword-like leaves with silvery variegation add sophistication to any decor. 🌿 Thrives in Low Light Perfect for homes and offices with limited natural light. 💪 Low Maintenance Forgiving if you forge",
+   "points": [
+    "Light: Prefers bright, indirect light but does well in low-light areas. Avoid direct sunlight that can scorch leaves.",
+    "Water: Water when the top inch of soil feels dry. Keep the soil slightly moist, never soggy.",
+    "Humidity: Enjoys normal room humidity but appreciates a light misting in drier homes.",
+    "Soil: Well draining indoor potting mix with added perlite or coco coir.",
+    "Chinese Evergreen Red Siam – Bold red and green foliage."
+   ],
+   "howto": null,
+   "collections": [
+    "garden-outdoor",
+    "frontpage",
+    "trending-deals-1"
+   ]
+  },
+  {
    "handle": "begonia-maculata",
    "title": "Begonia Maculata",
    "type": "Begonia",
@@ -46735,6 +46784,39 @@
    "blurb": "Day of the Dead Celebration Planter Add a vibrant, festive energy to your space with the Day of the Dead Celebration Planter . Featuring an intricate, all-over pattern of playful dancing skeletons nestled among rich marigolds, colorful wildflowers, and lush foliage, this pot beautifully captures the joyful essence of traditional Dia de los Muertos celebrations. Crafted from a high-quality ceramic and clay blend, this striking cylinder planter is set against a deep black gloss background, making the vivid pink, orange, and purple details truly pop. Designed with a clean, slightly stepped base, it provides a modern silhouette that elevates any tabletop or shelf display. Features Perfect Fit: T",
    "points": [
     "Perfect Fit: This pottery fits a 2.5\" plant perfectly—ideal for small succulents, cacti, or striking Zebra Haworthias."
+   ],
+   "howto": null,
+   "collections": [
+    "garden-outdoor",
+    "frontpage",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "monstera-deliciosa-swiss-cheese-plant-deliciosa",
+   "title": "Monstera Deliciosa - Swiss Cheese Plant Deliciosa",
+   "type": "Monstera",
+   "vendor": "Mygreenscape | Buy Plants Online",
+   "tags": [
+    "Mygreenscape | Buy Plants Online",
+    "Shopify Collective"
+   ],
+   "price": "12.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_small_1a694ecb-4889-47e3-a173-9afd007d137b.jpg?v=1788162526",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_small_1a694ecb-4889-47e3-a173-9afd007d137b.jpg?v=1788162526",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron_Closeup.jpg?v=1788162526",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MonsteraDeliciosaPhilodendron.jpg?v=1788162526",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Monstera_Deliciosa_Philodendron_medium5.jpg?v=1788162526"
+   ],
+   "blurb": "Level: Easy / Classic Split Leaves ☀️ Bright Indirect 💧 Let Soil Dry 🌿 Split Fenestrated Leaves 🧗 Climbing Vine Monstera Deliciosa Monstera Deliciosa, also known as the Swiss Cheese Plant, is a tropical favorite with large, glossy leaves and the natural splits and perforations it's famous for. It's an easy, rewarding grower that turns any room into a mini indoor jungle. Why People Like Monstera Deliciosa 🌿 Iconic Split Leaves Its glossy leaves develop natural holes and splits as they mature, giving it a lush, tropical look. 🧗 Climbing or Trailing It can be trained up a moss pole or allowed to cascade elegantly. 💪 Easy to Grow It adapts well to a range of indoor conditions, making it a ",
+   "points": [
+    "Light: Bright, indirect light is ideal, though it tolerates moderate light too.",
+    "Water: Water when the top inch of soil is dry, roughly every 1 to 2 weeks.",
+    "Humidity: Average home humidity is fine, though higher humidity supports faster growth.",
+    "Support: A moss pole helps it climb and develop larger, more mature leaves.",
+    "Monstera Adansonii – Smaller, perforated leaves with a trailing growth habit."
    ],
    "howto": null,
    "collections": [
