@@ -1,41 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-07 07:30": {
-      "ad": "g0016-foreo-faq-102-rf-radio-frequency-ems-led",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-07 12:15": {
-      "ad": "g0017-digital-product",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-07 15:30": {
-      "ad": "g0018-cat-garden-outdoor",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-07 17:30": {
-      "ad": "g0019-perfect-sports-creatine-400g",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-07 20:30": {
-      "ad": "g0020-blisspod-portable-personal-full-body-60-",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-08 07:30": {
       "ad": "g0021-vanilla-eclipse-bath-bomb",
       "done": [
@@ -502,6 +467,55 @@
     },
     "2026-12-16 11:00": {
       "ad": "g0154-xone-blackout",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 13:00": {
+      "ad": "g0156-xmas-easter-bunny-collar-festive-luxury-dog-c",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 15:00": {
+      "ad": "g0153-xcar-men-s-clothing",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 17:00": {
+      "ad": "g0157-xmas-ensemble-aromates-nordiques",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 19:00": {
+      "ad": "g0158-xmas-safari-nights",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-16 21:00": {
+      "ad": "g0159-xmas-kivo-elite-led-light-therapy-face-mask",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 07:00": {
+      "ad": "g0160-xmas-glizzy-king-snapback-white",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 09:00": {
+      "ad": "g0161-xmas-pink-short-sleeve",
       "done": []
     }
   },
@@ -511,8 +525,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 20,
-    "xmas-car": 3,
+    "xmas": 26,
+    "xmas-car": 4,
     "xmas-single": 4
   }
 }
