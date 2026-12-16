@@ -1,41 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-08 07:30": {
-      "ad": "g0021-vanilla-eclipse-bath-bomb",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-08 12:15": {
-      "ad": "g0046-car-candles-self-care",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-08 15:30": {
-      "ad": "g0056-info-wolfmode-77-oversized-tee-war-black",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-08 17:30": {
-      "ad": "g0022-cat-frontpage",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-08 20:30": {
-      "ad": "g0047-car-dogs-cats",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-09 07:30": {
       "ad": "g0023-womens-printed-3d-effect-knitted-cardiga",
       "done": [
@@ -516,6 +481,20 @@
     },
     "2026-12-17 09:00": {
       "ad": "g0161-xmas-pink-short-sleeve",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 11:00": {
+      "ad": "g0155-xone-oh-canada-short-sleeve",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-17 13:00": {
+      "ad": "g0164-xmas-the-heritage-salve-collection",
       "done": []
     }
   },
@@ -525,8 +504,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 26,
+    "xmas": 27,
     "xmas-car": 4,
-    "xmas-single": 4
+    "xmas-single": 5
   }
 }
