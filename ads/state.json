@@ -523,6 +523,27 @@
     },
     "2026-12-17 21:00": {
       "ad": "g0167-xmas-canada-black-snapback",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 07:00": {
+      "ad": "g0168-xmas-lucky-clover-sleeveless",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 09:00": {
+      "ad": "g0169-xmas-crystal-lace-dog-harness-leash-set-luxur",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 11:00": {
+      "ad": "g0163-xone-lucky-bloom-chinese-new-year-dog-shirt-r",
       "done": []
     }
   },
@@ -532,8 +553,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 30,
+    "xmas": 32,
     "xmas-car": 5,
-    "xmas-single": 5
+    "xmas-single": 6
   }
 }
