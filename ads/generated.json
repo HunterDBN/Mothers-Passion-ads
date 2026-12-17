@@ -1990,6 +1990,79 @@
       "ref": "harmony-solid-wood-bed-frame",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0181-xmas-gigi-dog-harness-leash-set-comfortable-d",
+      "slot": "xmas",
+      "image": "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-1.jpg",
+      "images": [
+        "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-1.jpg",
+        "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-2.jpg",
+        "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-3.jpg",
+        "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-4.jpg",
+        "gen/g0181-xmas-gigi-dog-harness-leash-set-comfortable-d-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Gigi Dog Harness & Leash Set, now $34.00 CAD (was $55.00)\n\nWhat it does: Gigi Harness & Leash Set Chic, secure, and effortlessly stylish — the Gigi Harness & Leash Set is designed for pups who walk with confidence and couture flair.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Matching harness and leash set.\n• Comfortable, supportive harness design.\n• Popular picks at a great price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/gigi-dog-harness-leash-set-comfortable-dog-walking-set",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "gigi-dog-harness-leash-set-comfortable-dog-walking-set",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0182-xmas-pochette-paillette",
+      "slot": "xmas",
+      "image": "gen/g0182-xmas-pochette-paillette-1.jpg",
+      "images": [
+        "gen/g0182-xmas-pochette-paillette-1.jpg",
+        "gen/g0182-xmas-pochette-paillette-2.jpg",
+        "gen/g0182-xmas-pochette-paillette-3.jpg",
+        "gen/g0182-xmas-pochette-paillette-4.jpg",
+        "gen/g0182-xmas-pochette-paillette-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pochette paillette, now $54.99 CAD (was $100.00)\n\nWhat it does: Pochette paillette noire Ajoutez une touche de glamour à votre tenue avec cette pochette paillette noire en velours parsemé de paillettes. Ce sac de soirée est idéal pour illuminer toutes vos occasions spéciales.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Style : Ce sac de soirée pour femme brille par son côté chic et pratique, parfait pour diverses occasions.\n• Couleur : Il offre un fond noir profond orné de paillettes argentées, rehaussé par une boucle dorée brillante.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pochette-paillette",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pochette-paillette",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0183-xmas-golden-fortune-chinese-new-year-pet-shir",
+      "slot": "xmas",
+      "image": "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-1.jpg",
+      "images": [
+        "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-1.jpg",
+        "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-2.jpg",
+        "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-3.jpg",
+        "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-4.jpg",
+        "gen/g0183-xmas-golden-fortune-chinese-new-year-pet-shir-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Golden Fortune Chinese New Year Pet Shirt, now $38.00 CAD (was $55.00)\n\nWhat it does: Made from vibrant yellow brocade fabric, traditionally associated with wealth and happiness, this festive top is suitable for both dogs and cats.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/golden-fortune-chinese-new-year-pet-shirt-yellow-brocade-lunar-top",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "golden-fortune-chinese-new-year-pet-shirt-yellow-brocade-lunar-top",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0184-xcar-fur-baby-fits",
+      "slot": "xmas-car",
+      "image": "gen/g0184-xcar-fur-baby-fits-1.jpg",
+      "images": [
+        "gen/g0184-xcar-fur-baby-fits-1.jpg",
+        "gen/g0184-xcar-fur-baby-fits-2.jpg",
+        "gen/g0184-xcar-fur-baby-fits-3.jpg",
+        "gen/g0184-xcar-fur-baby-fits-4.jpg",
+        "gen/g0184-xcar-fur-baby-fits-5.jpg",
+        "gen/g0184-xcar-fur-baby-fits-6.jpg"
+      ],
+      "caption": "🎄 Wrapped Up With Love! Holiday sale on Fur Baby Fits:\n\n• Lavender Dream Dress: $52.00 CAD (was $70.00)\n• Easter Egg Dress: $32.00 CAD (was $40.00)\n• Cindirella Dress & Hat Set: $55.00 CAD (was $70.00)\n• Saint Patrick’s Day Collar: $29.00 CAD (was $45.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "fur-baby-fits",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

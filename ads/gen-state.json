@@ -1,6 +1,6 @@
 {
-  "count": 181,
-  "col_i": 9,
+  "count": 185,
+  "col_i": 4,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -121,9 +121,12 @@
     "pooch-vuition-dog-bone-toy-plush-dog-toy",
     "robe-bleu",
     "crystal-lace-dog-harness-leash-set-luxury-designer-pet-wear",
-    "harmony-solid-wood-bed-frame"
+    "harmony-solid-wood-bed-frame",
+    "gigi-dog-harness-leash-set-comfortable-dog-walking-set",
+    "pochette-paillette",
+    "golden-fortune-chinese-new-year-pet-shirt-yellow-brocade-lunar-top"
   ],
-  "prod_n": 272,
+  "prod_n": 279,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -290,10 +293,10 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 7,
+  "xcar_i": 8,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -336,6 +339,12 @@
       "maple-camo-sleeveless",
       "baby-blue-short-sleeve",
       "oh-canada-short-sleeve"
+    ],
+    "fur-baby-fits": [
+      "lavender-dream-dress-luxury-dog-dress",
+      "easter-egg-dress-festive-luxury-dog-dress",
+      "cindirella-dress-hat-set-luxury-fantasy-dog-outfit",
+      "saint-patrick-s-day-collar-festive-luxury-dog-collar"
     ]
   }
 }
