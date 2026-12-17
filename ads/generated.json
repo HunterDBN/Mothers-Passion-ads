@@ -2063,6 +2063,53 @@
       "ref": "fur-baby-fits",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0185-xmas-legacy-solid-wood-dresser",
+      "slot": "xmas",
+      "image": "gen/g0185-xmas-legacy-solid-wood-dresser-1.jpg",
+      "images": [
+        "gen/g0185-xmas-legacy-solid-wood-dresser-1.jpg",
+        "gen/g0185-xmas-legacy-solid-wood-dresser-2.jpg",
+        "gen/g0185-xmas-legacy-solid-wood-dresser-3.jpg",
+        "gen/g0185-xmas-legacy-solid-wood-dresser-4.jpg",
+        "gen/g0185-xmas-legacy-solid-wood-dresser-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Legacy Solid Wood Dresser, now $519.90 CAD (was $1,119.26)\n\nWhat it does: A statement of enduring elegance, the Legacy Dresser brings depth, warmth, and quiet refinement to your space.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/legacy-solid-wood-dresser",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "legacy-solid-wood-dresser",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt",
+      "slot": "xmas",
+      "image": "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-1.jpg",
+      "images": [
+        "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-1.jpg",
+        "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-2.jpg",
+        "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-3.jpg",
+        "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-4.jpg",
+        "gen/g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Dog & Gabana Dog Tee, now $29.00 CAD (was $35.00)\n\nWhat it does: Casual dog tee designed for everyday comfort and easy wear. This dog shirt offers a relaxed fit and lightweight feel, making it suitable for daily outings, indoor lounging, and short walks without restricting movement.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Popular picks at a great price.\n• Handpicked finds that are trending now.\n• Deals like this don't last long.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/dog-gabana-dog-tee-casual-dog-shirt",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "dog-gabana-dog-tee-casual-dog-shirt",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0187-xone-robe-mini-fleurie",
+      "slot": "xmas-single",
+      "image": "gen/g0187-xone-robe-mini-fleurie.jpg",
+      "caption": "🎄 HOLIDAY SALE: Robe mini fleurie\n\nComfortable, pretty pieces for real life.\n\nNow $69.99 CAD (was $100.00)\n\n🎁 Shop now at amotherspassion.ca/products/robe-mini-fleurie",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "robe-mini-fleurie",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T15:17:03.400Z",
+ "fetched": "2026-12-17T12:50:34.537Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 178,
+   "count": 177,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -23254,8 +23254,8 @@
     "Floem",
     "Shopify Collective"
    ],
-   "price": "200.00",
-   "compare_at": null,
+   "price": "7.95",
+   "compare_at": "9.95",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/myrique-baumier-chaton-floem-833251.jpg?v=1788235847",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/myrique-baumier-chaton-floem-833251.jpg?v=1788235847",
@@ -24251,30 +24251,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-vrac-eglantier-pimbina-floem-689922.jpg?v=1788235834"
    ],
    "blurb": "Un profil équilibré, minéral et acidulé qui rappelle la fraîcheur sauvage de la canneberge des champs. Évadez-vous le temps d'une marche en sentier, au cœur des sous-bois et des herbes hautes. Idéal pour faire le plein de vitamine C et d'antioxydants naturels, cet assemblage agit comme un baume de détente sur l'organisme. Rechargez vos énergies en douceur et retrouvez un état de bien-être absolu.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador",
-   "title": "Tisane en sachets - Pomme, reine des prés & feuilles du Labrador",
-   "type": "Tisane",
-   "vendor": "Floèm",
-   "tags": [
-    "Floem",
-    "Shopify Collective"
-   ],
-   "price": "13.95",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-967288.jpg?v=1788235833",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-967288.jpg?v=1788235833",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-250626.jpg?v=1788235834",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-520907.jpg?v=1788235834"
-   ],
-   "blurb": "Un mélange vibrant et fruité où la douceur de la pomme croise les notes chaleureuses du gingembre et de la cardamome. Évadez-vous le temps d'une tasse au cœur d'un verger québécois paré de ses couleurs d'automne. Délicieuse de jour comme de nuit, cette infusion sans caféine enveloppe le corps d'une douce chaleur tout en apaisant naturellement les tensions. Accordez-vous cette pause enveloppante pour ralentir le rythme et savourer pleinement l'instant.",
    "points": [],
    "howto": null,
    "collections": [
