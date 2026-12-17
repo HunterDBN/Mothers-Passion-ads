@@ -1,6 +1,6 @@
 {
-  "count": 188,
-  "col_i": 18,
+  "count": 191,
+  "col_i": 9,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -127,9 +127,11 @@
     "golden-fortune-chinese-new-year-pet-shirt-yellow-brocade-lunar-top",
     "legacy-solid-wood-dresser",
     "dog-gabana-dog-tee-casual-dog-shirt",
-    "robe-mini-fleurie"
+    "robe-mini-fleurie",
+    "lilac-easter-bunny-dress-easter-dog-dress",
+    "harmony-solid-wood-nightstand"
   ],
-  "prod_n": 282,
+  "prod_n": 288,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -299,13 +301,17 @@
   "tier": "high",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 8,
+  "xcar_i": 9,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
       "tea-tree-natural-soap-refreshing-clarifying-care",
       "extra-virgin-olive-oil-15000ml",
-      "silver-natural-soap-pore-care-for-sensitive-oily-skin"
+      "silver-natural-soap-pore-care-for-sensitive-oily-skin",
+      "baby-kids-natural-soap-gentle-olive-oil-care",
+      "the-herbalist-s-box",
+      "bioterra-organic-vitamin-c-serum-30-ml",
+      "white-coated-mushroom-chocolate-dragees"
     ],
     "home-outdoor": [
       "modern-2-panel-folding-adirondack-chair",

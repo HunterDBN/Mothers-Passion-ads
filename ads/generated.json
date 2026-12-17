@@ -2110,6 +2110,61 @@
       "ref": "robe-mini-fleurie",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres",
+      "slot": "xmas",
+      "image": "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-1.jpg",
+      "images": [
+        "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-1.jpg",
+        "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-2.jpg",
+        "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-3.jpg",
+        "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-4.jpg",
+        "gen/g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Lilac Easter Bunny Dress, now $35.00 CAD (was $40.00)\n\nWhat it does: Lightweight and comfortable, this dress is ideal for Easter photoshoots, spring events, and moments where standout style matters.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/lilac-easter-bunny-dress-easter-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "lilac-easter-bunny-dress-easter-dog-dress",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0189-xmas-harmony-solid-wood-nightstand",
+      "slot": "xmas",
+      "image": "gen/g0189-xmas-harmony-solid-wood-nightstand-1.jpg",
+      "images": [
+        "gen/g0189-xmas-harmony-solid-wood-nightstand-1.jpg",
+        "gen/g0189-xmas-harmony-solid-wood-nightstand-2.jpg",
+        "gen/g0189-xmas-harmony-solid-wood-nightstand-3.jpg",
+        "gen/g0189-xmas-harmony-solid-wood-nightstand-4.jpg",
+        "gen/g0189-xmas-harmony-solid-wood-nightstand-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Harmony Solid Wood Nightstand, now $249.99 CAD (was $444.62)\n\nWhat it does: A subtle statement of form and flow, the Harmony Nightstand brings sculptural elegance to your space. The softly curved front detail adds movement and character, while the warm wood tones create a sense of calm and intimacy.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• Solid Wood Construction – Built from solid rubber wood for strength, durability, and natural grain beauty.\n• Two Spacious Drawers – Includes two drawers for hidden storage and a tidy bedside experience.\n• A calm, cozy space you'll love coming home to.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/harmony-solid-wood-nightstand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "harmony-solid-wood-nightstand",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0190-xcar-herbs",
+      "slot": "xmas-car",
+      "image": "gen/g0190-xcar-herbs-1.jpg",
+      "images": [
+        "gen/g0190-xcar-herbs-1.jpg",
+        "gen/g0190-xcar-herbs-2.jpg",
+        "gen/g0190-xcar-herbs-3.jpg",
+        "gen/g0190-xcar-herbs-4.jpg",
+        "gen/g0190-xcar-herbs-5.jpg",
+        "gen/g0190-xcar-herbs-6.jpg"
+      ],
+      "caption": "🎄 Gifts Under the Tree! Holiday sale on Herbs, Teas & Oils:\n\n• Baby & Kids Natural Soap: $13.99 CAD (was $15.99)\n• The Herbalist’s Box: $216.00 CAD (was $246.00)\n• Bioterra Organic Vitamin C Serum: $34.29 CAD (was $48.99)\n• White-Coated Mushroom Chocolate Dragees: $3.00 CAD (was $9.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/herbs",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "herbs",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
