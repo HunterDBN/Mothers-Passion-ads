@@ -509,6 +509,27 @@
     },
     "2026-12-18 11:00": {
       "ad": "g0163-xone-lucky-bloom-chinese-new-year-dog-shirt-r",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 13:00": {
+      "ad": "g0172-xmas-puppberry-dog-bone-toy-plush-dog-toy",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 15:00": {
+      "ad": "g0170-xcar-trending-deals-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-18 17:00": {
+      "ad": "g0173-xmas-royal-blue-short-sleeve",
       "done": []
     }
   },
@@ -518,8 +539,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 32,
-    "xmas-car": 5,
+    "xmas": 34,
+    "xmas-car": 6,
     "xmas-single": 6
   }
 }
