@@ -1,6 +1,6 @@
 {
-  "count": 191,
-  "col_i": 9,
+  "count": 193,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -129,9 +129,11 @@
     "dog-gabana-dog-tee-casual-dog-shirt",
     "robe-mini-fleurie",
     "lilac-easter-bunny-dress-easter-dog-dress",
-    "harmony-solid-wood-nightstand"
+    "harmony-solid-wood-nightstand",
+    "hairmes-bone-plush-toy-luxury-plush-dog-toy",
+    "pochette-de-soir"
   ],
-  "prod_n": 288,
+  "prod_n": 290,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [

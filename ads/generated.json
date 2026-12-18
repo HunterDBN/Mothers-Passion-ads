@@ -2165,6 +2165,42 @@
       "ref": "herbs",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog-",
+      "slot": "xmas",
+      "image": "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--1.jpg",
+      "images": [
+        "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--1.jpg",
+        "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--2.jpg",
+        "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--3.jpg",
+        "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--4.jpg",
+        "gen/g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog--5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Hairmes Bone Plush Toy, now $22.00 CAD (was $40.00)\n\nWhat it does: The Hairmes Bone Plush Toy is a luxury plush bone-shaped dog toy designed for gentle play with a playful, fashion-inspired twist.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Popular picks at a great price.\n• Handpicked finds that are trending now.\n• Deals like this don't last long.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/hairmes-bone-plush-toy-luxury-plush-dog-toy",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "hairmes-bone-plush-toy-luxury-plush-dog-toy",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0192-xmas-pochette-de-soir",
+      "slot": "xmas",
+      "image": "gen/g0192-xmas-pochette-de-soir-1.jpg",
+      "images": [
+        "gen/g0192-xmas-pochette-de-soir-1.jpg",
+        "gen/g0192-xmas-pochette-de-soir-2.jpg",
+        "gen/g0192-xmas-pochette-de-soir-3.jpg",
+        "gen/g0192-xmas-pochette-de-soir-4.jpg",
+        "gen/g0192-xmas-pochette-de-soir-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pochette de soir, now $54.99 CAD (was $100.00)\n\nWhat it does: Ce modèle chic vous accompagne partout et complète avec brio vos looks élégants grâce à son design soigné. Portez-le pour briller lors d’un mariage, d’un gala, ou d’une soirée de prestige.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Disponible en or ou argent pour s’accorder à toutes vos tenues du soir et à vos préférences de couleurs.\n• Fermoir carré brillant, orné de strass pour une sécurité élégante tout au long de votre événement.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pochette-de-soir",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pochette-de-soir",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
