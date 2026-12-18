@@ -2248,6 +2248,61 @@
       "ref": "nathan-t-shirt",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0196-xmas-robe-ajustee-a-encolure-asymetrique",
+      "slot": "xmas",
+      "image": "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-1.jpg",
+      "images": [
+        "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-1.jpg",
+        "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-2.jpg",
+        "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-3.jpg",
+        "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-4.jpg",
+        "gen/g0196-xmas-robe-ajustee-a-encolure-asymetrique-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe ajustée à encolure asymétrique, now $54.99 CAD (was $105.00)\n\nWhat it does: Découvrez la Robe ajustée à encolure asymétrique C'est Elle Sublimez votre allure avec cette magnifique robe de soirée signée C'est Elle.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Couleur : Noir intemporel et chic, facile à assortir avec diverses tenues.\n• Composition : 90% Polyester, 10% Spandex pour un confort extensible et une coupe ajustée parfaite.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-ajustee-a-encolure-asymetrique",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-ajustee-a-encolure-asymetrique",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho",
+      "slot": "xmas",
+      "image": "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-1.jpg",
+      "images": [
+        "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-1.jpg",
+        "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-2.jpg",
+        "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-3.jpg",
+        "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-4.jpg",
+        "gen/g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Saint Patrick’s Day Dog Shirt, now $35.00 CAD (was $40.00)\n\nWhat it does: Designed for comfort and easy wear, this holiday tee is perfect for parades, parties, photos, and everyday festive fun. Lightweight and soft, it allows your dog to move freely while adding a playful holiday touch to their outfit.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/saint-patrick-s-day-dog-shirt-festive-holiday-pet-tee",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "saint-patrick-s-day-dog-shirt-festive-holiday-pet-tee",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0198-xcar-home-outdoor",
+      "slot": "xmas-car",
+      "image": "gen/g0198-xcar-home-outdoor-1.jpg",
+      "images": [
+        "gen/g0198-xcar-home-outdoor-1.jpg",
+        "gen/g0198-xcar-home-outdoor-2.jpg",
+        "gen/g0198-xcar-home-outdoor-3.jpg",
+        "gen/g0198-xcar-home-outdoor-4.jpg",
+        "gen/g0198-xcar-home-outdoor-5.jpg",
+        "gen/g0198-xcar-home-outdoor-6.jpg"
+      ],
+      "caption": "🎄 Holiday Gifts She'll Love! Holiday sale on Home & Outdoor:\n\n• Regatta Umbrella<br> 200 cm square<br> UPF50+: $1,399.00 CAD\n• Jardin 'Italian' Umbrella<br> 210 cm: $799.00 CAD\n• Fred's Armchair: $419.00 CAD\n• Luxury Umbrella<br> 190 cm diameter<br> UPF50+: $599.00 CAD\n\n🎁 Shop them all at amotherspassion.ca/collections/home-outdoor",
+      "tags": "#OutdoorLiving #HomeSweetHome #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "home-outdoor",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

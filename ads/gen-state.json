@@ -1,6 +1,6 @@
 {
-  "count": 196,
-  "col_i": 16,
+  "count": 199,
+  "col_i": 4,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -134,9 +134,11 @@
     "pochette-de-soir",
     "easter-bunny-bandana-festive-luxury-dog-bandana",
     "harmony-solid-wood-dresser-with-5-drawers",
-    "nathan-t-shirt"
+    "nathan-t-shirt",
+    "robe-ajustee-a-encolure-asymetrique",
+    "saint-patrick-s-day-dog-shirt-festive-holiday-pet-tee"
   ],
-  "prod_n": 293,
+  "prod_n": 299,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -306,7 +308,7 @@
   "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 9,
+  "xcar_i": 10,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -322,7 +324,11 @@
       "modern-2-panel-folding-adirondack-chair",
       "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
       "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
-      "blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person"
+      "blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person",
+      "regatta-umbrella-br-200-cm-square-br-upf50",
+      "jardin-italian-umbrella-br-210-cm-diameter-br-upf50",
+      "freds-armchair",
+      "luxury-umbrella-br-190-cm-diameter-br-upf50"
     ],
     "home-furniture-bed-light": [
       "elara-solid-wood-bed-frame",
