@@ -551,6 +551,20 @@
     },
     "2026-12-19 17:00": {
       "ad": "g0181-xmas-gigi-dog-harness-leash-set-comfortable-d",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 19:00": {
+      "ad": "g0182-xmas-pochette-paillette",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 21:00": {
+      "ad": "g0183-xmas-golden-fortune-chinese-new-year-pet-shir",
       "done": []
     }
   },
@@ -560,7 +574,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 40,
+    "xmas": 42,
     "xmas-car": 7,
     "xmas-single": 7
   }
