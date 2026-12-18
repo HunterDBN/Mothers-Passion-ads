@@ -530,6 +530,27 @@
     },
     "2026-12-19 11:00": {
       "ad": "g0171-xone-earth-ember-wild-ras-el-hanout",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 13:00": {
+      "ad": "g0179-xmas-crystal-lace-dog-harness-leash-set-luxur",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 15:00": {
+      "ad": "g0178-xcar-fashion",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 17:00": {
+      "ad": "g0181-xmas-gigi-dog-harness-leash-set-comfortable-d",
       "done": []
     }
   },
@@ -539,8 +560,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 38,
-    "xmas-car": 6,
+    "xmas": 40,
+    "xmas-car": 7,
     "xmas-single": 7
   }
 }
