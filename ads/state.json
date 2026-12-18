@@ -544,6 +544,27 @@
     },
     "2026-12-18 21:00": {
       "ad": "g0175-xmas-elara-solid-wood-bed-frame",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 07:00": {
+      "ad": "g0176-xmas-pooch-vuition-dog-bone-toy-plush-dog-toy",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 09:00": {
+      "ad": "g0177-xmas-robe-bleu",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-19 11:00": {
+      "ad": "g0171-xone-earth-ember-wild-ras-el-hanout",
       "done": []
     }
   },
@@ -553,8 +574,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 36,
+    "xmas": 38,
     "xmas-car": 6,
-    "xmas-single": 6
+    "xmas-single": 7
   }
 }
