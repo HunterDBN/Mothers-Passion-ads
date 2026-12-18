@@ -2201,6 +2201,53 @@
       "ref": "pochette-de-soir",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0193-xmas-easter-bunny-bandana-festive-luxury-dog-",
+      "slot": "xmas",
+      "image": "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--1.jpg",
+      "images": [
+        "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--1.jpg",
+        "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--2.jpg",
+        "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--3.jpg",
+        "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--4.jpg",
+        "gen/g0193-xmas-easter-bunny-bandana-festive-luxury-dog--5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Easter Bunny Bandana, now $21.00 CAD (was $30.00)\n\nWhat it does: This version features a blue base with playful rabbit details , creating a clean, fun, and seasonal look perfect for Easter celebrations.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/easter-bunny-bandana-festive-luxury-dog-bandana",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "easter-bunny-bandana-festive-luxury-dog-bandana",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0194-xmas-harmony-solid-wood-dresser-with-5-drawer",
+      "slot": "xmas",
+      "image": "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-1.jpg",
+      "images": [
+        "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-1.jpg",
+        "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-2.jpg",
+        "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-3.jpg",
+        "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-4.jpg",
+        "gen/g0194-xmas-harmony-solid-wood-dresser-with-5-drawer-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Harmony Solid Wood Dresser with 5 Drawers, now $849.99 CAD (was $1,307.68)\n\nWhat it does: The Harmony 5-Drawer Tall Dresser blends meditative design with practical bedroom storage. Inspired by Zen sand gardens, each drawer features CNC-carved circular grooves that reflect peace and rhythm.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• Smooth Glide Drawers – Metal drawer glides ensure silent, effortless use every day.\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/harmony-solid-wood-dresser-with-5-drawers",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "harmony-solid-wood-dresser-with-5-drawers",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0195-xone-nathan-t-shirt",
+      "slot": "xmas-single",
+      "image": "gen/g0195-xone-nathan-t-shirt.jpg",
+      "caption": "🎄 HOLIDAY SALE: Nathan T-Shirt\n\nOne of our most-loved finds right now.\n\nNow $28.00 CAD (was $40.00)\n\n🎁 Shop now at amotherspassion.ca/products/nathan-t-shirt",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "nathan-t-shirt",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

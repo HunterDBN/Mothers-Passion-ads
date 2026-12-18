@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T12:50:34.537Z",
+ "fetched": "2026-12-18T12:29:35.201Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -9,7 +9,6 @@
    "count": 91,
    "sample": [
     "vanilla-eclipse-bath-bomb",
-    "unicorn-farts-bubble-bath",
     "natural-cellulose-scrub-sponges-2-pack-plastic-free-cleaning-made-easy",
     "natural-laundry-stain-remover-bar-plastic-free-powerful",
     "honey-almond-deep-hydration",
@@ -19,6 +18,7 @@
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
     "bergamot-chamomile-magnesium-bath-soak",
+    "books-bath-bomb",
     "unicorn-poop-bath-dust"
    ]
   },
@@ -31,7 +31,6 @@
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "vanilla-eclipse-bath-bomb",
-    "unicorn-farts-bubble-bath",
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
     "rayhana-root-tea-spiced-herbal-citrus-blend",
@@ -40,7 +39,8 @@
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
     "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
-    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat"
+    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
+    "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics"
    ]
   },
   {
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 58,
+   "count": 57,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 58,
+   "count": 57,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 177,
+   "count": 176,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -326,15 +326,15 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 660,
+   "count": 659,
    "sample": [
     "vanilla-eclipse-bath-bomb",
-    "unicorn-farts-bubble-bath",
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
     "bergamot-chamomile-magnesium-bath-soak",
+    "books-bath-bomb",
     "unicorn-poop-bath-dust",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
@@ -1099,6 +1099,30 @@
    ]
   },
   {
+   "handle": "books-bath-bomb",
+   "title": "Books Bath Bomb",
+   "type": "Bath Bomb",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "7.50",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_1821bf82-c957-43fe-a394-a3c05df2a1b6.jpg?v=1788443483",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_1821bf82-c957-43fe-a394-a3c05df2a1b6.jpg?v=1788443483"
+   ],
+   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A relaxing bath bomb designed to turn your soak into a moment of calm. Infused with essential oils, Epsom salt, and skin-loving botanicals, this fizzy bath treatment helps create a soothing, spa-like experience while leaving skin feeling soft, nourished, and comfortable. Made to dissolve beautifully in warm water, it offers a relaxing soak without leaving behind a heavy residue once rinsed. Soft. Golden. Romantic. Key Ingredients - Sunflower Seed Oil · Helps soften and hydrate the skin with a lightweight feel - Dead Sea Salt · Helps refresh the body and elevate your soaking ritual - Epsom Salt · Adds a soothing element to yo",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "beauty-1",
+    "candles-self-care",
+    "trending-deals-1"
+   ]
+  },
+  {
    "handle": "lavender-lemongrass-bubble-bath",
    "title": "Lavender + Lemongrass Bubble Bath",
    "type": "Bubble Bath",
@@ -1134,30 +1158,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484"
    ],
    "blurb": "SOFTEN + HYDRATE + RELAX Foaming bath dust · Multi-use soak · Bubble + fizz Our famous Foaming Bath Dust... also known as Unicorn Poop Magical, chaotic, and questionably sourced (don’t ask... his name is Fredrick), this fizzy little situation turns your bath into a full-blown experience. Sprinkle it into warm water and watch it erupt into bubbles, foam, colour, and the sweetest candy-like scent. Add a little for a light, playful soak… or dump it in and fully commit to the chaos. *No unicorns were harmed… but they were definitely involved* Sweet. Fizzy. Slightly unhinged. Scent Profile A playful, candy-sweet blend bursting with juicy fruit and bubblegum nostalgia. Like your favourite childhoo",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "unicorn-farts-bubble-bath",
-   "title": "Unicorn Farts Bubble Bath",
-   "type": "Bubble Bath",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "15.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/49.png?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/49.png?v=1788443484"
-   ],
-   "blurb": "SPARKLE + BUBBLE + MAGIC Bubble bath · Fluffy bubbles · Magical bath time Warning: may cause extreme levels of happiness! Our Unicorn Farts Bubble Bath turns your tub into a magical, bubbly wonderland filled with sweet scent and fluffy foam. Just pour it in and watch the bubbles grow — the more you splash, the bigger they get. Made with gentle ingredients like glycerin and chamomile, it helps keep skin feeling soft while the fun takes over. Sparkly vibes. Sweet bubbles. Pure magic. Scent Profile A candy-sweet blend that smells like your favourite treats and bubblegum dreams. Notes · Strawberry · Banana · Bubblegum Sweet. Playful. Magical. Why It’s So Fun • Big fluffy bubbles that keep growin",
    "points": [],
    "howto": null,
    "collections": [
@@ -1242,6 +1242,26 @@
     "candles-self-care",
     "trending-deals-1"
    ]
+  },
+  {
+   "handle": "dino-farts-bath-bomb",
+   "title": "Dino Farts Bath Bomb",
+   "type": "Bath Bomb",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "7.50",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Dino_Farts_Bath_Bomb.jpg?v=1788443478",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Dino_Farts_Bath_Bomb.jpg?v=1788443478"
+   ],
+   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Fun fruity scent A playful bath bomb designed to turn bath time into something kids actually look forward to. Don’t let the name fool you — this fizzy soak bursts with a sweet, fruity cereal scent while creating a fun, colourful bath that leaves skin feeling soft, smooth, and refreshed. Made to dissolve beautifully in warm water, it’s the perfect mix of clean, comfort, and chaos. Bright. Sweet. Playful. Key Ingredients - Sunflower Seed Oil · Helps soften and hydrate the skin with a lightweight feel - Dead Sea Salt · Helps refresh the body and elevate your soaking ritual - Epsom Salt · Adds a soothing element to your bath for a relaxing experience - Sod",
+   "points": [],
+   "howto": null,
+   "collections": []
   },
   {
    "handle": "holiday-train-candle-sculptural-winter-decor-gift",
@@ -22890,28 +22910,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Kasara-size-wipes-scented.jpg?v=1788236076"
    ],
    "blurb": "Experience everyday elegance with Kasara Atelier’s signature rose-pink box, featuring 60 premium wet wipes infused with 10 distinct and luxurious scents. Each fragrance is thoughtfully represented in six individual sachets, offering a curated sensory journey in every box. Designed to cleanse, sanitize, and subtly perfume the hands, these wipes combine practicality with a refined touch. Their compact format makes them ideal for daily use, travel, or adding a hint of sophistication to any occasion. Key Features: 10 Fragrances, 60 Wipes : Enjoy a variety of scents carefully crafted for balance and freshness. Elegant & Portable : Sleek, pocket-friendly sachets perfect for on-the-go refreshment. ",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "qust-al-hindi-powder-indian-costus-root",
-   "title": "Qust al Hindi Powder - Indian Costus Root",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "11.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076"
-   ],
-   "blurb": "Rayhana Qust al Hindi Powder, also known as Oud al Hindi or Indian Costus Root, is a natural herbal powder with a long history of traditional use. Finely ground from carefully selected roots, it carries a warm, earthy aroma and slightly bitter taste. This versatile powder can be incorporated into herbal blends, teas, or natural lifestyle preparations. With its distinctive flavor and aroma, Qust al Hindi remains a valued ingredient in many cultural traditions. Note: Authentic Rayhana product. Packaging and images may vary depending on production batches. Information provided is for general purposes only. مسحوق القسط الهندي من رايـحانة، ويُعرف أيضًا بالعود الهندي أو جذر الكستوس الهندي، هو عشب ",
    "points": [],
    "howto": null,
    "collections": [
@@ -46538,38 +46536,6 @@
     "Humidity: Enjoys medium to high humidity. Mist occasionally or place near a humidifier.",
     "Soil: Use a rich, well-draining potting mix with organic matter.",
     "Fluffy Ruffles Fern – Soft, ruffled fronds in dense, bushy foliage."
-   ],
-   "howto": null,
-   "collections": [
-    "garden-outdoor",
-    "frontpage",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "blue-oil-fern",
-   "title": "Blue Oil Fern",
-   "type": "Cactus",
-   "vendor": "Mygreenscape | Buy Plants Online",
-   "tags": [
-    "Mygreenscape | Buy Plants Online",
-    "Shopify Collective"
-   ],
-   "price": "30.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Blue_Oil_Fern_Frontview.jpg?v=1788162531",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Blue_Oil_Fern_Frontview.jpg?v=1788162531",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BlueOilFern_Closeup.jpg?v=1788162531",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BlueOilFern.jpg?v=1788162531"
-   ],
-   "blurb": "Level: Intermediate / Rare Iridescent Collector's Choice ☀️ Bright Indirect 💧 Keep Moist ✨ Shimmering Blue Fronds 🐾 Pet Safe The blue oil fern , scientifically known as Microsorum thailandicum , is a rare species that growers love for its striking color . Native to shade-covered forests, this tropical plant stands out from many ferns because of the metallic blue sheen on its thick, leathery leaves . If you want something unique in your home, this plant is an absolute standout. Why You Will Love It ✨ Shimmering Blue Leaves The glossy blue leaves catch the light and shimmer, especially when given bright indirect sun or grow lights. 🧗 Compact Growth It stays small, usually under 12 inches ta",
-   "points": [
-    "Light: Give it bright, indirect light. Direct sunlight can scorch the delicate shine on the fronds.",
-    "Soil: Use a well-draining potting mix rich in organic material.",
-    "Rabbit Foot Fern with fuzzy rhizomes and soft green fronds.",
-    "Bird's Nest Fern featuring wide, rippled fronds.",
-    "Staghorn Fern with bold, antler-shaped foliage."
    ],
    "howto": null,
    "collections": [

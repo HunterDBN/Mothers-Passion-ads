@@ -1,6 +1,6 @@
 {
-  "count": 193,
-  "col_i": 18,
+  "count": 196,
+  "col_i": 16,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -131,9 +131,12 @@
     "lilac-easter-bunny-dress-easter-dog-dress",
     "harmony-solid-wood-nightstand",
     "hairmes-bone-plush-toy-luxury-plush-dog-toy",
-    "pochette-de-soir"
+    "pochette-de-soir",
+    "easter-bunny-bandana-festive-luxury-dog-bandana",
+    "harmony-solid-wood-dresser-with-5-drawers",
+    "nathan-t-shirt"
   ],
-  "prod_n": 290,
+  "prod_n": 293,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -300,7 +303,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 9,
