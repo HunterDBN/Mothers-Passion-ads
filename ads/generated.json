@@ -2386,6 +2386,43 @@
       "ref": "elara-solid-wood-tv-stand",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0204-xmas-robe-col-roule",
+      "slot": "xmas",
+      "image": "gen/g0204-xmas-robe-col-roule-1.jpg",
+      "images": [
+        "gen/g0204-xmas-robe-col-roule-1.jpg",
+        "gen/g0204-xmas-robe-col-roule-2.jpg",
+        "gen/g0204-xmas-robe-col-roule-3.jpg",
+        "gen/g0204-xmas-robe-col-roule-4.jpg",
+        "gen/g0204-xmas-robe-col-roule-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe col roulé, now $9.99 CAD (was $50.00)\n\nWhat it does: Robe col roulé Vero Moda La Robe col roulé Vero Moda incarne l’élégance et le confort au quotidien. Cette pièce raffinée présente une coupe moderne et une longueur midi qui flattent toutes les silhouettes.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Une marque reconnue pour son style moderne et accessible.\n• La coupe midi flatte différentes morphologies et allonge la silhouette.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-col-roule",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-col-roule",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0205-xcar-home-furniture-bed-light",
+      "slot": "xmas-car",
+      "image": "gen/g0205-xcar-home-furniture-bed-light-1.jpg",
+      "images": [
+        "gen/g0205-xcar-home-furniture-bed-light-1.jpg",
+        "gen/g0205-xcar-home-furniture-bed-light-2.jpg",
+        "gen/g0205-xcar-home-furniture-bed-light-3.jpg",
+        "gen/g0205-xcar-home-furniture-bed-light-4.jpg",
+        "gen/g0205-xcar-home-furniture-bed-light-5.jpg",
+        "gen/g0205-xcar-home-furniture-bed-light-6.jpg"
+      ],
+      "caption": "🎄 Stocking Stuffers on Sale! Holiday sale on Home, Furniture & Bed:\n\n• Harmony Solid Wood Dresser with 5 Drawers: $849.99 CAD (was $1,307.68)\n• Serena Solid Wood Nightstand: $159.99 CAD (was $254.55)\n• Elara Solid Wood TV Stand: $609.99 CAD (was $1,207.68)\n• Bifrost Solid Wood Bed Frame: $619.99 CAD (was $1,184.29)\n\n🎁 Shop them all at amotherspassion.ca/collections/home-furniture-bed-light",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "home-furniture-bed-light",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

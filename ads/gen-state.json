@@ -1,6 +1,6 @@
 {
-  "count": 204,
-  "col_i": 9,
+  "count": 206,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -141,9 +141,10 @@
     "english-ivy-variegated",
     "robe-smockee-cest-elle",
     "easter-collar-festive-luxury-dog-collar",
-    "elara-solid-wood-tv-stand"
+    "elara-solid-wood-tv-stand",
+    "robe-col-roule"
   ],
-  "prod_n": 304,
+  "prod_n": 309,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -310,10 +311,10 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 10,
+  "xcar_i": 11,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -339,7 +340,11 @@
       "elara-solid-wood-bed-frame",
       "harmony-solid-wood-bed-frame",
       "legacy-solid-wood-dresser",
-      "harmony-solid-wood-nightstand"
+      "harmony-solid-wood-nightstand",
+      "harmony-solid-wood-dresser-with-5-drawers",
+      "serena-solid-wood-nightstand",
+      "elara-solid-wood-tv-stand",
+      "bifrost-solid-wood-bed-frame"
     ],
     "men-s-clothing": [
       "columbia-mens-silver-ridge-cargo-shorts",
