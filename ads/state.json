@@ -565,6 +565,20 @@
     },
     "2026-12-20 15:00": {
       "ad": "g0184-xcar-fur-baby-fits",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 17:00": {
+      "ad": "g0189-xmas-harmony-solid-wood-nightstand",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 19:00": {
+      "ad": "g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog-",
       "done": []
     }
   },
@@ -574,7 +588,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 45,
+    "xmas": 47,
     "xmas-car": 8,
     "xmas-single": 8
   }
