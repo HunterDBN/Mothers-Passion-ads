@@ -551,6 +551,20 @@
     },
     "2026-12-20 11:00": {
       "ad": "g0180-xone-harmony-solid-wood-bed-frame",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 13:00": {
+      "ad": "g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 15:00": {
+      "ad": "g0184-xcar-fur-baby-fits",
       "done": []
     }
   },
@@ -560,8 +574,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 44,
-    "xmas-car": 7,
+    "xmas": 45,
+    "xmas-car": 8,
     "xmas-single": 8
   }
 }
