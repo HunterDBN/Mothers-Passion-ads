@@ -2303,6 +2303,42 @@
       "ref": "home-outdoor",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0199-xmas-serena-solid-wood-nightstand",
+      "slot": "xmas",
+      "image": "gen/g0199-xmas-serena-solid-wood-nightstand-1.jpg",
+      "images": [
+        "gen/g0199-xmas-serena-solid-wood-nightstand-1.jpg",
+        "gen/g0199-xmas-serena-solid-wood-nightstand-2.jpg",
+        "gen/g0199-xmas-serena-solid-wood-nightstand-3.jpg",
+        "gen/g0199-xmas-serena-solid-wood-nightstand-4.jpg",
+        "gen/g0199-xmas-serena-solid-wood-nightstand-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Serena Solid Wood Nightstand, now $159.99 CAD (was $254.55)\n\nWhat it does: With a contemporary take on furniture, our nightstands are designed to realize the embrace between the sleek lines of the new and the comfort of the old. These easily fit into your unique decoration style and personal preferences.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• Easily fits into any personal styles, harmonizing with its surroundings and complementing existing pieces.\n• Made of sustainable solid George Oliver FSC certified wood, water and scratch resistant.\n• A calm, cozy space you'll love coming home to.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/serena-solid-wood-nightstand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "serena-solid-wood-nightstand",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0200-xmas-english-ivy-variegated",
+      "slot": "xmas",
+      "image": "gen/g0200-xmas-english-ivy-variegated-1.jpg",
+      "images": [
+        "gen/g0200-xmas-english-ivy-variegated-1.jpg",
+        "gen/g0200-xmas-english-ivy-variegated-2.jpg",
+        "gen/g0200-xmas-english-ivy-variegated-3.jpg",
+        "gen/g0200-xmas-english-ivy-variegated-4.jpg",
+        "gen/g0200-xmas-english-ivy-variegated-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: English Ivy Variegated, now $10.00 CAD (was $12.00)\n\nWhat it does: This classic trailing plant brings sophisticated, cascading greenery to hanging baskets, shelves, or a small trellis. Bright, Lively Foliage Creamy white or yellow variegation brightens shadier spots and adds texture.\n\nHow to use it:\n1. Check the details and size before ordering.\n2. Use it as described on the product page.\n3. Enjoy it, and tell a friend about the deal.\n\nWhy it's the perfect gift:\n• Humidity: Appreciates moderate to high humidity; misting or a pebble tray helps in dry indoor environments.\n• Soil: Use a good quality, well-draining potting mix.\n• Popular picks at a great price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/english-ivy-variegated",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "english-ivy-variegated",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
