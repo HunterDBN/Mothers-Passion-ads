@@ -1,14 +1,15 @@
 {
- "fetched": "2026-12-18T12:29:35.201Z",
+ "fetched": "2026-12-19T11:51:34.645Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 91,
+   "count": 92,
    "sample": [
     "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
     "natural-cellulose-scrub-sponges-2-pack-plastic-free-cleaning-made-easy",
     "natural-laundry-stain-remover-bar-plastic-free-powerful",
     "honey-almond-deep-hydration",
@@ -18,8 +19,7 @@
     "eucalyptus-peppermint-magnesium-bath-soak",
     "lavender-lemongrass-magnesium-bath-soak",
     "bergamot-chamomile-magnesium-bath-soak",
-    "books-bath-bomb",
-    "unicorn-poop-bath-dust"
+    "books-bath-bomb"
    ]
   },
   {
@@ -31,6 +31,7 @@
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
     "relaxing-tea-floral-herbal-comfort-blend",
     "sage-herbal-tea-cubes-150g",
     "rayhana-root-tea-spiced-herbal-citrus-blend",
@@ -38,7 +39,6 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
-    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
     "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics"
    ]
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 176,
+   "count": 174,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -143,9 +143,9 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
-    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "grapefruit-spearmint-magnesium-bath-soak",
-    "bergamot-chamomile-bubble-bath"
+    "bergamot-chamomile-bubble-bath",
+    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat"
    ]
   },
   {
@@ -326,9 +326,10 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 659,
+   "count": 660,
    "sample": [
     "vanilla-eclipse-bath-bomb",
+    "unicorn-farts-bubble-bath",
     "grapefruit-spearmint-magnesium-bath-soak",
     "birthday-cake-bath-bomb",
     "eucalyptus-peppermint-magnesium-bath-soak",
@@ -338,8 +339,7 @@
     "unicorn-poop-bath-dust",
     "bergamot-chamomile-bubble-bath",
     "orange-creamsicle-bubble-bath",
-    "salt-sage-bath-bomb",
-    "wall-mounted-scratchable-cat-hammock"
+    "salt-sage-bath-bomb"
    ]
   },
   {
@@ -792,32 +792,6 @@
    ]
   },
   {
-   "handle": "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
-   "title": "Wild Mallow Herbal Tea – Whole Purple Mallow Flowers by Rayhana Organics",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "3.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana3.jpg?v=1788443723",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana2.jpg?v=1788443722",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana4.jpg?v=1788443722"
-   ],
-   "blurb": "Vibrant purple wild mallow flowers, delicately handpicked and naturally dried to preserve their soft floral aroma and soothing character. This caffeine-free herbal tea brews into a beautiful violet infusion that’s gentle on the palate and calming to the senses. Ideal on its own or blended with other herbs for a peaceful cup. Ingredients: 100% Wild Mallow Flowers (Malva sylvestris) Preparation: Use 1–2 teaspoons per cup of hot water (not boiling). Steep for 5–7 minutes covered. Strain and enjoy. For best color and aroma, avoid boiling directly. Storage: Store in a dry, airtight container away from light and moisture. Tasting Profile: Attribute Description Aroma Light floral Flavor Mild, smoot",
-   "points": [],
-   "howto": "Use 1–2 teaspoons per cup of hot water (not boiling). Steep for 5–7 minutes covered. Strain and enjoy. For best color and aroma, avoid boiling directly.",
-   "collections": [
-    "candles-self-care",
-    "herbs"
-   ]
-  },
-  {
    "handle": "relaxing-tea-floral-herbal-comfort-blend",
    "title": "Relaxing Tea – Floral Herbal Comfort Blend",
    "type": "",
@@ -1158,6 +1132,30 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_da4c1364-bec2-4caa-970c-5148c902b6fc.jpg?v=1788443484"
    ],
    "blurb": "SOFTEN + HYDRATE + RELAX Foaming bath dust · Multi-use soak · Bubble + fizz Our famous Foaming Bath Dust... also known as Unicorn Poop Magical, chaotic, and questionably sourced (don’t ask... his name is Fredrick), this fizzy little situation turns your bath into a full-blown experience. Sprinkle it into warm water and watch it erupt into bubbles, foam, colour, and the sweetest candy-like scent. Add a little for a light, playful soak… or dump it in and fully commit to the chaos. *No unicorns were harmed… but they were definitely involved* Sweet. Fizzy. Slightly unhinged. Scent Profile A playful, candy-sweet blend bursting with juicy fruit and bubblegum nostalgia. Like your favourite childhoo",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "beauty-1",
+    "candles-self-care",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "unicorn-farts-bubble-bath",
+   "title": "Unicorn Farts Bubble Bath",
+   "type": "Bubble Bath",
+   "vendor": "OC Beauty Co.",
+   "tags": [
+    "OC Beauty Co.",
+    "Shopify Collective"
+   ],
+   "price": "15.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/49.png?v=1788443484",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/49.png?v=1788443484"
+   ],
+   "blurb": "SPARKLE + BUBBLE + MAGIC Bubble bath · Fluffy bubbles · Magical bath time Warning: may cause extreme levels of happiness! Our Unicorn Farts Bubble Bath turns your tub into a magical, bubbly wonderland filled with sweet scent and fluffy foam. Just pour it in and watch the bubbles grow — the more you splash, the bigger they get. Made with gentle ingredients like glycerin and chamomile, it helps keep skin feeling soft while the fun takes over. Sparkly vibes. Sweet bubbles. Pure magic. Scent Profile A candy-sweet blend that smells like your favourite treats and bubblegum dreams. Notes · Strawberry · Banana · Bubblegum Sweet. Playful. Magical. Why It’s So Fun • Big fluffy bubbles that keep growin",
    "points": [],
    "howto": null,
    "collections": [
@@ -22153,30 +22151,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/pomegranate-ground-rayhana.jpg?v=1788236104"
    ],
    "blurb": "Rayhana Ground Pomegranate is made from carefully dried pomegranate that has been coarsely ground to preserve its natural taste, aroma, and vibrant character. This traditional ingredient is prized for its tangy flavor and versatility in both culinary and wellness uses. In cooking, ground pomegranate adds depth and a pleasant tartness to stews, marinades, sauces, teas, and desserts. Beyond the kitchen, it is also valued in natural care rituals, where it can be blended with clays or oils for masks and herbal treatments. Uses Culinary: Enhance dishes with a fruity tang, from savory stews to refreshing drinks. Beauty Care: Can be mixed into natural masks, scrubs, or herbal blends. Ingredients: 1",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
-   "handle": "rayhana-sidr-powder",
-   "title": "Rayhana Sidr Powder",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "11.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-powder-rayhana.jpg?v=1788236103",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-powder-rayhana.jpg?v=1788236103",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/93AEB537-9092-4DEC-A7DA-4362905496D7.jpg?v=1788236104",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/AF56CE64-A0CD-4D09-A287-880518EEA85C.jpg?v=1788236104"
-   ],
-   "blurb": "Rayhana Sidr Powder, made from the leaves of Zizyphus jujuba , is a traditional natural hair care ingredient widely used in plant-based shampoos and masks. Known for its gentle cleansing action, Sidr helps wash the scalp and hair without stripping natural oils or fading hair color, making it especially suitable for color-treated hair. When mixed into a paste, it provides shine, softness, and volume while helping maintain vibrant hair. Its natural astringent properties support a balanced scalp environment and reduce the appearance of dandruff and irritation. How to Use Mix Sidr powder with warm water to form a smooth paste. add 5-7 drops of light oils like, coconut, almond, jojoba, or argan A",
    "points": [],
    "howto": null,
    "collections": [

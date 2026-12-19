@@ -2339,6 +2339,53 @@
       "ref": "english-ivy-variegated",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0201-xmas-robe-smockee-cest-elle",
+      "slot": "xmas",
+      "image": "gen/g0201-xmas-robe-smockee-cest-elle-1.jpg",
+      "images": [
+        "gen/g0201-xmas-robe-smockee-cest-elle-1.jpg",
+        "gen/g0201-xmas-robe-smockee-cest-elle-2.jpg",
+        "gen/g0201-xmas-robe-smockee-cest-elle-3.jpg",
+        "gen/g0201-xmas-robe-smockee-cest-elle-4.jpg",
+        "gen/g0201-xmas-robe-smockee-cest-elle-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe smockée C'est Elle, now $52.99 CAD (was $95.00)\n\nWhat it does: Elle s'adapte parfaitement à toutes les occasions et devient rapidement une pièce maîtresse essentielle dans toute garde-robe féminine.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Composition : 95% Polyester, 5% Elasthanne.\n• Marque : C'est Elle.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-smockee-cest-elle",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-smockee-cest-elle",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0202-xmas-easter-collar-festive-luxury-dog-collar",
+      "slot": "xmas",
+      "image": "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-1.jpg",
+      "images": [
+        "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-1.jpg",
+        "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-2.jpg",
+        "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-3.jpg",
+        "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-4.jpg",
+        "gen/g0202-xmas-easter-collar-festive-luxury-dog-collar-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Easter Collar Festive Luxury Dog Collar, now $23.00 CAD (was $30.00)\n\nWhat it does: Easter Collar The Easter Collar is a festive luxury dog collar designed to add a cheerful seasonal touch to your dog’s look.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/easter-collar-festive-luxury-dog-collar",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "easter-collar-festive-luxury-dog-collar",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0203-xone-elara-solid-wood-tv-stand",
+      "slot": "xmas-single",
+      "image": "gen/g0203-xone-elara-solid-wood-tv-stand.jpg",
+      "caption": "🎄 HOLIDAY SALE: Elara Solid Wood TV Stand\n\nFor a home that feels like a hug.\n\nNow $609.99 CAD (was $1,207.68)\n\n🎁 Shop now at amotherspassion.ca/products/elara-solid-wood-tv-stand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "elara-solid-wood-tv-stand",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
