@@ -565,6 +565,27 @@
     },
     "2026-12-19 21:00": {
       "ad": "g0183-xmas-golden-fortune-chinese-new-year-pet-shir",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 07:00": {
+      "ad": "g0185-xmas-legacy-solid-wood-dresser",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 09:00": {
+      "ad": "g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 11:00": {
+      "ad": "g0180-xone-harmony-solid-wood-bed-frame",
       "done": []
     }
   },
@@ -574,8 +595,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 42,
+    "xmas": 44,
     "xmas-car": 7,
-    "xmas-single": 7
+    "xmas-single": 8
   }
 }
