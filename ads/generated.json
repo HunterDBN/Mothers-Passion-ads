@@ -2524,6 +2524,24 @@
       "ref": "silver-natural-soap-pore-care-for-sensitive-oily-skin",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0212-xmas-savana-single-drawer-solid-wood-nightsta",
+      "slot": "xmas",
+      "image": "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-1.jpg",
+      "images": [
+        "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-1.jpg",
+        "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-2.jpg",
+        "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-3.jpg",
+        "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-4.jpg",
+        "gen/g0212-xmas-savana-single-drawer-solid-wood-nightsta-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Savana Single Drawer Solid Wood Nightstand, now $189.99 CAD (was $333.32)\n\nWhat it does: Redefine your bedroom sanctuary with the Acacia Savana Single Drawer Nightstand.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/savana-single-drawer-solid-wood-nightstand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "savana-single-drawer-solid-wood-nightstand",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
