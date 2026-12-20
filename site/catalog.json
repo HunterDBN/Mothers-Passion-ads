@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19T11:51:34.645Z",
+ "fetched": "2026-12-20T07:54:48.725Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 174,
+   "count": 175,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -7061,7 +7061,7 @@
     "DH International Trading Inc.",
     "Shopify Collective"
    ],
-   "price": "599.99",
+   "price": "499.00",
    "compare_at": "1048.38",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Linea-Walnut_2d7b81c4-d6f7-4d43-8b9a-b50b3fcf332c.png?v=1788285013",
    "images": [
@@ -22158,6 +22158,30 @@
    ]
   },
   {
+   "handle": "rayhana-sidr-powder",
+   "title": "Rayhana Sidr Powder",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "11.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-powder-rayhana.jpg?v=1788236103",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/sidr-powder-rayhana.jpg?v=1788236103",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/93AEB537-9092-4DEC-A7DA-4362905496D7.jpg?v=1788236104",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/AF56CE64-A0CD-4D09-A287-880518EEA85C.jpg?v=1788236104"
+   ],
+   "blurb": "Rayhana Sidr Powder, made from the leaves of Zizyphus jujuba , is a traditional natural hair care ingredient widely used in plant-based shampoos and masks. Known for its gentle cleansing action, Sidr helps wash the scalp and hair without stripping natural oils or fading hair color, making it especially suitable for color-treated hair. When mixed into a paste, it provides shine, softness, and volume while helping maintain vibrant hair. Its natural astringent properties support a balanced scalp environment and reduce the appearance of dandruff and irritation. How to Use Mix Sidr powder with warm water to form a smooth paste. add 5-7 drops of light oils like, coconut, almond, jojoba, or argan A",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
    "handle": "bioterra-organic-collagen-boosting-anti-aging-face-cream-50-ml-smooths-firms-skin",
    "title": "Bioterra Organic Collagen-Boosting Anti-Aging Face Cream – 50 ml | Smooths & Firms Skin",
    "type": "Skin Care",
@@ -22556,7 +22580,7 @@
     "Rayhana Organics",
     "Shopify Collective"
    ],
-   "price": "29.99",
+   "price": "24.99",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/blue-nile-rock-powder-rayhana.jpg?v=1788236082",
    "images": [

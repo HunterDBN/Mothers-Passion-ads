@@ -2459,6 +2459,42 @@
       "ref": "tea-tree-natural-soap-refreshing-clarifying-care",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0208-xmas-bifrost-solid-wood-bed-frame",
+      "slot": "xmas",
+      "image": "gen/g0208-xmas-bifrost-solid-wood-bed-frame-1.jpg",
+      "images": [
+        "gen/g0208-xmas-bifrost-solid-wood-bed-frame-1.jpg",
+        "gen/g0208-xmas-bifrost-solid-wood-bed-frame-2.jpg",
+        "gen/g0208-xmas-bifrost-solid-wood-bed-frame-3.jpg",
+        "gen/g0208-xmas-bifrost-solid-wood-bed-frame-4.jpg",
+        "gen/g0208-xmas-bifrost-solid-wood-bed-frame-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Bifrost Solid Wood Bed Frame, now $619.99 CAD (was $1,184.29)\n\nWhat it does: A striking expression of Mid-Century geometric design, the Bifrost Platform Bed brings bold character and natural warmth to your bedroom.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/bifrost-solid-wood-bed-frame",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "bifrost-solid-wood-bed-frame",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0209-xmas-robe-frou-frou",
+      "slot": "xmas",
+      "image": "gen/g0209-xmas-robe-frou-frou-1.jpg",
+      "images": [
+        "gen/g0209-xmas-robe-frou-frou-1.jpg",
+        "gen/g0209-xmas-robe-frou-frou-2.jpg",
+        "gen/g0209-xmas-robe-frou-frou-3.jpg",
+        "gen/g0209-xmas-robe-frou-frou-4.jpg",
+        "gen/g0209-xmas-robe-frou-frou-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe frou frou, now $9.99 CAD (was $25.00)\n\nWhat it does: Robe frou frou Olivia Rae – Élégance et confort La robe frou frou Olivia Rae est la pièce idéale pour une tenue légère, féminine et élégante. Confectionnée avec un tissu extensible, elle marie confort et modernité.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Lilas – Doux et romantique.\n• Turquoise – Frais et estival.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-frou-frou",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-frou-frou",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

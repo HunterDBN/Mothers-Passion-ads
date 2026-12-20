@@ -1,6 +1,6 @@
 {
-  "count": 208,
-  "col_i": 7,
+  "count": 210,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -144,9 +144,11 @@
     "elara-solid-wood-tv-stand",
     "robe-col-roule",
     "coco-chewnel-dress-luxury-tweed-dog-dress",
-    "tea-tree-natural-soap-refreshing-clarifying-care"
+    "tea-tree-natural-soap-refreshing-clarifying-care",
+    "bifrost-solid-wood-bed-frame",
+    "robe-frou-frou"
   ],
-  "prod_n": 311,
+  "prod_n": 313,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
