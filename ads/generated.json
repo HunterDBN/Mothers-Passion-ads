@@ -2495,6 +2495,35 @@
       "ref": "robe-frou-frou",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0210-xmas-summer-walking-shoes-for-dogs-lightweigh",
+      "slot": "xmas",
+      "image": "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-1.jpg",
+      "images": [
+        "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-1.jpg",
+        "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-2.jpg",
+        "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-3.jpg",
+        "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-4.jpg",
+        "gen/g0210-xmas-summer-walking-shoes-for-dogs-lightweigh-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Summer Walking Shoes for Dogs, now $45.00 CAD (was $55.00)\n\nWhat it does: Come in a pair of 2. Our Summer Walking Shoes are designed to protect your dog’s paws while keeping them cool and comfortable in warm weather.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/summer-walking-shoes-for-dogs-lightweight-breathable-dog-shoes",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "summer-walking-shoes-for-dogs-lightweight-breathable-dog-shoes",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0211-xone-silver-natural-soap-pore-care-for-sensit",
+      "slot": "xmas-single",
+      "image": "gen/g0211-xone-silver-natural-soap-pore-care-for-sensit.jpg",
+      "caption": "🎄 HOLIDAY SALE: Silver Natural Soap\n\nSteep, sip and slow down.\n\nNow $12.99 CAD (was $15.99)\n\n🎁 Shop now at amotherspassion.ca/products/silver-natural-soap-pore-care-for-sensitive-oily-skin",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "silver-natural-soap-pore-care-for-sensitive-oily-skin",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

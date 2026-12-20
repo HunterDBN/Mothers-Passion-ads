@@ -1,6 +1,6 @@
 {
-  "count": 210,
-  "col_i": 18,
+  "count": 212,
+  "col_i": 7,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -146,9 +146,11 @@
     "coco-chewnel-dress-luxury-tweed-dog-dress",
     "tea-tree-natural-soap-refreshing-clarifying-care",
     "bifrost-solid-wood-bed-frame",
-    "robe-frou-frou"
+    "robe-frou-frou",
+    "summer-walking-shoes-for-dogs-lightweight-breathable-dog-shoes",
+    "silver-natural-soap-pore-care-for-sensitive-oily-skin"
   ],
-  "prod_n": 313,
+  "prod_n": 315,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
