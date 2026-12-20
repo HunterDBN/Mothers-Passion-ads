@@ -1,41 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-12 07:30": {
-      "ad": "g0029-easter-egg-dress-festive-luxury-dog-dres",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-12 12:15": {
-      "ad": "g0054-car-jewelry-1",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-12 15:30": {
-      "ad": "g0060-info-17-tall-garden-bed-kit-9-in-1",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-12 17:30": {
-      "ad": "g0030-cat-home-outdoor",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-12 20:30": {
-      "ad": "g0055-car-kitchen-1",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-13 07:30": {
       "ad": "g0031-dracaena-reflexa-song-of-india-indoor-pl",
       "done": [
@@ -593,6 +558,20 @@
     },
     "2026-12-21 07:00": {
       "ad": "g0193-xmas-easter-bunny-bandana-festive-luxury-dog-",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-21 09:00": {
+      "ad": "g0194-xmas-harmony-solid-wood-dresser-with-5-drawer",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-21 11:00": {
+      "ad": "g0187-xone-robe-mini-fleurie",
       "done": []
     }
   },
@@ -602,8 +581,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 49,
+    "xmas": 50,
     "xmas-car": 8,
-    "xmas-single": 8
+    "xmas-single": 9
   }
 }
