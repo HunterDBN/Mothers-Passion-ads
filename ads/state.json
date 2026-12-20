@@ -579,6 +579,20 @@
     },
     "2026-12-20 19:00": {
       "ad": "g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog-",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-20 21:00": {
+      "ad": "g0192-xmas-pochette-de-soir",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-21 07:00": {
+      "ad": "g0193-xmas-easter-bunny-bandana-festive-luxury-dog-",
       "done": []
     }
   },
@@ -588,7 +602,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 47,
+    "xmas": 49,
     "xmas-car": 8,
     "xmas-single": 8
   }
