@@ -1,6 +1,6 @@
 {
-  "count": 213,
-  "col_i": 9,
+  "count": 215,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -149,9 +149,10 @@
     "robe-frou-frou",
     "summer-walking-shoes-for-dogs-lightweight-breathable-dog-shoes",
     "silver-natural-soap-pore-care-for-sensitive-oily-skin",
-    "savana-single-drawer-solid-wood-nightstand"
+    "savana-single-drawer-solid-wood-nightstand",
+    "robe-de-nuit-polaire"
   ],
-  "prod_n": 316,
+  "prod_n": 321,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -318,10 +319,10 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 11,
+  "xcar_i": 12,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -357,7 +358,11 @@
       "columbia-mens-silver-ridge-cargo-shorts",
       "quarter-zip-long-sleeve-sweater-style-ogkse004",
       "lifesaver-print-polo-style-ogksf018",
-      "petes-travel-tags-print-polo-style-ogksf014"
+      "petes-travel-tags-print-polo-style-ogksf014",
+      "coconut-caddy-petes-print-polo-style-ogksf022",
+      "fine-line-petes-print-polo-style-ogksf024",
+      "micro-abstract-polo-style-ogksf025",
+      "engineered-palm-springs-polo-style-ogksf020"
     ],
     "technology": [
       "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",

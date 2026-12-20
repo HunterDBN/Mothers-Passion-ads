@@ -2542,6 +2542,43 @@
       "ref": "savana-single-drawer-solid-wood-nightstand",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0213-xmas-robe-de-nuit-polaire",
+      "slot": "xmas",
+      "image": "gen/g0213-xmas-robe-de-nuit-polaire-1.jpg",
+      "images": [
+        "gen/g0213-xmas-robe-de-nuit-polaire-1.jpg",
+        "gen/g0213-xmas-robe-de-nuit-polaire-2.jpg",
+        "gen/g0213-xmas-robe-de-nuit-polaire-3.jpg",
+        "gen/g0213-xmas-robe-de-nuit-polaire-4.jpg",
+        "gen/g0213-xmas-robe-de-nuit-polaire-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe de nuit polaire, now $18.99 CAD (was $65.00)\n\nWhat it does: Robe de nuit polaire Aria Collection La robe de nuit polaire Aria Collection offre chaleur et confort. Elle est idéale pour les femmes actives et élégantes. Fabriquée avec 95% polyester et 5% spandex, elle épouse vos mouvements.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Confort supérieur : un mélange textile qui épouse vos mouvements.\n• Chaleur douce : un tissu polaire conçu pour l'automne et l'hiver.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-de-nuit-polaire",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-de-nuit-polaire",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0214-xcar-men-s-clothing",
+      "slot": "xmas-car",
+      "image": "gen/g0214-xcar-men-s-clothing-1.jpg",
+      "images": [
+        "gen/g0214-xcar-men-s-clothing-1.jpg",
+        "gen/g0214-xcar-men-s-clothing-2.jpg",
+        "gen/g0214-xcar-men-s-clothing-3.jpg",
+        "gen/g0214-xcar-men-s-clothing-4.jpg",
+        "gen/g0214-xcar-men-s-clothing-5.jpg",
+        "gen/g0214-xcar-men-s-clothing-6.jpg"
+      ],
+      "caption": "🎄 Merry & Bright Deals! Holiday sale on For Him:\n\n• Coconut Caddy \"Pete's\" Print Polo Style: $77.00 CAD (was $105.00)\n• Fine Line \"Pete's\" Print Polo Style#OGKSF024: $72.00 CAD (was $90.00)\n• Micro Abstract Polo Style#OGKSF025: $77.00 CAD (was $105.00)\n• Engineered Palm Springs Polo Style#OGKSF020: $72.00 CAD (was $90.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/men-s-clothing",
+      "tags": "#MensStyle #GiftsForHim #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "men-s-clothing",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
