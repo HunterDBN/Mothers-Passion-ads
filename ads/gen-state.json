@@ -1,6 +1,6 @@
 {
-  "count": 206,
-  "col_i": 18,
+  "count": 208,
+  "col_i": 7,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -142,9 +142,11 @@
     "robe-smockee-cest-elle",
     "easter-collar-festive-luxury-dog-collar",
     "elara-solid-wood-tv-stand",
-    "robe-col-roule"
+    "robe-col-roule",
+    "coco-chewnel-dress-luxury-tweed-dog-dress",
+    "tea-tree-natural-soap-refreshing-clarifying-care"
   ],
-  "prod_n": 309,
+  "prod_n": 311,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [

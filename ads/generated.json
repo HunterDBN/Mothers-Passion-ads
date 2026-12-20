@@ -2423,6 +2423,42 @@
       "ref": "home-furniture-bed-light",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres",
+      "slot": "xmas",
+      "image": "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-1.jpg",
+      "images": [
+        "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-1.jpg",
+        "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-2.jpg",
+        "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-3.jpg",
+        "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-4.jpg",
+        "gen/g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Coco Chewnel Dress, now $48.00 CAD (was $60.00)\n\nWhat it does: This version features a white and black tweed fabric , creating a timeless, polished look that feels elegant and fashion-forward.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/coco-chewnel-dress-luxury-tweed-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "coco-chewnel-dress-luxury-tweed-dog-dress",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0207-xmas-tea-tree-natural-soap-refreshing-clarify",
+      "slot": "xmas",
+      "image": "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-1.jpg",
+      "images": [
+        "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-1.jpg",
+        "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-2.jpg",
+        "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-3.jpg",
+        "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-4.jpg",
+        "gen/g0207-xmas-tea-tree-natural-soap-refreshing-clarify-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Tea Tree Natural Soap, now $12.99 CAD (was $15.99)\n\nWhat it does: Handmade with the cold process method, this natural soap combines tea tree oil with nourishing plant oils to provide refreshing daily cleansing.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/tea-tree-natural-soap-refreshing-clarifying-care",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "tea-tree-natural-soap-refreshing-clarifying-care",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
