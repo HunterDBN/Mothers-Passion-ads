@@ -579,6 +579,20 @@
     },
     "2026-12-21 13:00": {
       "ad": "g0196-xmas-robe-ajustee-a-encolure-asymetrique",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-21 15:00": {
+      "ad": "g0190-xcar-herbs",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-21 17:00": {
+      "ad": "g0197-xmas-saint-patrick-s-day-dog-shirt-festive-ho",
       "done": []
     }
   },
@@ -588,8 +602,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 51,
-    "xmas-car": 8,
+    "xmas": 52,
+    "xmas-car": 9,
     "xmas-single": 9
   }
 }
