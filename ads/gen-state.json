@@ -1,6 +1,6 @@
 {
-  "count": 220,
-  "col_i": 1,
+  "count": 221,
+  "col_i": 4,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -155,9 +155,10 @@
     "baby-kids-natural-soap-gentle-olive-oil-care",
     "sierra-deluxe-solid-wood-bed-frame",
     "chemise-de-nuit-col-v",
-    "advanced-nutrition-programme-supersize-skin-collagen-support"
+    "advanced-nutrition-programme-supersize-skin-collagen-support",
+    "it-s-your-lucky-day-dress-saint-patrick-s-day-dog-dress"
   ],
-  "prod_n": 326,
+  "prod_n": 327,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -324,7 +325,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 12,

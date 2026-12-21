@@ -2662,6 +2662,24 @@
       "ref": "advanced-nutrition-programme-supersize-skin-collagen-support",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0220-xmas-it-s-your-lucky-day-dress-saint-patrick-",
+      "slot": "xmas",
+      "image": "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--1.jpg",
+      "images": [
+        "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--1.jpg",
+        "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--2.jpg",
+        "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--3.jpg",
+        "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--4.jpg",
+        "gen/g0220-xmas-it-s-your-lucky-day-dress-saint-patrick--5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: It’s Your Lucky Day Dress, now $38.00 CAD (was $55.00)\n\nWhat it does: This version features a white base with green clover detailing , creating a clean, eye-catching look that photographs exceptionally well.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/it-s-your-lucky-day-dress-saint-patrick-s-day-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "it-s-your-lucky-day-dress-saint-patrick-s-day-dog-dress",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
