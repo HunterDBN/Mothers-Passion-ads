@@ -1,41 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-13 07:30": {
-      "ad": "g0031-dracaena-reflexa-song-of-india-indoor-pl",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 12:15": {
-      "ad": "g0061-car-men-s-clothing",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 15:30": {
-      "ad": "g0062-tip-dogs-cats",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 17:30": {
-      "ad": "g0032-monstera-adansonii-indoor-plant-for-home",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 20:30": {
-      "ad": "g0063-car-new-age-beauty-technology",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-14 07:30": {
       "ad": "g0033-sultan-herbal-tea-cubes",
       "done": [
@@ -107,62 +72,6 @@
     "2026-12-16 20:30": {
       "ad": "g0108-exp-pothos-n-joy",
       "done": []
-    },
-    "2026-12-13 07:00": {
-      "ad": "g0127-xmas-jane-iredale-colorluxe-high-impact-lip-g",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 09:00": {
-      "ad": "g0128-xmas-saint-patrick-s-day-collar-festive-luxur",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 11:00": {
-      "ad": "g0142-xone-maple-camo-sleeveless",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 13:00": {
-      "ad": "g0129-xmas-extra-virgin-olive-oil-15000ml",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 15:00": {
-      "ad": "g0139-xcar-herbs",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 17:00": {
-      "ad": "g0130-xmas-maple-camo-large",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 19:00": {
-      "ad": "g0131-xmas-pro-300",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-13 21:00": {
-      "ad": "g0132-xmas-oh-canada-large",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
     },
     "2026-12-14 07:00": {
       "ad": "g0133-xmas-dead-center-short-sleeve",
@@ -628,6 +537,13 @@
     },
     "2026-12-22 11:00": {
       "ad": "g0195-xone-nathan-t-shirt",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-22 13:00": {
+      "ad": "g0204-xmas-robe-col-roule",
       "done": []
     }
   },
@@ -637,7 +553,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 56,
+    "xmas": 57,
     "xmas-car": 9,
     "xmas-single": 10
   }
