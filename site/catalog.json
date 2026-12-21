@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T05:15:32.843Z",
+ "fetched": "2026-12-21T19:40:13.065Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 208,
+   "count": 209,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "vanilla-eclipse-bath-bomb",
@@ -39,8 +39,8 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
-    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat",
-    "sage-crown-herbal-tea-whole-flower-heads-by-rayhana-organics"
+    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
+    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat"
    ]
   },
   {
@@ -143,9 +143,9 @@
     "echinacea-herbal-tea-coneflower",
     "jasmine-flower-herbal-tea-rayhana-organics-whole-dried-blossoms",
     "hibiscus-tea-flowers-whole-dried-herbal-tea-by-rayhana",
+    "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
     "grapefruit-spearmint-magnesium-bath-soak",
-    "bergamot-chamomile-bubble-bath",
-    "noba-mist-catnip-spray-100-natural-entertainment-and-relaxation-for-your-cat"
+    "bergamot-chamomile-bubble-bath"
    ]
   },
   {
@@ -326,7 +326,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 660,
+   "count": 661,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -786,6 +786,32 @@
    "blurb": "Rayhana’s Hibiscus Tea Flowers are made from hand-selected whole blossoms, dried gently to preserve their vibrant color and bold tart flavor. Naturally caffeine-free, this herbal infusion is perfect served hot or iced, offering a refreshing, tangy taste with a beautiful ruby-red hue. Ingredients: Whole Dried Hibiscus Flowers Preparation: Steep 1 tablespoon of hibiscus in hot water (95°C) for 5–7 minutes. Enjoy hot or let cool and serve over ice. Storage: Keep in a cool, dry place away from sunlight and moisture. Tasting Profile: Attribute Notes Aroma Floral, slightly fruity Flavor Bold, tangy, cranberry-like Appearance Deep red petals, whole flower pieces Aftertaste Clean, tart finish Caffei",
    "points": [],
    "howto": "Steep 1 tablespoon of hibiscus in hot water (95°C) for 5–7 minutes. Enjoy hot or let cool and serve over ice.",
+   "collections": [
+    "candles-self-care",
+    "herbs"
+   ]
+  },
+  {
+   "handle": "wild-mallow-herbal-tea-whole-purple-mallow-flowers-by-rayhana-organics",
+   "title": "Wild Mallow Herbal Tea – Whole Purple Mallow Flowers by Rayhana Organics",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "3.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana.jpg?v=1788443722",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana3.jpg?v=1788443723",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana2.jpg?v=1788443722",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/wild-mallow-rayhana4.jpg?v=1788443722"
+   ],
+   "blurb": "Vibrant purple wild mallow flowers, delicately handpicked and naturally dried to preserve their soft floral aroma and soothing character. This caffeine-free herbal tea brews into a beautiful violet infusion that’s gentle on the palate and calming to the senses. Ideal on its own or blended with other herbs for a peaceful cup. Ingredients: 100% Wild Mallow Flowers (Malva sylvestris) Preparation: Use 1–2 teaspoons per cup of hot water (not boiling). Steep for 5–7 minutes covered. Strain and enjoy. For best color and aroma, avoid boiling directly. Storage: Store in a dry, airtight container away from light and moisture. Tasting Profile: Attribute Description Aroma Light floral Flavor Mild, smoot",
+   "points": [],
+   "howto": "Use 1–2 teaspoons per cup of hot water (not boiling). Steep for 5–7 minutes covered. Strain and enjoy. For best color and aroma, avoid boiling directly.",
    "collections": [
     "candles-self-care",
     "herbs"
@@ -22505,29 +22531,6 @@
    ]
   },
   {
-   "handle": "blue-butterfly-pea-flower-tea",
-   "title": "Blue Butterfly Pea Flower Tea",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "9.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/blue-butterfly-pea-flower-tea.jpg?v=1788236084",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/blue-butterfly-pea-flower-tea.jpg?v=1788236084",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/blue-butterfly-pea-flower-tea2.jpg?v=1788236084"
-   ],
-   "blurb": "Premium Blue Butterfly Tea (Clitoria Ternatea) is a mesmerizing gift from nature, crafted from delicately dried tropical blossoms. Known for its vivid sapphire-blue hue and smooth, earthy flavor, it offers both visual beauty and a soothing tea experience. When infused, the petals release a deep blue color that magically transforms to violet with a touch of lemon. Naturally caffeine-free and 100% pure, it’s perfect for hot or iced tea, creative lattes, cocktails, or desserts. Ingredients 100% Dried Clitoria ternatea Flowers Preparation Add 1 teaspoon (1–2 g) of Blue Butterfly Tea to 200 ml of hot water (about 90°C). Steep for 5–7 minutes . Add lemon for a natural color change from blue to pur",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
    "handle": "hawaii-pineapple-olive-oil-hand-body-cream-50-ml-tropical-hydration-sunny-freshness",
    "title": "Hawaii Pineapple Olive Oil Hand & Body Cream – 50 ml | Tropical Hydration & Sunny Freshness",
    "type": "",
@@ -22558,7 +22561,7 @@
     "Rayhana Organics",
     "Shopify Collective"
    ],
-   "price": "24.99",
+   "price": "29.99",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/blue-nile-rock-powder-rayhana.jpg?v=1788236082",
    "images": [
@@ -45761,6 +45764,37 @@
    ],
    "blurb": "A refined fabric flush mount featuring premium Dutch textiles and a gold-lined interior that creates a warm, inviting glow. The BILBAO flush mount combines clean proportions, premium fabric, and a gold-lined interior to create lighting that feels warm and inviting from the moment it is switched on. The oversized drum shade is wrapped in high-quality fabric sourced from Amsterdam. Unlike glass or metal ceiling lights, the fabric introduces texture and softness, helping the fixture feel more connected to the furnishings and materials in the room. Inside the shade, a gold reflector warms the light before it enters the space. The effect is subtle but noticeable. Walls feel warmer, shadows feel s",
    "points": [],
+   "howto": null,
+   "collections": [
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "slate-mid-century-modern-wide-dome-pendant-light-for-kitchen-island-dining-table",
+   "title": "SLATE Mid-Century Modern Wide Dome Pendant Light for Kitchen Island & Dining Table",
+   "type": "Pendant Light Fixtures",
+   "vendor": "LumoCrafts",
+   "tags": [
+    "LumoCrafts",
+    "Shopify Collective"
+   ],
+   "price": "399.97",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SlateImageApr23_2026_02_33_10PM.png?v=1788162907",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SlateImageApr23_2026_02_33_10PM.png?v=1788162907",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10911_SLATE_BRICK_A.jpg?v=1788162907",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10637_SLATE_BLACK_B1.jpg?v=1788162908",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/10637_SLATE_BLACK_A.jpg?v=1788162908"
+   ],
+   "blurb": "A wide, sculptural pendant designed to define the space. The SLATE pendant features a low-profile dome shape that spreads light evenly and creates a strong visual presence. Its wide form makes it ideal for kitchen islands and dining tables where you want both function and a clean, modern statement. A central glass globe softens the light, reducing glare but still providing enough brightness for everyday use. Paired with the flat metal shade, it creates a balanced mix of focused downward light and a gentle ambient glow. With its simple geometry and bold proportions, SLATE fits naturally into mid-century, modern, and Scandinavian interiors without feeling heavy or oversized. Why people choose ",
+   "points": [
+    "Wide dome design provides even light coverage across surfaces",
+    "Ideal for kitchen islands and dining tables",
+    "Soft, diffused light from glass globe reduces harsh glare",
+    "Clean mid-century form with a strong visual presence",
+    "Works as a single pendant or in pairs over larger areas"
+   ],
    "howto": null,
    "collections": [
     "trending-deals-1"
