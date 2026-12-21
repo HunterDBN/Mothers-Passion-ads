@@ -2615,6 +2615,53 @@
       "ref": "baby-kids-natural-soap-gentle-olive-oil-care",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0217-xmas-sierra-deluxe-solid-wood-bed-frame",
+      "slot": "xmas",
+      "image": "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-1.jpg",
+      "images": [
+        "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-1.jpg",
+        "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-2.jpg",
+        "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-3.jpg",
+        "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-4.jpg",
+        "gen/g0217-xmas-sierra-deluxe-solid-wood-bed-frame-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Sierra Deluxe Solid Wood Bed Frame, now $419.90 CAD (was $982.84)\n\nWhat it does: A timeless expression of comfort and craftsmanship, this solid wood bed frame brings warmth, balance, and quiet luxury to your bedroom.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/sierra-deluxe-solid-wood-bed-frame",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "sierra-deluxe-solid-wood-bed-frame",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0218-xmas-chemise-de-nuit-col-v",
+      "slot": "xmas",
+      "image": "gen/g0218-xmas-chemise-de-nuit-col-v-1.jpg",
+      "images": [
+        "gen/g0218-xmas-chemise-de-nuit-col-v-1.jpg",
+        "gen/g0218-xmas-chemise-de-nuit-col-v-2.jpg",
+        "gen/g0218-xmas-chemise-de-nuit-col-v-3.jpg",
+        "gen/g0218-xmas-chemise-de-nuit-col-v-4.jpg",
+        "gen/g0218-xmas-chemise-de-nuit-col-v-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Chemise de nuit col V, now $12.99 CAD (was $45.00)\n\nWhat it does: Chemise de nuit Secret Treasures – Douceur et Élégance Découvrez la chemise de nuit col V Sweat Treasures, l'essentiel de votre garde-robe de détente. Confectionnée au Vietnam, elle allie élégance décontractée et confort absolu.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Marque : Secret Treasures.\n• Matière : 100 % coton – léger et respirant.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/chemise-de-nuit-col-v",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "chemise-de-nuit-col-v",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0219-xone-advanced-nutrition-programme-supersize-s",
+      "slot": "xmas-single",
+      "image": "gen/g0219-xone-advanced-nutrition-programme-supersize-s.jpg",
+      "caption": "🎄 HOLIDAY SALE: Advanced Nutrition Programme Supersize Skin\n\nA little everyday glow, just for you.\n\nNow $101.15 CAD (was $119.00)\n\n🎁 Shop now at amotherspassion.ca/products/advanced-nutrition-programme-supersize-skin-collagen-support",
+      "tags": "#CleanBeauty #SelfCareRoutine #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "advanced-nutrition-programme-supersize-skin-collagen-support",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
