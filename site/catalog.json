@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T07:54:48.725Z",
+ "fetched": "2026-12-21T05:15:32.843Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 175,
+   "count": 174,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -22348,28 +22348,6 @@
    ]
   },
   {
-   "handle": "premium-iranian-saffron",
-   "title": "Premium Iranian Saffron",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "10.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/saffron-rayhana-canada.jpg?v=1788236087",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/saffron-rayhana-canada.jpg?v=1788236087"
-   ],
-   "blurb": "Sourced from the fertile saffron fields of Kerman Province, this premium Iranian saffron delivers exceptional aroma, vivid red threads, and intense coloring power. Ideal for elevating rice, tea, desserts, and gourmet recipes with authentic Persian flavor.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
    "handle": "lemon-balm-leaves-melissa",
    "title": "Lemon Balm Leaves ( Melissa )",
    "type": "",
@@ -25097,7 +25075,7 @@
     "Kootenay Woman",
     "Shopify Collective"
    ],
-   "price": "42.00",
+   "price": "24.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/usnea-barbarata-usage-guide-8780998.jpg?v=1788235750",
    "images": [
