@@ -544,6 +544,34 @@
     },
     "2026-12-22 13:00": {
       "ad": "g0204-xmas-robe-col-roule",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-22 15:00": {
+      "ad": "g0198-xcar-home-outdoor",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-22 17:00": {
+      "ad": "g0206-xmas-coco-chewnel-dress-luxury-tweed-dog-dres",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-22 19:00": {
+      "ad": "g0207-xmas-tea-tree-natural-soap-refreshing-clarify",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-22 21:00": {
+      "ad": "g0208-xmas-bifrost-solid-wood-bed-frame",
       "done": []
     }
   },
@@ -553,8 +581,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 57,
-    "xmas-car": 9,
+    "xmas": 60,
+    "xmas-car": 10,
     "xmas-single": 10
   }
 }
