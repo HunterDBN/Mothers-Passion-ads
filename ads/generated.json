@@ -2753,6 +2753,53 @@
       "ref": "technology",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml",
+      "slot": "xmas",
+      "image": "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-1.jpg",
+      "images": [
+        "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-1.jpg",
+        "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-2.jpg",
+        "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-3.jpg",
+        "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-4.jpg",
+        "gen/g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Bioterra Organic Vitamin C Serum, now $34.29 CAD (was $48.99)\n\nWhat it does: Bioterra Organic Vitamin C Serum is a potent antioxidant-rich formula designed to brighten and refresh your complexion.\n\nHow to use it:\n1. Apply three drops as a thin layer across the entire face, avoiding the eye contour.\n2. Follow with your preferred moisturizing cream.\n3. For best results, use daily and pair with sunscreen during daytime.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/bioterra-organic-vitamin-c-serum-30-ml",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "bioterra-organic-vitamin-c-serum-30-ml",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0226-xmas-savana-2-drawer-solid-wood-nightstand",
+      "slot": "xmas",
+      "image": "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-1.jpg",
+      "images": [
+        "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-1.jpg",
+        "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-2.jpg",
+        "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-3.jpg",
+        "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-4.jpg",
+        "gen/g0226-xmas-savana-2-drawer-solid-wood-nightstand-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Savana 2 Drawer Solid Wood Nightstand, now $214.99 CAD (was $349.64)\n\nWhat it does: Elevate your bedside aesthetic with the Savana 2-Drawer Nightstand by Acacia. Expertly handcrafted from 100% solid Hevea wood, this piece brings the warm, organic textures of nature directly into your sanctuary.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/savana-2-drawer-solid-wood-nightstand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "savana-2-drawer-solid-wood-nightstand",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0227-xone-roger-t-shirt",
+      "slot": "xmas-single",
+      "image": "gen/g0227-xone-roger-t-shirt.jpg",
+      "caption": "🎄 HOLIDAY SALE: Roger T-Shirt\n\nOne of our most-loved finds right now.\n\nNow $28.00 CAD (was $40.00)\n\n🎁 Shop now at amotherspassion.ca/products/roger-t-shirt",
+      "tags": "#TrendingNow #Deals #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "roger-t-shirt",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

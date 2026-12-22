@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T19:40:13.065Z",
+ "fetched": "2026-12-22T15:49:14.129Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 174,
+   "count": 176,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -216,12 +216,11 @@
    "title": "Kitchen",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/kitchen-logo_49612f7a-550e-4b0c-9ffc-da341c9e1955.png?v=1788232751",
    "description": "",
-   "count": 9,
+   "count": 8,
    "sample": [
     "classic-medium-wood-reversible-cutting-board",
     "classic-large-wood-reversible-cutting-board",
     "mizu-cutting-board",
-    "hatsukokoro-shirasagi-migaki-deba-165-mm",
     "hatsukokoro-hikari-sld-gyuto-210-mm",
     "hatsukokoro-hikari-petty-130-mm-gyuto-195-mm",
     "hatsukokoro-hikari-sld-petty-130mm",
@@ -21800,6 +21799,35 @@
    ]
   },
   {
+   "handle": "figs-stuffed-with-walnuts-dipped-in-olive-oil",
+   "title": "Figs Stuffed With Walnuts Dipped in Olive Oil",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "22.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Figswithwallnut.png?v=1788236114",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Figswithwallnut.png?v=1788236114",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Figs_jar.png?v=1788236114"
+   ],
+   "blurb": "A luxurious, all-natural treat crafted with plump, sun-dried figs hand-stuffed with crunchy premium walnuts and a sprinkle of nutrient-rich black seeds, then delicately dipped in extra-virgin olive oil. This traditional Middle Eastern delicacy blends sweetness, crunch, and earthy richness into one irresistible bite. Benefits: Nutrient-Dense Super Snack: Combines fiber-rich figs, heart-healthy walnuts, immune-boosting black seeds, and antioxidant-packed olive oil. Heart & Immune Support: Walnuts and olive oil promote heart health, while black seeds have been valued for centuries for their immune-supporting properties. Natural Energy: A wholesome source of natural sugars, healthy fats, and pro",
+   "points": [
+    "Natural Energy: A wholesome source of natural sugars, healthy fats, and protein for lasting energy.",
+    "Premium Experience: Brings together four powerful superfoods in one elegant treat.",
+    "As a midday energy-boosting snack .",
+    "With coffee, tea, or cheese boards for a gourmet touch.",
+    "As a special dessert or appetizer at gatherings."
+   ],
+   "howto": "As a midday energy-boosting snack . With coffee, tea, or cheese boards for a gourmet touch. As a special dessert or appetizer at gatherings. A unique and thoughtful gift for holidays or special occasions.",
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
    "handle": "regro-propolis-extract-100-pure",
    "title": "Regro Propolis Extract %100 Pure",
    "type": "",
@@ -24228,6 +24256,30 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-vrac-eglantier-pimbina-floem-689922.jpg?v=1788235834"
    ],
    "blurb": "Un profil équilibré, minéral et acidulé qui rappelle la fraîcheur sauvage de la canneberge des champs. Évadez-vous le temps d'une marche en sentier, au cœur des sous-bois et des herbes hautes. Idéal pour faire le plein de vitamine C et d'antioxydants naturels, cet assemblage agit comme un baume de détente sur l'organisme. Rechargez vos énergies en douceur et retrouvez un état de bien-être absolu.",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador",
+   "title": "Tisane en sachets - Pomme, reine des prés & feuilles du Labrador",
+   "type": "Tisane",
+   "vendor": "Floèm",
+   "tags": [
+    "Floem",
+    "Shopify Collective"
+   ],
+   "price": "13.95",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-967288.jpg?v=1788235833",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-967288.jpg?v=1788235833",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-250626.jpg?v=1788235834",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/tisane-en-sachets-pomme-reine-des-pres-feuilles-du-labrador-floem-520907.jpg?v=1788235834"
+   ],
+   "blurb": "Un mélange vibrant et fruité où la douceur de la pomme croise les notes chaleureuses du gingembre et de la cardamome. Évadez-vous le temps d'une tasse au cœur d'un verger québécois paré de ses couleurs d'automne. Délicieuse de jour comme de nuit, cette infusion sans caféine enveloppe le corps d'une douce chaleur tout en apaisant naturellement les tensions. Accordez-vous cette pause enveloppante pour ralentir le rythme et savourer pleinement l'instant.",
    "points": [],
    "howto": null,
    "collections": [
@@ -45578,36 +45630,6 @@
    ],
    "blurb": "MINIMALIST DESIGN: The Mizu Board’s design draws inspiration from the calm flow of water, blending smooth curves and subtle simplicity for a refined modern look. Thoughtfully crafted for compact spaces and a minimalist lifestyle, the Mizu Board brings elegance to every urban homes, apartments, and minimalist kitchens. SOFT NATURAL FEEL: The rounded edge gives the board a softer more natural feel like a smooth river rock. It is easy to pick up and handle in the kitchen. The Mizu Board brings effortless elegance to everyday cooking with its rounded edges, lightweight form, and ultra-smooth finish. BALANCE BETWEEN PERFORMANCE & EASE OF MAINTENANCE: Edge grain wood cutting boards require less up",
    "points": [],
-   "howto": null,
-   "collections": [
-    "kitchen-1"
-   ]
-  },
-  {
-   "handle": "hatsukokoro-shirasagi-migaki-deba-165-mm",
-   "title": "Hatsukokoro Shirasagi Migaki Deba 165 mm",
-   "type": "Deba",
-   "vendor": "SHARP Knife Shop",
-   "tags": [
-    "SHARP Knife Shop",
-    "Shopify Collective"
-   ],
-   "price": "283.45",
-   "compare_at": "314.95",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HasukokoroShirasagiDeba165mm.jpg?v=1788162962",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HasukokoroShirasagiDeba165mm.jpg?v=1788162962",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HasukokoroShirasagiDeba165mminhand.jpg?v=1788162963",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HasukokoroShirasagiDeba165mmblade.jpg?v=1788162963",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/HasukokoroShirasagiDeba165mmhandle.jpg?v=1788162963"
-   ],
-   "blurb": "Blade Length 165 mm Total Length 310 mm Steel White #2 (Iron Clad) Handle Wenge Ferrule Buffalo Horn Rockwell 62 Height Spine to heel 52 mm Width at Spine 7 mm Weight 256 grams Bevel Single (Right Handed) Hatsukokoro Shirasagi The Shirasagi line comes to us from Tosa city, Kochi Prefecture, Japan – made by a group of undisclosed craftsmen, and sharpened by Myojin-san, who trained at Konosuke (based in Sakai city, Osaka Prefecture, Japan). At the price these Migaki finish knives are a must have workhorse for any kit, the white #2 steel will take an amazing edge and is incredibly easy to sharpen and polish to your liking. The dark octagonal wood handle looks great with the rustic style of the ",
-   "points": [
-    "Simply wipe the knife with a damp cloth immediately after use.",
-    "Wash with regular dish soap and warm water using a none abrasive sponge or cloth.",
-    "Never put your knife in the dishwasher! The extreme heat will ruin the wooden handle.",
-    "Avoid Bones, Frozen foods, nuts and hard candies or anything other than fruits, vegetables and proteins."
-   ],
    "howto": null,
    "collections": [
     "kitchen-1"
