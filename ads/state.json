@@ -572,6 +572,27 @@
     },
     "2026-12-22 21:00": {
       "ad": "g0208-xmas-bifrost-solid-wood-bed-frame",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 07:00": {
+      "ad": "g0209-xmas-robe-frou-frou",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 09:00": {
+      "ad": "g0210-xmas-summer-walking-shoes-for-dogs-lightweigh",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 11:00": {
+      "ad": "g0203-xone-elara-solid-wood-tv-stand",
       "done": []
     }
   },
@@ -581,8 +602,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 60,
+    "xmas": 62,
     "xmas-car": 10,
-    "xmas-single": 10
+    "xmas-single": 11
   }
 }
