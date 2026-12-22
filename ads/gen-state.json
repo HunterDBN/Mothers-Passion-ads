@@ -1,5 +1,5 @@
 {
-  "count": 221,
+  "count": 225,
   "col_i": 4,
   "cat_i": 13,
   "used": [
@@ -156,9 +156,12 @@
     "sierra-deluxe-solid-wood-bed-frame",
     "chemise-de-nuit-col-v",
     "advanced-nutrition-programme-supersize-skin-collagen-support",
-    "it-s-your-lucky-day-dress-saint-patrick-s-day-dog-dress"
+    "it-s-your-lucky-day-dress-saint-patrick-s-day-dog-dress",
+    "linea-solid-wood-dresser",
+    "robe-de-nuit-coton",
+    "lucky-bloom-chinese-new-year-dog-shirt-red-gold-cheongsam-inspired-top"
   ],
-  "prod_n": 327,
+  "prod_n": 334,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -325,10 +328,10 @@
     ]
   },
   "info_n": 10,
-  "tier": "low",
+  "tier": "high",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 12,
+  "xcar_i": 13,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -374,7 +377,11 @@
       "blisspod-portable-personal-full-body-60-min-rapid-steam-sauna-pentagonal-grey-powerful-1600-watts-3-6l-stronger-steamer-90x90x190cm",
       "blisspod-vienna-corner-spacious-far-infrared-sauna-canadian-hemlock-ultra-low-emf-12-heaters-4-5-persons",
       "blisspod-prague-canadian-red-cedar-outdoor-steam-barell-sauna-full-glass-back-70-87h-x-70-87w-x-70-87d-4-6-person",
-      "embers-sauna-blanket"
+      "embers-sauna-blanket",
+      "pro-300",
+      "kivo-elite-red-light-therapy-flashlight",
+      "kivo-pro-red-blue-light-therapy-flashlight",
+      "kivo-vital-mini"
     ],
     "trending-deals-1": [
       "elara-solid-wood-bed-frame",
