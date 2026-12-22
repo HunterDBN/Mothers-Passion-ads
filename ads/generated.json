@@ -2800,6 +2800,24 @@
       "ref": "roger-t-shirt",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0228-xmas-robe-multicolore",
+      "slot": "xmas",
+      "image": "gen/g0228-xmas-robe-multicolore-1.jpg",
+      "images": [
+        "gen/g0228-xmas-robe-multicolore-1.jpg",
+        "gen/g0228-xmas-robe-multicolore-2.jpg",
+        "gen/g0228-xmas-robe-multicolore-3.jpg",
+        "gen/g0228-xmas-robe-multicolore-4.jpg",
+        "gen/g0228-xmas-robe-multicolore-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe multicolore, now $42.99 CAD (was $98.00)\n\nWhat it does: Cette robe vous accompagne avec élégance tout au long de la saison, offrant une silhouette féminine grâce à sa coupe évasée au bas.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Comfortable style for real mom life.\n• Easy pieces that mix and match.\n• Feel put-together in seconds.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-multicolore",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-multicolore",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

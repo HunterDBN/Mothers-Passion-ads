@@ -1,6 +1,6 @@
 {
-  "count": 228,
-  "col_i": 16,
+  "count": 229,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -162,9 +162,10 @@
     "lucky-bloom-chinese-new-year-dog-shirt-red-gold-cheongsam-inspired-top",
     "bioterra-organic-vitamin-c-serum-30-ml",
     "savana-2-drawer-solid-wood-nightstand",
-    "roger-t-shirt"
+    "roger-t-shirt",
+    "robe-multicolore"
   ],
-  "prod_n": 337,
+  "prod_n": 338,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -331,7 +332,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "low",
+  "tier": "high",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 13,
