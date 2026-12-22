@@ -512,6 +512,27 @@
     },
     "2026-12-23 13:00": {
       "ad": "g0212-xmas-savana-single-drawer-solid-wood-nightsta",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 15:00": {
+      "ad": "g0205-xcar-home-furniture-bed-light",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 17:00": {
+      "ad": "g0213-xmas-robe-de-nuit-polaire",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 19:00": {
+      "ad": "g0215-xmas-valentine-hearts-dog-tee-cute-love-print",
       "done": []
     }
   },
@@ -521,8 +542,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 63,
-    "xmas-car": 10,
+    "xmas": 65,
+    "xmas-car": 11,
     "xmas-single": 11
   }
 }
