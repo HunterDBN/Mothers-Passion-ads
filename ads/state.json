@@ -1,38 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-14 07:30": {
-      "ad": "g0033-sultan-herbal-tea-cubes",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 12:15": {
-      "ad": "g0077-exp-men-s-fleece-lined-hooded-cardigan-sweat",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 15:30": {
-      "ad": "g0092-car-fur-baby-fits",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 17:30": {
-      "ad": "g0097-digital-product-2",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 20:30": {
-      "ad": "g0102-exp-robe-a-bretelles",
-      "done": []
-    },
     "2026-12-15 07:30": {
       "ad": "g0103-exp-alpha-protocol-trouser-war-black",
       "done": []
@@ -72,62 +40,6 @@
     "2026-12-16 20:30": {
       "ad": "g0108-exp-pothos-n-joy",
       "done": []
-    },
-    "2026-12-14 07:00": {
-      "ad": "g0133-xmas-dead-center-short-sleeve",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 09:00": {
-      "ad": "g0134-xmas-easter-bunny-shirt-festive-luxury-dog-sh",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 11:00": {
-      "ad": "g0143-xone-easter-bunny-set-festive-luxury-pet-acce",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 13:00": {
-      "ad": "g0135-xmas-the-herbalist-s-box",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 15:00": {
-      "ad": "g0140-xcar-home-outdoor",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 17:00": {
-      "ad": "g0136-xmas-royal",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 19:00": {
-      "ad": "g0137-xmas-blisspod-prague-canadian-red-cedar-outdo",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-14 21:00": {
-      "ad": "g0138-xmas-autumn",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
     },
     "2026-12-15 07:00": {
       "ad": "g0145-xmas-birdie-time",
@@ -593,6 +505,13 @@
     },
     "2026-12-23 11:00": {
       "ad": "g0203-xone-elara-solid-wood-tv-stand",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 13:00": {
+      "ad": "g0212-xmas-savana-single-drawer-solid-wood-nightsta",
       "done": []
     }
   },
@@ -602,7 +521,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 62,
+    "xmas": 63,
     "xmas-car": 10,
     "xmas-single": 11
   }
