@@ -499,6 +499,27 @@
     },
     "2026-12-24 15:00": {
       "ad": "g0214-xcar-men-s-clothing",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 17:00": {
+      "ad": "g0221-xmas-linea-solid-wood-dresser",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 19:00": {
+      "ad": "g0222-xmas-robe-de-nuit-coton",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 21:00": {
+      "ad": "g0223-xmas-lucky-bloom-chinese-new-year-dog-shirt-r",
       "done": []
     }
   },
@@ -508,7 +529,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 69,
+    "xmas": 72,
     "xmas-car": 12,
     "xmas-single": 12
   }
