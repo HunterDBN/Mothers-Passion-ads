@@ -1,6 +1,6 @@
 {
-  "count": 235,
-  "col_i": 7,
+  "count": 236,
+  "col_i": 9,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -168,9 +168,10 @@
     "frida-solid-wood-bed-frame",
     "robe-tee-shirt-long",
     "lucky-bloom-chinese-new-year-dog-dress-red-gold-pom-trim-cheongsam-style",
-    "white-coated-mushroom-chocolate-dragees"
+    "white-coated-mushroom-chocolate-dragees",
+    "harmony-solid-wood-dresser-with-6-drawers"
   ],
-  "prod_n": 347,
+  "prod_n": 348,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -337,7 +338,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "low",
+  "tier": "high",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 14,

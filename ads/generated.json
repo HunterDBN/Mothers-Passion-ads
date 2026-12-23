@@ -2927,6 +2927,17 @@
       "ref": "white-coated-mushroom-chocolate-dragees",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0235-xone-harmony-solid-wood-dresser-with-6-drawer",
+      "slot": "xmas-single",
+      "image": "gen/g0235-xone-harmony-solid-wood-dresser-with-6-drawer.jpg",
+      "caption": "🎄 HOLIDAY SALE: Harmony Solid Wood Dresser with 6 Drawers\n\nFor a home that feels like a hug.\n\nNow $899.99 CAD (was $1,384.60)\n\n🎁 Shop now at amotherspassion.ca/products/harmony-solid-wood-dresser-with-6-drawers",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "harmony-solid-wood-dresser-with-6-drawers",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

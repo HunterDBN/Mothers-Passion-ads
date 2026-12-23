@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T15:49:14.129Z",
+ "fetched": "2026-12-23T17:11:36.169Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -195,7 +195,7 @@
    "title": "Jewelry",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/jewelry-logo_8c6e3fee-4070-47ce-9462-aca5d0bbc20f.png?v=1788232635",
    "description": "",
-   "count": 224,
+   "count": 223,
    "sample": [
     "bark-elegance-jewelry-set",
     "seashell-radiance-jewelry-set",
@@ -25403,31 +25403,6 @@
    ]
   },
   {
-   "handle": "la-lydia-beige-nacre",
-   "title": "La Lydia - Beige nacré",
-   "type": "Barrettes",
-   "vendor": "HoraceJewelry",
-   "tags": [
-    "HoraceJewelry",
-    "Shopify Collective"
-   ],
-   "price": "20.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7264.jpg?v=1788235568",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7264.jpg?v=1788235568",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7565.png?v=1788235570",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7265_ffb0b08e-919c-4e5c-b7b9-f81b44856d63.jpg?v=1788235568",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/IMG_7439.jpg?v=1788235568"
-   ],
-   "blurb": "Pince à cheveux arrondie avec découpe au centre dans les teintes de beige, crème et nacré. Idéale pour tous les types de cheveux. Matériaux Acétate Dimensions 10cm x 4.5cm Ces pinces sont faites à partir d'acétate et les motifs peuvent être légèrement différents les uns des autres ainsi que de la photo ce qui les rend uniques! Horace Jewelry",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "jewelry-1"
-   ]
-  },
-  {
    "handle": "la-ciato-argent",
    "title": "La Ciato - Argent",
    "type": "Bagues",
@@ -42358,7 +42333,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": "86.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CE54930F-613F-4BC9-AA24-8E15059BAD45.jpg?v=1788165648",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/CE54930F-613F-4BC9-AA24-8E15059BAD45.jpg?v=1788165648",
@@ -42565,7 +42540,7 @@
     "Shopify Collective"
    ],
    "price": "30.00",
-   "compare_at": "56.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/A2DB8A45-CD33-4354-BCEA-2892B3E1FB1D.jpg?v=1788165644",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/A2DB8A45-CD33-4354-BCEA-2892B3E1FB1D.jpg?v=1788165644",
