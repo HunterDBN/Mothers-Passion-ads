@@ -1,6 +1,6 @@
 {
-  "count": 229,
-  "col_i": 18,
+  "count": 232,
+  "col_i": 9,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -163,9 +163,11 @@
     "bioterra-organic-vitamin-c-serum-30-ml",
     "savana-2-drawer-solid-wood-nightstand",
     "roger-t-shirt",
-    "robe-multicolore"
+    "robe-multicolore",
+    "easter-egg-doggy-dress-festive-luxury-dog-dress",
+    "frida-solid-wood-bed-frame"
   ],
-  "prod_n": 338,
+  "prod_n": 344,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -335,7 +337,7 @@
   "tier": "high",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 13,
+  "xcar_i": 14,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -391,7 +393,11 @@
       "elara-solid-wood-bed-frame",
       "harmony-solid-wood-bed-frame",
       "legacy-solid-wood-dresser",
-      "harmony-solid-wood-nightstand"
+      "harmony-solid-wood-nightstand",
+      "harmony-solid-wood-dresser-with-5-drawers",
+      "serena-solid-wood-nightstand",
+      "elara-solid-wood-tv-stand",
+      "bifrost-solid-wood-bed-frame"
     ],
     "fashion": [
       "dead-center-short-sleeve",
