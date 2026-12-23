@@ -1,26 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-15 07:30": {
-      "ad": "g0103-exp-alpha-protocol-trouser-war-black",
-      "done": []
-    },
-    "2026-12-15 12:15": {
-      "ad": "g0104-exp-lavender-lemongrass-magnesium-bath-soak",
-      "done": []
-    },
-    "2026-12-15 15:30": {
-      "ad": "g0117-car-home-furniture-bed-light",
-      "done": []
-    },
-    "2026-12-15 17:30": {
-      "ad": "g0122-hut-hideout-2-level-deluxe-cat-tree",
-      "done": []
-    },
-    "2026-12-15 20:30": {
-      "ad": "g0105-exp-ribbed-ball-candle-trendy-handmade-decor",
-      "done": []
-    },
     "2026-12-16 07:30": {
       "ad": "g0106-exp-noba-scoop-premium-cat-litter-scoop",
       "done": []
@@ -40,62 +20,6 @@
     "2026-12-16 20:30": {
       "ad": "g0108-exp-pothos-n-joy",
       "done": []
-    },
-    "2026-12-15 07:00": {
-      "ad": "g0145-xmas-birdie-time",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 09:00": {
-      "ad": "g0146-xmas-kivo-elite-red-light-therapy-flashlight",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 11:00": {
-      "ad": "g0144-xone-argivit-classic-vitamins-and-minerals-30",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 13:00": {
-      "ad": "g0147-xmas-blank",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 15:00": {
-      "ad": "g0141-xcar-home-furniture-bed-light",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 17:00": {
-      "ad": "g0148-xmas-baby-blue-short-sleeve",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 19:00": {
-      "ad": "g0149-xmas-shake-your-bunny-easter-dress-festive-lu",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-15 21:00": {
-      "ad": "g0150-xmas-ensemble-de-tisane-ensemble-complet-pack",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
     },
     "2026-12-16 07:00": {
       "ad": "g0151-xmas-paint-splatter",
@@ -554,6 +478,13 @@
     },
     "2026-12-24 09:00": {
       "ad": "g0218-xmas-chemise-de-nuit-col-v",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 11:00": {
+      "ad": "g0211-xone-silver-natural-soap-pore-care-for-sensit",
       "done": []
     }
   },
@@ -565,6 +496,6 @@
     "explain": 9,
     "xmas": 68,
     "xmas-car": 11,
-    "xmas-single": 11
+    "xmas-single": 12
   }
 }
