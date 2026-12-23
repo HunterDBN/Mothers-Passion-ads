@@ -485,6 +485,20 @@
     },
     "2026-12-24 11:00": {
       "ad": "g0211-xone-silver-natural-soap-pore-care-for-sensit",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 13:00": {
+      "ad": "g0220-xmas-it-s-your-lucky-day-dress-saint-patrick-",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 15:00": {
+      "ad": "g0214-xcar-men-s-clothing",
       "done": []
     }
   },
@@ -494,8 +508,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 68,
-    "xmas-car": 11,
+    "xmas": 69,
+    "xmas-car": 12,
     "xmas-single": 12
   }
 }
