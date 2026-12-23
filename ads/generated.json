@@ -2938,6 +2938,43 @@
       "ref": "harmony-solid-wood-dresser-with-6-drawers",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0236-xmas-sac-de-soiree-brillant-avec-poignee",
+      "slot": "xmas",
+      "image": "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-1.jpg",
+      "images": [
+        "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-1.jpg",
+        "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-2.jpg",
+        "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-3.jpg",
+        "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-4.jpg",
+        "gen/g0236-xmas-sac-de-soiree-brillant-avec-poignee-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Sac de soirée brillant avec poignée, now $31.99 CAD (was $125.00)\n\nWhat it does: Ce sac a été spécialement conçu pour illuminer toutes vos soirées, en apportant une touche sophistiquée à vos tenues glamour.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Comfortable style for real mom life.\n• Easy pieces that mix and match.\n• Feel put-together in seconds.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/sac-de-soiree-brillant-avec-poignee",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "sac-de-soiree-brillant-avec-poignee",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0237-xcar-fashion",
+      "slot": "xmas-car",
+      "image": "gen/g0237-xcar-fashion-1.jpg",
+      "images": [
+        "gen/g0237-xcar-fashion-1.jpg",
+        "gen/g0237-xcar-fashion-2.jpg",
+        "gen/g0237-xcar-fashion-3.jpg",
+        "gen/g0237-xcar-fashion-4.jpg",
+        "gen/g0237-xcar-fashion-5.jpg",
+        "gen/g0237-xcar-fashion-6.jpg"
+      ],
+      "caption": "🎄 Holiday Gifts She'll Love! Holiday sale on Women's Fashion:\n\n• Pink Short Sleeve: $59.99 CAD (was $69.99)\n• Lucky Clover Sleeveless: $49.99 CAD (was $69.99)\n• Royal Blue Short Sleeve: $59.99 CAD (was $69.99)\n• Breakfast Ball: $29.99 CAD (was $34.99)\n\n🎁 Shop them all at amotherspassion.ca/collections/fashion",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "fashion",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
