@@ -533,6 +533,27 @@
     },
     "2026-12-23 19:00": {
       "ad": "g0215-xmas-valentine-hearts-dog-tee-cute-love-print",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-23 21:00": {
+      "ad": "g0216-xmas-baby-kids-natural-soap-gentle-olive-oil-",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 07:00": {
+      "ad": "g0217-xmas-sierra-deluxe-solid-wood-bed-frame",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-24 09:00": {
+      "ad": "g0218-xmas-chemise-de-nuit-col-v",
       "done": []
     }
   },
@@ -542,7 +563,7 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 65,
+    "xmas": 68,
     "xmas-car": 11,
     "xmas-single": 11
   }
