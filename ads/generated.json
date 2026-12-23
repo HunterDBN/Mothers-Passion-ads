@@ -2873,6 +2873,60 @@
       "ref": "trending-deals-1",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0232-xmas-robe-tee-shirt-long",
+      "slot": "xmas",
+      "image": "gen/g0232-xmas-robe-tee-shirt-long-1.jpg",
+      "images": [
+        "gen/g0232-xmas-robe-tee-shirt-long-1.jpg",
+        "gen/g0232-xmas-robe-tee-shirt-long-2.jpg",
+        "gen/g0232-xmas-robe-tee-shirt-long-3.jpg",
+        "gen/g0232-xmas-robe-tee-shirt-long-4.jpg",
+        "gen/g0232-xmas-robe-tee-shirt-long-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe tee shirt long, now $9.99 CAD (was $25.00)\n\nWhat it does: Avec sa coupe droite fluide, cette robe est un article incontournable. Dotée d'un col en V flatteur et d'une fente latérale de 30 cm, elle allie style et liberté de mouvement.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Comfortable style for real mom life.\n• Easy pieces that mix and match.\n• Feel put-together in seconds.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-tee-shirt-long",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-tee-shirt-long",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r",
+      "slot": "xmas",
+      "image": "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-1.jpg",
+      "images": [
+        "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-1.jpg",
+        "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-2.jpg",
+        "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-3.jpg",
+        "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-4.jpg",
+        "gen/g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Lucky Bloom Chinese New Year Dog Dress, now $88.00 CAD (was $100.00)\n\nWhat it does: This version features a rich red and gold palette with pom-trim detailing , creating an elegant and celebratory look perfect for Lunar New Year festivities.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/lucky-bloom-chinese-new-year-dog-dress-red-gold-pom-trim-cheongsam-style",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "lucky-bloom-chinese-new-year-dog-dress-red-gold-pom-trim-cheongsam-style",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0234-xmas-white-coated-mushroom-chocolate-dragees",
+      "slot": "xmas",
+      "image": "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-1.jpg",
+      "images": [
+        "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-1.jpg",
+        "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-2.jpg",
+        "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-3.jpg",
+        "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-4.jpg",
+        "gen/g0234-xmas-white-coated-mushroom-chocolate-dragees-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: White-Coated Mushroom Chocolate Dragees, now $3.00 CAD (was $9.00)\n\nWhat it does: These elegant mushroom-shaped dragees feature a crisp biscuit stem and a smooth chocolate cap finished with a glossy white candy coating.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/white-coated-mushroom-chocolate-dragees",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "white-coated-mushroom-chocolate-dragees",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

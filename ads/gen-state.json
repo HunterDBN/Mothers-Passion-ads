@@ -1,6 +1,6 @@
 {
-  "count": 232,
-  "col_i": 9,
+  "count": 235,
+  "col_i": 7,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -165,9 +165,12 @@
     "roger-t-shirt",
     "robe-multicolore",
     "easter-egg-doggy-dress-festive-luxury-dog-dress",
-    "frida-solid-wood-bed-frame"
+    "frida-solid-wood-bed-frame",
+    "robe-tee-shirt-long",
+    "lucky-bloom-chinese-new-year-dog-dress-red-gold-pom-trim-cheongsam-style",
+    "white-coated-mushroom-chocolate-dragees"
   ],
-  "prod_n": 344,
+  "prod_n": 347,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -334,7 +337,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 14,
