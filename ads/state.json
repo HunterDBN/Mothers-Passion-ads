@@ -465,6 +465,27 @@
     },
     "2026-12-25 11:00": {
       "ad": "g0219-xone-advanced-nutrition-programme-supersize-s",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 13:00": {
+      "ad": "g0228-xmas-robe-multicolore",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 15:00": {
+      "ad": "g0224-xcar-technology",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 17:00": {
+      "ad": "g0229-xmas-easter-egg-doggy-dress-festive-luxury-do",
       "done": []
     }
   },
@@ -474,8 +495,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 74,
-    "xmas-car": 12,
+    "xmas": 76,
+    "xmas-car": 13,
     "xmas-single": 13
   }
 }
