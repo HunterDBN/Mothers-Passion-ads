@@ -520,6 +520,27 @@
     },
     "2026-12-24 21:00": {
       "ad": "g0223-xmas-lucky-bloom-chinese-new-year-dog-shirt-r",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 07:00": {
+      "ad": "g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 09:00": {
+      "ad": "g0226-xmas-savana-2-drawer-solid-wood-nightstand",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 11:00": {
+      "ad": "g0219-xone-advanced-nutrition-programme-supersize-s",
       "done": []
     }
   },
@@ -529,8 +550,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 72,
+    "xmas": 74,
     "xmas-car": 12,
-    "xmas-single": 12
+    "xmas-single": 13
   }
 }
