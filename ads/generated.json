@@ -2975,6 +2975,60 @@
       "ref": "fashion",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0238-xmas-paris-dress-luxury-dog-dress",
+      "slot": "xmas",
+      "image": "gen/g0238-xmas-paris-dress-luxury-dog-dress-1.jpg",
+      "images": [
+        "gen/g0238-xmas-paris-dress-luxury-dog-dress-1.jpg",
+        "gen/g0238-xmas-paris-dress-luxury-dog-dress-2.jpg",
+        "gen/g0238-xmas-paris-dress-luxury-dog-dress-3.jpg",
+        "gen/g0238-xmas-paris-dress-luxury-dog-dress-4.jpg",
+        "gen/g0238-xmas-paris-dress-luxury-dog-dress-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Paris Dress Luxury Dog Dress, now $48.00 CAD (was $55.00)\n\nWhat it does: Paris Dress The Paris Dress is a luxury dog dress inspired by timeless elegance and refined style. This version features a soft pink fabric , creating a chic, romantic look that feels polished and effortlessly sophisticated.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/paris-dress-luxury-dog-dress",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "paris-dress-luxury-dog-dress",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0239-xmas-rayhana-premium-frankincense-gum-luban-d",
+      "slot": "xmas",
+      "image": "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-1.jpg",
+      "images": [
+        "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-1.jpg",
+        "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-2.jpg",
+        "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-3.jpg",
+        "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-4.jpg",
+        "gen/g0239-xmas-rayhana-premium-frankincense-gum-luban-d-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Rayhana Premium Frankincense Gum, now $10.99 CAD (was $11.99)\n\nWhat it does: Rayhana Premium Frankincense Gum, known as Lubān Dhikr , is the first-grade natural resin collected from Boswellia sacra trees in Yemen.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/rayhana-premium-frankincense-gum-luban-dhikr-لبان-الذكر",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "rayhana-premium-frankincense-gum-luban-dhikr-لبان-الذكر",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0240-xmas-treehouse-kid-bunk-bed",
+      "slot": "xmas",
+      "image": "gen/g0240-xmas-treehouse-kid-bunk-bed-1.jpg",
+      "images": [
+        "gen/g0240-xmas-treehouse-kid-bunk-bed-1.jpg",
+        "gen/g0240-xmas-treehouse-kid-bunk-bed-2.jpg",
+        "gen/g0240-xmas-treehouse-kid-bunk-bed-3.jpg",
+        "gen/g0240-xmas-treehouse-kid-bunk-bed-4.jpg",
+        "gen/g0240-xmas-treehouse-kid-bunk-bed-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Treehouse Kid Bunk Bed, now $1,499.99 CAD (was $2,142.84)\n\nWhat it does: A playful escape brought to life, the Arozu Treehouse Bunk Bed turns any bedroom into a world of imagination and comfort.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• Twin-over-full bunk bed frame.\n• Trundle bed with smooth-glide wheels.\n• A calm, cozy space you'll love coming home to.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/treehouse-kid-bunk-bed",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "treehouse-kid-bunk-bed",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
