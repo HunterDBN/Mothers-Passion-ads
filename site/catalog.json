@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T17:11:36.169Z",
+ "fetched": "2026-12-24T13:41:20.822Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -174,7 +174,7 @@
    "title": "Home Furniture & Bed",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trendy-gadgets-logo_030d8e8a-e0dd-4014-90ff-8c61bdf98013.png?v=1788233206",
    "description": "",
-   "count": 120,
+   "count": 121,
    "sample": [
     "wall-mounted-scratchable-cat-hammock",
     "teepee-hideout-deluxe-2-level-cat-tree",
@@ -325,7 +325,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 661,
+   "count": 662,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -367,7 +367,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 309,
+   "count": 307,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -1025,26 +1025,6 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05984FF1-1A9D-4810-9F0D-6B92CF873CDE.jpg?v=1788443486"
    ],
    "blurb": "CLEANSE + HYDRATE + PROTECT Bubble bath · Gentle cleanse · Skin-softening formula A gentle bubble bath designed to cleanse while helping maintain skin hydration. Formulated with cucumber extract and glycerin, this skin-softening formula creates rich, long-lasting bubbles while leaving skin feeling clean, smooth, and comfortable. Chamomile helps soothe and support a calm, balanced skin feel, making it suitable for both kids and adults. Cool. Clean. Reviving. Scent Profile A crisp, refreshing blend of cool peppermint and fresh eucalyptus that leaves the bath feeling clean and invigorating. Fragrance Family · Fresh + Minty Notes · Eucalyptus · Peppermint Cool. Crisp. Refreshing. Key Ingredients",
-   "points": [],
-   "howto": null,
-   "collections": []
-  },
-  {
-   "handle": "eucalyptus-peppermint-magnesium-bath-bomb",
-   "title": "Eucalyptus + Peppermint Magnesium Bath Bomb",
-   "type": "Bath Bomb",
-   "vendor": "OC Beauty Co.",
-   "tags": [
-    "OC Beauty Co.",
-    "Shopify Collective"
-   ],
-   "price": "8.25",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_37903fee-32c9-40b1-963f-3527c5238816.jpg?v=1788443484",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_37903fee-32c9-40b1-963f-3527c5238816.jpg?v=1788443484"
-   ],
-   "blurb": "DROP IN + RELAX Therapeutic bath bomb · Essential oils + Epsom salt A refreshing bath bomb designed to help you reset, recharge, and release daily tension. Infused with Epsom salt, Dead Sea salt, and essential oils, this fizzy soak helps create a revitalizing, spa-like experience while supporting tired muscles and leaving skin feeling soft, smooth, and hydrated. It dissolves beautifully in warm water for a clean, comfortable finish. Cool. Clean. Reviving. Key Ingredients - Sunflower Seed Oil · Helps soften and hydrate the skin with a lightweight feel - Dead Sea Salt · Helps refresh the body and elevate your soaking ritual - Epsom Salt · Adds a soothing element to your bath for a relaxing exp",
    "points": [],
    "howto": null,
    "collections": []
@@ -6877,6 +6857,32 @@
    "points": [
     "Smooth Glide Drawers – Metal drawer glides ensure silent, effortless use every day."
    ],
+   "howto": null,
+   "collections": [
+    "home-furniture-bed-light",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "callisto-solid-wood-bed-frame",
+   "title": "Callisto Solid Wood Bed Frame",
+   "type": "Bed Frame",
+   "vendor": "DH International Trading Inc.",
+   "tags": [
+    "DH International Trading Inc.",
+    "Shopify Collective"
+   ],
+   "price": "549.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Calisto_Walnut.jpg?v=1788285022",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Calisto_Walnut.jpg?v=1788285022",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MAIN_KING_e1e165e0-112b-4a02-9753-d401c00e4a7b.jpg?v=1788285022",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/POSTER-Black-_2_615b09cc-25c4-4544-b524-f92d246cbf69.jpg?v=1788285023",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Callisto_DIMENSION_a4d2926a-5a5a-4887-9f37-e26539168da7.jpg?v=1788285023"
+   ],
+   "blurb": "A harmonious expression of nature and craftsmanship, this Acacia bed frame brings warmth, texture, and quiet elegance into your bedroom. Its natural wood tones and refined silhouette create a calming, grounded atmosphere that complements any interior style. Designed to elevate your everyday living, it transforms your space into a serene retreat where simplicity meets timeless beauty. Features: Artistic headboard: The themed headboard elevates the beauty of your bedroom. The unique natural grain pattern and color of the wood can give your space a warm and inviting feel that can enhance your overall mood and sleep experience. Sleep better, live fuller: A natural wood bed frame helps regulate t",
+   "points": [],
    "howto": null,
    "collections": [
     "home-furniture-bed-light",
@@ -37868,37 +37874,6 @@
    ]
   },
   {
-   "handle": "robe-de-nuit-polaire",
-   "title": "Robe de nuit polaire",
-   "type": "Pyjamas",
-   "vendor": "C'est Elle",
-   "tags": [
-    "C'est Elle",
-    "Shopify Collective"
-   ],
-   "price": "18.99",
-   "compare_at": "65.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_de_nuit_polaire_vert_carreaux.jpg?v=1788166020",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_de_nuit_polaire_vert_carreaux.jpg?v=1788166020",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_de_nuit_polaire_noir.jpg?v=1788166020",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_de_nuit_polaire_rouge_carreaux.jpg?v=1788166020",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_de_nuit_polaire_noir_felurs.jpg?v=1788166021"
-   ],
-   "blurb": "Robe de nuit polaire Aria Collection La robe de nuit polaire Aria Collection offre chaleur et confort. Elle est idéale pour les femmes actives et élégantes. Fabriquée avec 95% polyester et 5% spandex, elle épouse vos mouvements. Sa sensation est douce pour vos soirées d'hiver relaxantes. Sa coupe mi-longue et ses manches longues sont parfaites pour les matinées fraîches. C'est l'alliée indispensable de vos moments de détente. Avec sa matière polaire légère, cette robe vous enveloppe dans un cocon. Elle équilibre chaleur et respirabilité pour un confort optimal. Les poches discrètes sur le côté sont très pratiques. Vous pouvez y glisser un baume à lèvres ou y chauffer vos mains durant l'hiver",
-   "points": [
-    "Confort supérieur : un mélange textile qui épouse vos mouvements.",
-    "Chaleur douce : un tissu polaire conçu pour l'automne et l'hiver.",
-    "Praticité : des poches discrètes pour vos essentiels.",
-    "Style élégant : une coupe midi et des manches longues raffinées.",
-    "Durabilité : un vêtement qui garde sa forme durablement."
-   ],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
    "handle": "chemise-de-nuit-col-v",
    "title": "Chemise de nuit col V",
    "type": "Pyjamas",
@@ -38903,35 +38878,6 @@
    ],
    "blurb": "Pantalon ample chic Julia Divina – Élégance moderne et confort absolu Le pantalon ample chic Julia Divina est une pièce essentielle. Il combine élégance, confort et modernité avec simplicité. C’est un vêtement indispensable dans la garde-robe féminine. Il s’adapte à toutes les occasions avec style. Ce pantalon présente un design noir avec imprimé blanc. Le contraste crée un look chic et intemporel. Il est accompagné d’une ceinture dans le même tissu. Cela permet une finition harmonieuse et élégante. Un pantalon ample femme chic et confortable Le pantalon ample Julia Divina offre une coupe fluide. Ses jambes larges assurent une grande liberté de mouvement. Il est conçu pour un confort optimal",
    "points": [],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "poncho-fourrure-synthetique",
-   "title": "Poncho fourrure synthétique",
-   "type": "Ponchos",
-   "vendor": "C'est Elle",
-   "tags": [
-    "C'est Elle",
-    "Shopify Collective"
-   ],
-   "price": "29.99",
-   "compare_at": "62.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Poncho_fourrure_synth_tique_noir.jpg?v=1788165979",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Poncho_fourrure_synth_tique_noir.jpg?v=1788165979",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Poncho_fourrure_synth_tique_noir_femme.jpg?v=1788165979"
-   ],
-   "blurb": "Poncho fourrure synthétique CoG New York : confort ultime pour l’hiver Découvrez l’élégance et le confort du Poncho fourrure synthétique CoG New York. Ce vêtement parsemé de brillant soigneusement pensé incarne à la fois la mode d’hiver et la praticité. Il enveloppe chaque femme dans une douceur apaisante. Chaque détail est travaillé pour offrir protection, chaleur et style lors des journées froides. Une coupe tendance, associée à des finitions raffinées, en fait un favori des amoureuses de mode exigeantes. La fabrication en tricot de coton pur offre une texture légère et douce au toucher. Tout au long de la journée, ce poncho s'enfile facilement et assure un confort durable. Autour du col e",
-   "points": [
-    "Matière principale : Tricot 100% polyester offrant une excellente douceur au toucher.",
-    "Fausse fourrure : 100% polyester, choisie pour son aspect qualitatif, luxueux et naturel.",
-    "Couleur : Noir profond parsemé de brillant, se combine aisément à vos habits d’hiver.",
-    "Design : Finitions élégantes avec fausse fourrure tout autour du col et des extrémités.",
-    "Fabrication : Conçu en Chine pour offrir un rapport qualité/prix optimal."
-   ],
    "howto": null,
    "collections": [
     "fashion"
@@ -46783,7 +46729,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "18.00",
+   "price": "45.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BirdOfParadise_Small_8bea2b3a-723a-416e-9511-1a149b307a85.jpg?v=1788162525",
    "images": [

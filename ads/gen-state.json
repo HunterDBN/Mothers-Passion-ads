@@ -1,6 +1,6 @@
 {
-  "count": 241,
-  "col_i": 9,
+  "count": 244,
+  "col_i": 7,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -150,7 +150,6 @@
     "summer-walking-shoes-for-dogs-lightweight-breathable-dog-shoes",
     "silver-natural-soap-pore-care-for-sensitive-oily-skin",
     "savana-single-drawer-solid-wood-nightstand",
-    "robe-de-nuit-polaire",
     "valentine-hearts-dog-tee-cute-love-print-pet-shirt",
     "baby-kids-natural-soap-gentle-olive-oil-care",
     "sierra-deluxe-solid-wood-bed-frame",
@@ -173,9 +172,12 @@
     "sac-de-soiree-brillant-avec-poignee",
     "paris-dress-luxury-dog-dress",
     "rayhana-premium-frankincense-gum-luban-dhikr-لبان-الذكر",
-    "treehouse-kid-bunk-bed"
+    "treehouse-kid-bunk-bed",
+    "robe-colore",
+    "coco-dress-bow-set-designer-dog-dress-matching-bow",
+    "aloe-vera-natural-soap-moisturizing-soothing-care"
   ],
-  "prod_n": 356,
+  "prod_n": 359,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -342,7 +344,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 10,
   "xcar_i": 15,

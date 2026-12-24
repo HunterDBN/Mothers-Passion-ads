@@ -3029,6 +3029,53 @@
       "ref": "treehouse-kid-bunk-bed",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0241-xmas-robe-colore",
+      "slot": "xmas",
+      "image": "gen/g0241-xmas-robe-colore-1.jpg",
+      "images": [
+        "gen/g0241-xmas-robe-colore-1.jpg",
+        "gen/g0241-xmas-robe-colore-2.jpg",
+        "gen/g0241-xmas-robe-colore-3.jpg",
+        "gen/g0241-xmas-robe-colore-4.jpg",
+        "gen/g0241-xmas-robe-colore-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Robe coloré, now $32.99 CAD (was $75.00)\n\nWhat it does: Cette robe colorée allie parfaitement confort et élégance, idéale pour vos journées ensoleillées et vos vacances d'été. Sa coupe évasée vous garantit légèreté et une silhouette raffinée pendant les journées chaudes.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Comfortable style for real mom life.\n• Easy pieces that mix and match.\n• Feel put-together in seconds.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/robe-colore",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "robe-colore",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma",
+      "slot": "xmas",
+      "image": "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-1.jpg",
+      "images": [
+        "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-1.jpg",
+        "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-2.jpg",
+        "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-3.jpg",
+        "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-4.jpg",
+        "gen/g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Coco Dress & Bow Set, now $60.00 CAD (was $70.00)\n\nWhat it does: Elevate your pup’s wardrobe with timeless elegance. The Coco Dress & Bow Set is a couture-inspired statement piece designed for stylish pups who turn heads wherever they go.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Two-piece set: dress + matching bow.\n• Elegant, couture-inspired design.\n• Adorable for photos, holidays and walks.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/coco-dress-bow-set-designer-dog-dress-matching-bow",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "coco-dress-bow-set-designer-dog-dress-matching-bow",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0243-xone-aloe-vera-natural-soap-moisturizing-soot",
+      "slot": "xmas-single",
+      "image": "gen/g0243-xone-aloe-vera-natural-soap-moisturizing-soot.jpg",
+      "caption": "🎄 HOLIDAY SALE: Aloe Vera Natural Soap\n\nSteep, sip and slow down.\n\nNow $12.99 CAD (was $15.99)\n\n🎁 Shop now at amotherspassion.ca/products/aloe-vera-natural-soap-moisturizing-soothing-care",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "aloe-vera-natural-soap-moisturizing-soothing-care",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
