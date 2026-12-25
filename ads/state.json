@@ -486,6 +486,75 @@
     },
     "2026-12-25 17:00": {
       "ad": "g0229-xmas-easter-egg-doggy-dress-festive-luxury-do",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-25 19:00": {
+      "ad": "g0230-xmas-frida-solid-wood-bed-frame",
+      "done": []
+    },
+    "2026-12-25 21:00": {
+      "ad": "g0232-xmas-robe-tee-shirt-long",
+      "done": []
+    },
+    "2026-12-26 07:00": {
+      "ad": "g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r",
+      "done": []
+    },
+    "2026-12-26 09:00": {
+      "ad": "g0234-xmas-white-coated-mushroom-chocolate-dragees",
+      "done": []
+    },
+    "2026-12-26 11:00": {
+      "ad": "g0227-xone-roger-t-shirt",
+      "done": []
+    },
+    "2026-12-26 13:00": {
+      "ad": "g0236-xmas-sac-de-soiree-brillant-avec-poignee",
+      "done": []
+    },
+    "2026-12-26 15:00": {
+      "ad": "g0231-xcar-trending-deals-1",
+      "done": []
+    },
+    "2026-12-26 17:00": {
+      "ad": "g0238-xmas-paris-dress-luxury-dog-dress",
+      "done": []
+    },
+    "2026-12-26 19:00": {
+      "ad": "g0239-xmas-rayhana-premium-frankincense-gum-luban-d",
+      "done": []
+    },
+    "2026-12-26 21:00": {
+      "ad": "g0240-xmas-treehouse-kid-bunk-bed",
+      "done": []
+    },
+    "2026-12-27 07:00": {
+      "ad": "g0241-xmas-robe-colore",
+      "done": []
+    },
+    "2026-12-27 09:00": {
+      "ad": "g0242-xmas-coco-dress-bow-set-designer-dog-dress-ma",
+      "done": []
+    },
+    "2026-12-27 11:00": {
+      "ad": "g0235-xone-harmony-solid-wood-dresser-with-6-drawer",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-27 13:00": {
+      "ad": "g0244-xmas-harmony-solid-wood-tv-stand",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-27 15:00": {
+      "ad": "g0237-xcar-fashion",
       "done": []
     }
   },
@@ -495,8 +564,8 @@
     "carousel": 15,
     "info": 6,
     "explain": 9,
-    "xmas": 76,
-    "xmas-car": 13,
-    "xmas-single": 13
+    "xmas": 87,
+    "xmas-car": 15,
+    "xmas-single": 15
   }
 }
