@@ -3076,6 +3076,61 @@
       "ref": "aloe-vera-natural-soap-moisturizing-soothing-care",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0244-xmas-harmony-solid-wood-tv-stand",
+      "slot": "xmas",
+      "image": "gen/g0244-xmas-harmony-solid-wood-tv-stand-1.jpg",
+      "images": [
+        "gen/g0244-xmas-harmony-solid-wood-tv-stand-1.jpg",
+        "gen/g0244-xmas-harmony-solid-wood-tv-stand-2.jpg",
+        "gen/g0244-xmas-harmony-solid-wood-tv-stand-3.jpg",
+        "gen/g0244-xmas-harmony-solid-wood-tv-stand-4.jpg",
+        "gen/g0244-xmas-harmony-solid-wood-tv-stand-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Harmony Solid Wood TV Stand, now $699.99 CAD (was $1,223.06)\n\nWhat it does: A refined blend of natural beauty and thoughtful design, the Harmony TV stand brings warmth and balance to your living space.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/harmony-solid-wood-tv-stand",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "harmony-solid-wood-tv-stand",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0245-xmas-pantalon-cloche",
+      "slot": "xmas",
+      "image": "gen/g0245-xmas-pantalon-cloche-1.jpg",
+      "images": [
+        "gen/g0245-xmas-pantalon-cloche-1.jpg",
+        "gen/g0245-xmas-pantalon-cloche-2.jpg",
+        "gen/g0245-xmas-pantalon-cloche-3.jpg",
+        "gen/g0245-xmas-pantalon-cloche-4.jpg",
+        "gen/g0245-xmas-pantalon-cloche-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pantalon cloche, now $34.99 CAD (was $65.00)\n\nWhat it does: Cette pièce essentielle combine parfaitement style et confort, idéale pour toutes les occasions. Sa coupe évasée confère une allure aérienne et élégante à chaque mouvement.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Marque : Melon, une marque reconnue pour la qualité de ses vêtements et son savoir-faire méticuleux.\n• Dimensions (taille S) : Longueur totale : 43 pouces (environ 109 cm).\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pantalon-cloche",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pantalon-cloche",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0246-xcar-fur-baby-fits",
+      "slot": "xmas-car",
+      "image": "gen/g0246-xcar-fur-baby-fits-1.jpg",
+      "images": [
+        "gen/g0246-xcar-fur-baby-fits-1.jpg",
+        "gen/g0246-xcar-fur-baby-fits-2.jpg",
+        "gen/g0246-xcar-fur-baby-fits-3.jpg",
+        "gen/g0246-xcar-fur-baby-fits-4.jpg",
+        "gen/g0246-xcar-fur-baby-fits-5.jpg",
+        "gen/g0246-xcar-fur-baby-fits-6.jpg"
+      ],
+      "caption": "🎄 Stocking Stuffers on Sale! Holiday sale on Fur Baby Fits:\n\n• Easter Bunny Shirt: $34.00 CAD (was $40.00)\n• Easter Bunny Set: $28.00 CAD (was $35.00)\n• Rockstar Jacket: $62.00 CAD (was $100.00)\n• Shake Your Bunny Easter Dress: $38.00 CAD (was $50.00)\n\n🎁 Shop them all at amotherspassion.ca/collections/fur-baby-fits",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "fur-baby-fits",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

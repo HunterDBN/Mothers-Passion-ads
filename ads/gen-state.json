@@ -1,6 +1,6 @@
 {
-  "count": 244,
-  "col_i": 7,
+  "count": 247,
+  "col_i": 18,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -175,9 +175,11 @@
     "treehouse-kid-bunk-bed",
     "robe-colore",
     "coco-dress-bow-set-designer-dog-dress-matching-bow",
-    "aloe-vera-natural-soap-moisturizing-soothing-care"
+    "aloe-vera-natural-soap-moisturizing-soothing-care",
+    "harmony-solid-wood-tv-stand",
+    "pantalon-cloche"
   ],
-  "prod_n": 359,
+  "prod_n": 365,
   "car_i": 31,
   "car_used": {
     "candles-self-care": [
@@ -347,7 +349,7 @@
   "tier": "low",
   "tip_i": 3,
   "single_n": 10,
-  "xcar_i": 15,
+  "xcar_i": 16,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -423,7 +425,11 @@
       "lavender-dream-dress-luxury-dog-dress",
       "easter-egg-dress-festive-luxury-dog-dress",
       "cindirella-dress-hat-set-luxury-fantasy-dog-outfit",
-      "saint-patrick-s-day-collar-festive-luxury-dog-collar"
+      "saint-patrick-s-day-collar-festive-luxury-dog-collar",
+      "easter-bunny-shirt-festive-luxury-dog-shirt",
+      "easter-bunny-set-festive-luxury-pet-accessory-set-1",
+      "rockstar-jacket-stylish-dog-jacket-fashion-pet-outerwear",
+      "shake-your-bunny-easter-dress-festive-luxury-dog-dress"
     ]
   }
 }
