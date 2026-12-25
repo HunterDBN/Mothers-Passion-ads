@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T13:41:20.822Z",
+ "fetched": "2026-12-25T13:30:55.607Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -174,7 +174,7 @@
    "title": "Home Furniture & Bed",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trendy-gadgets-logo_030d8e8a-e0dd-4014-90ff-8c61bdf98013.png?v=1788233206",
    "description": "",
-   "count": 121,
+   "count": 120,
    "sample": [
     "wall-mounted-scratchable-cat-hammock",
     "teepee-hideout-deluxe-2-level-cat-tree",
@@ -325,7 +325,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 662,
+   "count": 661,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -6857,32 +6857,6 @@
    "points": [
     "Smooth Glide Drawers – Metal drawer glides ensure silent, effortless use every day."
    ],
-   "howto": null,
-   "collections": [
-    "home-furniture-bed-light",
-    "trending-deals-1"
-   ]
-  },
-  {
-   "handle": "callisto-solid-wood-bed-frame",
-   "title": "Callisto Solid Wood Bed Frame",
-   "type": "Bed Frame",
-   "vendor": "DH International Trading Inc.",
-   "tags": [
-    "DH International Trading Inc.",
-    "Shopify Collective"
-   ],
-   "price": "549.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Calisto_Walnut.jpg?v=1788285022",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Calisto_Walnut.jpg?v=1788285022",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/MAIN_KING_e1e165e0-112b-4a02-9753-d401c00e4a7b.jpg?v=1788285022",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/POSTER-Black-_2_615b09cc-25c4-4544-b524-f92d246cbf69.jpg?v=1788285023",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Callisto_DIMENSION_a4d2926a-5a5a-4887-9f37-e26539168da7.jpg?v=1788285023"
-   ],
-   "blurb": "A harmonious expression of nature and craftsmanship, this Acacia bed frame brings warmth, texture, and quiet elegance into your bedroom. Its natural wood tones and refined silhouette create a calming, grounded atmosphere that complements any interior style. Designed to elevate your everyday living, it transforms your space into a serene retreat where simplicity meets timeless beauty. Features: Artistic headboard: The themed headboard elevates the beauty of your bedroom. The unique natural grain pattern and color of the wood can give your space a warm and inviting feel that can enhance your overall mood and sleep experience. Sleep better, live fuller: A natural wood bed frame helps regulate t",
-   "points": [],
    "howto": null,
    "collections": [
     "home-furniture-bed-light",
@@ -19383,7 +19357,7 @@
     "zoppinh"
    ],
    "price": "1999.00",
-   "compare_at": null,
+   "compare_at": "2399.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Vienna_4.png?v=1788237421",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Vienna_4.png?v=1788237421",
@@ -42127,7 +42101,7 @@
     "Shopify Collective"
    ],
    "price": "40.00",
-   "compare_at": "88.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/58155FDD-AEDB-4342-A315-F47D701C1307.jpg?v=1788165653",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/58155FDD-AEDB-4342-A315-F47D701C1307.jpg?v=1788165653",
