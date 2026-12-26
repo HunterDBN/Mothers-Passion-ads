@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T13:30:55.607Z",
+ "fetched": "2026-12-26T12:50:30.899Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -90,7 +90,7 @@
    "title": "Garden & Outdoor",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/image.png?v=1788232786",
    "description": "",
-   "count": 57,
+   "count": 58,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -111,7 +111,7 @@
    "title": "Green Home",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/home-products-logo.png?v=1788232804",
    "description": "",
-   "count": 57,
+   "count": 58,
    "sample": [
     "citrus-calamondin-orange",
     "coffee-plant",
@@ -325,7 +325,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 661,
+   "count": 662,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -46463,6 +46463,38 @@
     "Humidity: Enjoys medium to high humidity. Mist occasionally or place near a humidifier.",
     "Soil: Use a rich, well-draining potting mix with organic matter.",
     "Fluffy Ruffles Fern – Soft, ruffled fronds in dense, bushy foliage."
+   ],
+   "howto": null,
+   "collections": [
+    "garden-outdoor",
+    "frontpage",
+    "trending-deals-1"
+   ]
+  },
+  {
+   "handle": "blue-oil-fern",
+   "title": "Blue Oil Fern",
+   "type": "Cactus",
+   "vendor": "Mygreenscape | Buy Plants Online",
+   "tags": [
+    "Mygreenscape | Buy Plants Online",
+    "Shopify Collective"
+   ],
+   "price": "30.00",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Blue_Oil_Fern_Frontview.jpg?v=1788162531",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Blue_Oil_Fern_Frontview.jpg?v=1788162531",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BlueOilFern_Closeup.jpg?v=1788162531",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/BlueOilFern.jpg?v=1788162531"
+   ],
+   "blurb": "Level: Intermediate / Rare Iridescent Collector's Choice ☀️ Bright Indirect 💧 Keep Moist ✨ Shimmering Blue Fronds 🐾 Pet Safe The blue oil fern , scientifically known as Microsorum thailandicum , is a rare species that growers love for its striking color . Native to shade-covered forests, this tropical plant stands out from many ferns because of the metallic blue sheen on its thick, leathery leaves . If you want something unique in your home, this plant is an absolute standout. Why You Will Love It ✨ Shimmering Blue Leaves The glossy blue leaves catch the light and shimmer, especially when given bright indirect sun or grow lights. 🧗 Compact Growth It stays small, usually under 12 inches ta",
+   "points": [
+    "Light: Give it bright, indirect light. Direct sunlight can scorch the delicate shine on the fronds.",
+    "Soil: Use a well-draining potting mix rich in organic material.",
+    "Rabbit Foot Fern with fuzzy rhizomes and soft green fronds.",
+    "Bird's Nest Fern featuring wide, rippled fronds.",
+    "Staghorn Fern with bold, antler-shaped foliage."
    ],
    "howto": null,
    "collections": [

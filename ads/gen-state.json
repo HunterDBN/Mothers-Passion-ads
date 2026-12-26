@@ -1,6 +1,6 @@
 {
-  "count": 262,
-  "col_i": 18,
+  "count": 276,
+  "col_i": 9,
   "cat_i": 13,
   "used": [
     "birthday-cake-bath-bomb",
@@ -190,10 +190,22 @@
     "bioterra-organic-collagen-boosting-anti-aging-face-cream-50-ml-smooths-firms-skin",
     "buy-1-get-1-callisto-solid-wood-bed-frame-and-nightstand",
     "madeline-dress",
-    "petit-sac-soiree-femme"
+    "petit-sac-soiree-femme",
+    "apexmode-oversized-t-shirt-tactical-beige",
+    "xyon-nourish-perfecting-hair-oil-for-women",
+    "saint-patrick-s-day-bandana-dog-bowtie-suit-bandana",
+    "haven-solid-wood-bed-frame",
+    "pantalon-classique",
+    "grey-easter-bunny-hoodie-easter-dog-hoodie",
+    "pure-cocoa-powder",
+    "elara-solid-wood-dresser-with-5-drawers",
+    "portefeuille-tendance",
+    "daisy-spring-dress-floral-luxury-dog-dress-for-large-breeds",
+    "arabic-gum-100-pure-natural-gum-acacia-resin",
+    "ultraflex®-radiance-mattress-and-boxspring-set-high-density-natural-blend-foam-encasing-cooltemp-cooling-gel-eco-friendly-orthopedic-mattress-with-multiple-spinal-support-zones-made-in-canada"
   ],
-  "prod_n": 386,
-  "car_i": 31,
+  "prod_n": 406,
+  "car_i": 32,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -319,7 +331,11 @@
       "digital-product",
       "complete-business-reset-package",
       "digital-product-1",
-      "feminine-empowerment-bundle"
+      "feminine-empowerment-bundle",
+      "digital-product-2",
+      "the-agency-growth-blueprint",
+      "digital-product-3",
+      "build-an-ecommerce-store-that-sells"
     ],
     "technology": [
       "kivo-mask-replacement-straps",
@@ -361,8 +377,8 @@
   "info_n": 10,
   "tier": "high",
   "tip_i": 3,
-  "single_n": 10,
-  "xcar_i": 18,
+  "single_n": 11,
+  "xcar_i": 19,
   "xcar_used": {
     "herbs": [
       "energy-tea-citrus-rose-herbal-blend",
@@ -400,7 +416,11 @@
       "harmony-solid-wood-dresser-with-5-drawers",
       "serena-solid-wood-nightstand",
       "elara-solid-wood-tv-stand",
-      "bifrost-solid-wood-bed-frame"
+      "bifrost-solid-wood-bed-frame",
+      "savana-single-drawer-solid-wood-nightstand",
+      "sierra-deluxe-solid-wood-bed-frame",
+      "linea-solid-wood-dresser",
+      "savana-2-drawer-solid-wood-nightstand"
     ],
     "men-s-clothing": [
       "columbia-mens-silver-ridge-cargo-shorts",

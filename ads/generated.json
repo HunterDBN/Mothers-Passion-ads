@@ -3389,6 +3389,246 @@
       "ref": "petit-sac-soiree-femme",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0262-exp-apexmode-oversized-t-shirt-tactical-beig",
+      "slot": "explain",
+      "image": "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-1.jpg",
+      "images": [
+        "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-1.jpg",
+        "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-2.jpg",
+        "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-3.jpg",
+        "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-4.jpg",
+        "gen/g0262-exp-apexmode-oversized-t-shirt-tactical-beig-5.jpg"
+      ],
+      "caption": "Apexmode Oversized T-Shirt ✨\n\nWhat it does: The APEXMODE Oversized T-Shirt is designed for those who move in silence and strike with precision.\n\nHow to use it:\n1. Start with a short warm-up.\n2. Use it for a few minutes a day, at your pace.\n3. Stretch afterwards and stay hydrated.\n\nWhy you'll love it:\n• Fits into a busy mom schedule.\n• Helps you feel strong and energized.\n• Comfortable, supportive and easy to use.\n\n$34.99 CAD at amotherspassion.ca/products/apexmode-oversized-t-shirt-tactical-beige",
+      "tags": "#FitMom #Activewear",
+      "kind": "explain",
+      "ref": "apexmode-oversized-t-shirt-tactical-beige",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0263-car-partner-promo-check-out-digital-book-lib",
+      "slot": "carousel",
+      "image": "gen/g0263-car-partner-promo-check-out-digital-book-lib-1.jpg",
+      "images": [
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-1.jpg",
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-2.jpg",
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-3.jpg",
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-4.jpg",
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-5.jpg",
+        "gen/g0263-car-partner-promo-check-out-digital-book-lib-6.jpg"
+      ],
+      "caption": "Learn Something New Tonight 💗 Swipe through our picks, from $14.99 to $79.99 CAD:\n\n• Transform Your Small business w AI: $14.99 CAD\n• The Agency Growth Blueprint: $79.99 CAD\n• Transform Your Sales Confidence: $14.99 CAD\n• Build an ecommerce store that sells: $69.99 CAD\n\nShop them all at amotherspassion.ca/collections/partner-promo-check-out-digital-book-library",
+      "tags": "#eBooks #MomBoss #KeepLearning",
+      "kind": "carousel",
+      "ref": "partner-promo-check-out-digital-book-library",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0264-xyon-nourish-perfecting-hair-oil-for-wom",
+      "slot": "single",
+      "image": "gen/g0264-xyon-nourish-perfecting-hair-oil-for-wom.jpg",
+      "caption": "Xyon Nourish Perfecting Hair Oil for Women ✨\n\nA little everyday glow, just for you.\n\n$66.00 CAD\n\nShop now at amotherspassion.ca/products/xyon-nourish-perfecting-hair-oil-for-women",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "product",
+      "ref": "xyon-nourish-perfecting-hair-oil-for-women",
+      "template": "hero",
+      "style": 3
+    },
+    {
+      "id": "g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s",
+      "slot": "xmas",
+      "image": "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-1.jpg",
+      "images": [
+        "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-1.jpg",
+        "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-2.jpg",
+        "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-3.jpg",
+        "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-4.jpg",
+        "gen/g0265-xmas-saint-patrick-s-day-bandana-dog-bowtie-s-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Saint Patrick’s Day Bandana, now $28.00 CAD (was $35.00)\n\nWhat it does: Lightweight and practical, this bandana is ideal for Saint Patrick’s Day photos, walks, parties, and seasonal moments where style matters.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/saint-patrick-s-day-bandana-dog-bowtie-suit-bandana",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "saint-patrick-s-day-bandana-dog-bowtie-suit-bandana",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0266-xmas-haven-solid-wood-bed-frame",
+      "slot": "xmas",
+      "image": "gen/g0266-xmas-haven-solid-wood-bed-frame-1.jpg",
+      "images": [
+        "gen/g0266-xmas-haven-solid-wood-bed-frame-1.jpg",
+        "gen/g0266-xmas-haven-solid-wood-bed-frame-2.jpg",
+        "gen/g0266-xmas-haven-solid-wood-bed-frame-3.jpg",
+        "gen/g0266-xmas-haven-solid-wood-bed-frame-4.jpg",
+        "gen/g0266-xmas-haven-solid-wood-bed-frame-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Haven Solid Wood Bed Frame, now $599.99 CAD (was $967.14)\n\nWhat it does: A refined take on Mid-Century Modern design, the Haven Bed Frame brings natural warmth and understated elegance to your bedroom.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• A calm, cozy space you'll love coming home to.\n• Quality pieces made to last.\n• Easy to style with what you already own.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/haven-solid-wood-bed-frame",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "haven-solid-wood-bed-frame",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0267-xmas-pantalon-classique",
+      "slot": "xmas",
+      "image": "gen/g0267-xmas-pantalon-classique-1.jpg",
+      "images": [
+        "gen/g0267-xmas-pantalon-classique-1.jpg",
+        "gen/g0267-xmas-pantalon-classique-2.jpg",
+        "gen/g0267-xmas-pantalon-classique-3.jpg",
+        "gen/g0267-xmas-pantalon-classique-4.jpg",
+        "gen/g0267-xmas-pantalon-classique-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pantalon classique, now $19.99 CAD (was $65.00)\n\nWhat it does: Pantalon classique avec poches pour femme – Élégance et confort Découvrez l'indispensable Pantalon classique avec poches signé Oobé. Ce modèle allie polyvalence et allure soignée pour toutes les saisons.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Coupe droite et taille régulière pour toutes les morphologies.\n• Deux poches avant pratiques pour vos essentiels.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pantalon-classique",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pantalon-classique",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood",
+      "slot": "xmas",
+      "image": "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-1.jpg",
+      "images": [
+        "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-1.jpg",
+        "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-2.jpg",
+        "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-3.jpg",
+        "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-4.jpg",
+        "gen/g0268-xmas-grey-easter-bunny-hoodie-easter-dog-hood-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Grey Easter Bunny Hoodie, now $52.00 CAD (was $70.00)\n\nWhat it does: Grey Easter Bunny Hoodie Sweet, cozy, and spring-ready — the Grey Easter Bunny Hoodie is the perfect seasonal piece for pups celebrating Easter in style.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Easter bunny–themed hoodie design.\n• Soft, cozy fabric for light warmth.\n• Adorable for photos, holidays and walks.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/grey-easter-bunny-hoodie-easter-dog-hoodie",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "grey-easter-bunny-hoodie-easter-dog-hoodie",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0269-xmas-pure-cocoa-powder",
+      "slot": "xmas",
+      "image": "gen/g0269-xmas-pure-cocoa-powder-1.jpg",
+      "images": [
+        "gen/g0269-xmas-pure-cocoa-powder-1.jpg",
+        "gen/g0269-xmas-pure-cocoa-powder-2.jpg",
+        "gen/g0269-xmas-pure-cocoa-powder-3.jpg",
+        "gen/g0269-xmas-pure-cocoa-powder-4.jpg",
+        "gen/g0269-xmas-pure-cocoa-powder-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Pure Cocoa Powder, now $4.50 CAD (was $9.99)\n\nWhat it does: Experience the deep, authentic taste of pure cocoa powder — made from premium cacao beans with no added sugar or artificial ingredients.\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/pure-cocoa-powder",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "pure-cocoa-powder",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0270-xmas-elara-solid-wood-dresser-with-5-drawers",
+      "slot": "xmas",
+      "image": "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-1.jpg",
+      "images": [
+        "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-1.jpg",
+        "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-2.jpg",
+        "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-3.jpg",
+        "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-4.jpg",
+        "gen/g0270-xmas-elara-solid-wood-dresser-with-5-drawers-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Elara Solid Wood Dresser with 5 Drawers, now $749.99 CAD (was $1,215.37)\n\nWhat it does: The Elara 5-Drawer Tall Dresser is a space-saving bedroom dresser designed to add warmth, texture, and function to any interior.\n\nHow to use it:\n1. Measure your space before it arrives.\n2. Set it up where the light feels best.\n3. Style it with a throw or plant to finish the look.\n\nWhy it's the perfect gift:\n• Tall Vertical Design: Optimized for small rooms or narrow spaces without sacrificing storage capacity.\n• Solid Wood Build: Durable real wood construction ensures longevity and premium feel.\n• A calm, cozy space you'll love coming home to.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/elara-solid-wood-dresser-with-5-drawers",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "elara-solid-wood-dresser-with-5-drawers",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0271-xmas-portefeuille-tendance",
+      "slot": "xmas",
+      "image": "gen/g0271-xmas-portefeuille-tendance-1.jpg",
+      "images": [
+        "gen/g0271-xmas-portefeuille-tendance-1.jpg",
+        "gen/g0271-xmas-portefeuille-tendance-2.jpg",
+        "gen/g0271-xmas-portefeuille-tendance-3.jpg",
+        "gen/g0271-xmas-portefeuille-tendance-4.jpg",
+        "gen/g0271-xmas-portefeuille-tendance-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Portefeuille tendance, now $17.99 CAD (was $40.00)\n\nWhat it does: Pensé pour accompagner la femme d’aujourd’hui, cet accessoire chic trouve sa place dans toutes les routines.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy it's the perfect gift:\n• Dimensions : 19 cm (longueur) x 10 cm (hauteur).\n• Rangement : Emplacements multiples pour cartes et billets.\n• Comfortable style for real mom life.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/portefeuille-tendance",
+      "tags": "#MomStyle #WomensFashion #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "portefeuille-tendance",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre",
+      "slot": "xmas",
+      "image": "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-1.jpg",
+      "images": [
+        "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-1.jpg",
+        "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-2.jpg",
+        "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-3.jpg",
+        "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-4.jpg",
+        "gen/g0272-xmas-daisy-spring-dress-floral-luxury-dog-dre-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Daisy Spring Dress, now $59.00 CAD (was $75.00)\n\nWhat it does: This version features a soft yellow base with white floral details , creating a light, cheerful spring look that feels refined and timeless.\n\nHow to use it:\n1. Measure your pet's neck, chest and back length.\n2. Pick the closest size on the chart.\n3. Slip it on gently and reward with a treat.\n\nWhy it's the perfect gift:\n• Adorable for photos, holidays and walks.\n• Soft fabrics that are comfy to wear.\n• A fun way to show off your fur baby's style.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/daisy-spring-dress-floral-luxury-dog-dress-for-large-breeds",
+      "tags": "#DogFashion #FurBabyFits #DogMom #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "daisy-spring-dress-floral-luxury-dog-dress-for-large-breeds",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r",
+      "slot": "xmas",
+      "image": "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-1.jpg",
+      "images": [
+        "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-1.jpg",
+        "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-2.jpg",
+        "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-3.jpg",
+        "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-4.jpg",
+        "gen/g0273-xmas-arabic-gum-100-pure-natural-gum-acacia-r-5.jpg"
+      ],
+      "caption": "🎄 HOLIDAY SALE: Arabic Gum 100% Pure Natural Gum Acacia Resin, now $11.99 CAD (was $14.99)\n\nWhat it does: Arabic Gum is a natural resin obtained from the hardened sap of the acacia tree ( Acacia seyal and Acacia senegal ).\n\nHow to use it:\n1. Steep or use as directed on the package.\n2. Enjoy it warm, slowly, in a quiet moment.\n3. Make it part of your daily ritual.\n\nWhy it's the perfect gift:\n• Natural ingredients you can feel good about.\n• A gentle, calming habit for busy days.\n• Small-batch quality at an everyday price.\n\n🎁 Shop the holiday sale at amotherspassion.ca/products/arabic-gum-100-pure-natural-gum-acacia-resin",
+      "tags": "#HerbalTea #NaturalWellness #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas",
+      "ref": "arabic-gum-100-pure-natural-gum-acacia-resin",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0274-xcar-home-furniture-bed-light",
+      "slot": "xmas-car",
+      "image": "gen/g0274-xcar-home-furniture-bed-light-1.jpg",
+      "images": [
+        "gen/g0274-xcar-home-furniture-bed-light-1.jpg",
+        "gen/g0274-xcar-home-furniture-bed-light-2.jpg",
+        "gen/g0274-xcar-home-furniture-bed-light-3.jpg",
+        "gen/g0274-xcar-home-furniture-bed-light-4.jpg",
+        "gen/g0274-xcar-home-furniture-bed-light-5.jpg",
+        "gen/g0274-xcar-home-furniture-bed-light-6.jpg"
+      ],
+      "caption": "🎄 Gifts Under the Tree! Holiday sale on Home, Furniture & Bed:\n\n• Savana Single Drawer Solid Wood Nightstand: $189.99 CAD (was $333.32)\n• Sierra Deluxe Solid Wood Bed Frame: $419.90 CAD (was $982.84)\n• Linea Solid Wood Dresser: $499.00 CAD (was $1,048.38)\n• Savana 2 Drawer Solid Wood Nightstand: $214.99 CAD (was $349.64)\n\n🎁 Shop them all at amotherspassion.ca/collections/home-furniture-bed-light",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-car",
+      "ref": "home-furniture-bed-light",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0275-xone-ultraflex-radiance-mattress-and-boxsprin",
+      "slot": "xmas-single",
+      "image": "gen/g0275-xone-ultraflex-radiance-mattress-and-boxsprin.jpg",
+      "caption": "🎄 HOLIDAY SALE: UltraFlex® Radiance Mattress and BoxSpring Set\n\nFor a home that feels like a hug.\n\nNow $291.33 CAD (was $524.39)\n\n🎁 Shop now at amotherspassion.ca/products/ultraflex®-radiance-mattress-and-boxspring-set-high-density-natural-blend-foam-encasing-cooltemp-cooling-gel-eco-friendly-orthopedic-mattress-with-multiple-spinal-support-zones-made-in-canada",
+      "tags": "#CozyHome #HomeDecor #HolidaySale #ChristmasGifts #GiftsForMom",
+      "kind": "xmas-single",
+      "ref": "ultraflex®-radiance-mattress-and-boxspring-set-high-density-natural-blend-foam-encasing-cooltemp-cooling-gel-eco-friendly-orthopedic-mattress-with-multiple-spinal-support-zones-made-in-canada",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
