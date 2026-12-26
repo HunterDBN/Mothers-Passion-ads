@@ -521,16 +521,105 @@
     "2026-12-27 15:00": {
       "ad": "g0237-xcar-fashion",
       "done": []
+    },
+    "2026-12-27 17:00": {
+      "ad": "g0245-xmas-pantalon-cloche",
+      "done": []
+    },
+    "2026-12-27 19:00": {
+      "ad": "g0247-xmas-funny-dog-tee-pink-i-am-beauty-i-am-grac",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-27 21:00": {
+      "ad": "g0248-xmas-white-coated-mini-mushroom-chocolate-dra",
+      "done": []
+    },
+    "2026-12-28 07:00": {
+      "ad": "g0249-xmas-laden-handcrafted-solid-wood-nightstand",
+      "done": []
+    },
+    "2026-12-28 09:00": {
+      "ad": "g0250-xmas-sac-a-main-portefeuille",
+      "done": []
+    },
+    "2026-12-28 11:00": {
+      "ad": "g0243-xone-aloe-vera-natural-soap-moisturizing-soot",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-28 13:00": {
+      "ad": "g0251-xmas-i-am-beauty-i-am-grace-i-will-fart-right",
+      "done": []
+    },
+    "2026-12-28 15:00": {
+      "ad": "g0246-xcar-fur-baby-fits",
+      "done": []
+    },
+    "2026-12-28 17:00": {
+      "ad": "g0252-xmas-gold-dusted-mushroom-chocolate-dragees",
+      "done": []
+    },
+    "2026-12-28 19:00": {
+      "ad": "g0253-xmas-elara-solid-wood-dresser-with-6-drawers",
+      "done": []
+    },
+    "2026-12-28 21:00": {
+      "ad": "g0254-xmas-cest-elle-pantalon-jambes-larges-beige",
+      "done": []
+    },
+    "2026-12-29 07:30": {
+      "ad": "g0109-exp-the-original-mossify-mistr",
+      "done": []
+    },
+    "2026-12-29 12:15": {
+      "ad": "g0110-exp-energy-tea-citrus-rose-herbal-blend",
+      "done": []
+    },
+    "2026-12-29 15:30": {
+      "ad": "g0119-car-kitchen-1",
+      "done": []
+    },
+    "2026-12-29 17:30": {
+      "ad": "g0124-cat-new-age-beauty-technology",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2026-12-29 20:30": {
+      "ad": "g0111-exp-jardin-italian-umbrella-br-210-cm-diamet",
+      "done": []
+    },
+    "2026-12-30 07:30": {
+      "ad": "g0112-exp-wall-mounted-cat-hammock-felt-replacemen",
+      "done": []
+    },
+    "2026-12-30 12:15": {
+      "ad": "g0113-exp-spiro",
+      "done": []
+    },
+    "2026-12-30 15:30": {
+      "ad": "g0120-car-men-s-clothing",
+      "done": []
+    },
+    "2026-12-30 17:30": {
+      "ad": "g0125-phase-09-top-iron-forest",
+      "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 37,
-    "carousel": 15,
+    "single": 39,
+    "carousel": 17,
     "info": 6,
-    "explain": 9,
-    "xmas": 87,
-    "xmas-car": 15,
-    "xmas-single": 15
+    "explain": 14,
+    "xmas": 96,
+    "xmas-car": 16,
+    "xmas-single": 16
   }
 }
