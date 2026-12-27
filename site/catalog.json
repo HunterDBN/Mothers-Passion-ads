@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-26T12:50:30.899Z",
+ "fetched": "2026-12-27T13:00:17.686Z",
  "collections": [
   {
    "handle": "beauty-1",
    "title": "Beauty",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/beauty-logo_c8ecb87d-554e-49c7-aaef-760bf628b397.png?v=1788233183",
    "description": "",
-   "count": 92,
+   "count": 91,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -27,7 +27,7 @@
    "title": "Candles & Self Care",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/candles-self-care-cartoon-image-for-collection-thumbnail.png?v=1788169498",
    "description": "",
-   "count": 209,
+   "count": 208,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "vanilla-eclipse-bath-bomb",
@@ -325,7 +325,7 @@
    "title": "Trending Deals",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/trending-deals-logo_2151b4df-395e-4d63-a1ec-19a4888bc869.png?v=1788232768",
    "description": "",
-   "count": 662,
+   "count": 661,
    "sample": [
     "vanilla-eclipse-bath-bomb",
     "unicorn-farts-bubble-bath",
@@ -367,7 +367,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 307,
+   "count": 308,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -1019,7 +1019,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": null,
+   "compare_at": "17.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05984FF1-1A9D-4810-9F0D-6B92CF873CDE.jpg?v=1788443486",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05984FF1-1A9D-4810-9F0D-6B92CF873CDE.jpg?v=1788443486"
@@ -1111,7 +1111,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": null,
+   "compare_at": "17.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_9eb3053a-536e-4906-acc7-068a0279b828.jpg?v=1788443485",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_9eb3053a-536e-4906-acc7-068a0279b828.jpg?v=1788443485"
@@ -1179,7 +1179,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": null,
+   "compare_at": "17.00",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/44992B21-448F-4702-99D3-3A5D991A4F03.jpg?v=1788443484",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/44992B21-448F-4702-99D3-3A5D991A4F03.jpg?v=1788443484"
@@ -21364,33 +21364,6 @@
    ]
   },
   {
-   "handle": "skinceuticals-phyto-corrective-essence-mist",
-   "title": "SkinCeuticals Phyto Corrective Essence Mist",
-   "type": "Mists & Sprays",
-   "vendor": "wedoskin",
-   "tags": [
-    "Shopify Collective",
-    "wedoskin"
-   ],
-   "price": "100.00",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SkinCeuticals_Phyto_Corrective_Essence_Mist_ce7bc748-7339-490f-8cf6-74210852552f.jpg?v=1788236556",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SkinCeuticals_Phyto_Corrective_Essence_Mist_ce7bc748-7339-490f-8cf6-74210852552f.jpg?v=1788236556",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SkinCeuticals_Phyto_Corrective_Essence_Mist_benefit_01a3f490-e8f9-4b4b-bb02-c7125de9546c.jpg?v=1788236557",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SkinCeuticals_Phyto_Corrective_Essence_Mist_before_and_after_64f52e02-e6d2-4f8f-98ec-9f146a6f06ef.jpg?v=1788236556",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/SkinCeuticals_Phyto_Corrective_Essence_Mist_how_to_apply_5382fa97-74a6-4170-8a8d-692be166ab0a.jpg?v=1788236556"
-   ],
-   "blurb": "Size: 50 ml / 1.7 fl. oz Soothing botanical essence mist with hyaluronic acid Suitable for: Dry, Normal, Oily, Combination, Sensitive, Dehydrated, Sensitized, Acne-Prone, Aging Skin A soothing botanical mist with hyaluronic acid that hydrates, strengthens the skin’s barrier, and visibly reduces redness. Phyto Corrective Essence Mist is a refreshing, touchless facial mist designed to calm, hydrate, and protect sensitive and sensitized skin. Clinically proven to reduce visible redness by 31% immediately, this friction-free mist features a botanical blend of cucumber, thyme, olive leaf, and rosemary extracts to soothe the skin, while a 6.2% humectant complex of hyaluronic acid and glycerin deli",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "beauty-1",
-    "candles-self-care",
-    "trending-deals-1"
-   ]
-  },
-  {
    "handle": "skinceuticals-hydrating-b5-gel",
    "title": "SkinCeuticals Hydrating B5 Gel",
    "type": "Serums, Oils & Concentrates",
@@ -39636,6 +39609,37 @@
     "Tissu imperméable : barrière totale contre la pluie et le vent.",
     "Composition : Tissu extérieur : Couches Polyester et Polyuréthane durables.",
     "Doublure : 100 % Polyester isolant."
+   ],
+   "howto": null,
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
+   "handle": "manteau-avec-ceinture",
+   "title": "Manteau avec ceinture",
+   "type": "Manteaux",
+   "vendor": "C'est Elle",
+   "tags": [
+    "C'est Elle",
+    "Shopify Collective"
+   ],
+   "price": "129.99",
+   "compare_at": "295.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_brun_femme.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_bleu.jpg?v=1788165950",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Manteau_avec_ceinture_3R_femme.png?v=1788165950"
+   ],
+   "blurb": "Manteau avec ceinture 3R Arctic Wear – Élégance et Chaleur Préparez-vous à l’hiver québécois avec ce Manteau avec ceinture signé 3R Arctic Wear. Ce modèle allie performance thermique et style raffiné. Il vous protège contre les grands froids tout en sublimant votre silhouette. Choisissez parmi les teintes bleu marine, olive, brun, rouge ou noir. La coupe s’adapte à votre style avec une grande polyvalence. Portez-le cintré pour une allure chic ou plus ample pour un look décontracté. Grâce à sa doublure performante, il protège jusqu’à -35°C. C'est l'allié indispensable pour affronter sereinement chaque journée hivernale. Caractéristiques du manteau avec ceinture 3R Arctic Wear Protection therm",
+   "points": [
+    "Protection thermique supérieure jusqu’à -35°C pour les hivers rudes.",
+    "Double fermeture assurant une isolation optimale contre le vent.",
+    "Style modulable : portez-le cintré ou fluide selon votre envie.",
+    "Fourrure synthétique amovible pour varier les looks facilement.",
+    "Poche intérieure sécurisée par velcro pour vos objets essentiels."
    ],
    "howto": null,
    "collections": [
