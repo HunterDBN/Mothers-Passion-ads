@@ -474,7 +474,10 @@
     },
     "2026-12-28 17:00": {
       "ad": "g0252-xmas-gold-dusted-mushroom-chocolate-dragees",
-      "done": []
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
     },
     "2026-12-28 19:00": {
       "ad": "g0253-xmas-elara-solid-wood-dresser-with-6-drawers",
@@ -522,14 +525,46 @@
     "2026-12-30 17:30": {
       "ad": "g0125-phase-09-top-iron-forest",
       "done": []
+    },
+    "2026-12-30 20:30": {
+      "ad": "g0114-exp-mully-snapback-black",
+      "done": []
+    },
+    "2026-12-31 07:30": {
+      "ad": "g0115-exp-pro-3600",
+      "done": []
+    },
+    "2026-12-31 12:15": {
+      "ad": "g0116-exp-kivo-mask-replacement-straps",
+      "done": []
+    },
+    "2026-12-31 15:30": {
+      "ad": "g0121-car-new-age-beauty-technology",
+      "done": []
+    },
+    "2026-12-31 17:30": {
+      "ad": "g0126-bergamot-chamomile-magnesium-bath-soak",
+      "done": []
+    },
+    "2026-12-31 20:30": {
+      "ad": "g0262-exp-apexmode-oversized-t-shirt-tactical-beig",
+      "done": []
+    },
+    "2027-01-01 07:30": {
+      "ad": "g0263-car-partner-promo-check-out-digital-book-lib",
+      "done": []
+    },
+    "2027-01-01 12:15": {
+      "ad": "g0264-xyon-nourish-perfecting-hair-oil-for-wom",
+      "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 39,
-    "carousel": 17,
+    "single": 41,
+    "carousel": 19,
     "info": 6,
-    "explain": 14,
+    "explain": 18,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
