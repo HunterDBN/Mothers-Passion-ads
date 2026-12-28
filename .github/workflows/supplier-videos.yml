@@ -1,0 +1,72 @@
+name: Supplier videos
+
+# Takes the clips listed in videos/queue.json from Google Drive, adds the brand outro, makes them
+# 9:16 and under 100 MB, uploads them to Buffer and schedules them on Facebook and TikTok.
+# A failed run emails the owner. Turned on and off in videos/config.json.
+on:
+  push:
+    branches: [main]
+    paths: [videos/queue.json, videos/config.json]
+  pull_request: # previews the queued clips on the video-preview branch; nothing is posted
+    paths: [videos/queue.json, scripts/videos.mjs, .github/workflows/supplier-videos.yml]
+  schedule:
+    - cron: "37 */2 * * *" # clips that were waiting for room in Buffer's queue
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "run = post queued clips; preview = render without posting; selftest = preview plus a test upload to Buffer"
+        type: choice
+        options: [run, preview, selftest]
+        default: run
+      clip:
+        description: "preview only: Drive file id of the clip"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supplier-videos
+  cancel-in-progress: false
+
+jobs:
+  videos:
+    # Posting only ever happens from main, so a side branch can't post a clip twice.
+    if: github.ref_name == 'main' || github.event_name == 'pull_request' || inputs.command != 'run'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      COMMAND: ${{ github.event_name == 'pull_request' && 'check' || inputs.command || 'run' }}
+      CLIP: ${{ inputs.clip }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Process videos
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+        run: |
+          if [ "$COMMAND" = preview ] && [ -n "$CLIP" ]; then node scripts/videos.mjs preview "$CLIP"
+          else node scripts/videos.mjs "$COMMAND"; fi
+      - name: Keep the preview
+        # One throwaway commit on the video-preview branch, replaced every time.
+        if: env.COMMAND != 'run'
+        run: |
+          cd videos/out
+          git init -q -b video-preview
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Latest video preview"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" video-preview
+      - name: Remember which clips are done
+        if: always() && env.COMMAND == 'run'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos/state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update supplier video state"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*7)); done
+          exit 1
