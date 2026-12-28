@@ -7,8 +7,8 @@ on:
   push:
     branches: [main]
     paths: [videos/queue.json, videos/config.json]
-  pull_request: # changes to the video code are tested first; nothing is posted
-    paths: [scripts/videos.mjs, .github/workflows/supplier-videos.yml]
+  pull_request: # previews the queued clips on the video-preview branch; nothing is posted
+    paths: [videos/queue.json, scripts/videos.mjs, .github/workflows/supplier-videos.yml]
   schedule:
     - cron: "37 */2 * * *" # clips that were waiting for room in Buffer's queue
   workflow_dispatch:
@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      COMMAND: ${{ github.event_name == 'pull_request' && 'selftest' || inputs.command || 'run' }}
+      COMMAND: ${{ github.event_name == 'pull_request' && 'check' || inputs.command || 'run' }}
       CLIP: ${{ inputs.clip }}
     steps:
       - uses: actions/checkout@v4
@@ -57,7 +57,7 @@ jobs:
         run: |
           cd videos/out
           git init -q -b video-preview
-          git add preview.mp4 stills.jpg
+          git add .
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Latest video preview"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" video-preview
       - name: Remember which clips are done

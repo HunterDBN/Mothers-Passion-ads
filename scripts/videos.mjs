@@ -3,11 +3,12 @@
 //
 //   node scripts/videos.mjs add <drive id> "<file name>"   Add a clip to videos/queue.json with a draft caption.
 //   node scripts/videos.mjs run                            Post every queued clip that is not posted yet (no daily cap).
+//   node scripts/videos.mjs check                          On pull requests: preview every queued clip without posting (selftest if none).
 //   node scripts/videos.mjs preview [drive id]             Render one clip into videos/out/ without posting. Without an id, a stand-in clip.
 //   node scripts/videos.mjs selftest                       Preview with a stand-in clip, and upload it to Buffer without posting it.
 //
-// Clips are named "Supplier - Product.mp4". The supplier is credited in the caption; the product is
-// looked up in site/catalog.json. The Drive folder is shared by link, so files download by id with
+// A clip named "Supplier - Product.mp4" gets a draft caption from site/catalog.json. For any other
+// name the supplier, product and captions are written into videos/queue.json after watching the clip. The Drive folder is shared by link, so files download by id with
 // no Google key. videos/queue.json holds the clips and captions, videos/state.json what was posted.
 // A clip is known by its Drive id, so it is never posted twice even if it stays in the folder.
 //
@@ -236,13 +237,19 @@ function add(id, name) {
   if (!id || !name) throw new Error('usage: videos.mjs add <drive id> "<file name>"');
   const queue = readJson("videos/queue.json");
   if (queue.some((c) => c.id === id)) return console.log(`"${name}" is already in the queue.`);
-  const clip = { id, name, added: new Date().toISOString(), ...captions(name, readJson("site/catalog.json"), readJson("ads/copy.json")) };
+  const clip = { id, name, added: new Date().toISOString() };
+  try {
+    Object.assign(clip, captions(name, readJson("site/catalog.json"), readJson("ads/copy.json")));
+  } catch (e) {
+    console.log(`No draft caption (${e.message}). Fill in supplier, product, facebook and tiktok in videos/queue.json after watching the clip.`);
+  }
   writeJson("videos/queue.json", [...queue, clip]);
   console.log(JSON.stringify(clip, null, 2));
 }
 
 // Captions may be reworded by hand in queue.json, so the rules are checked again before posting.
 export function checkCaption(clip) {
+  if (!clip.supplier || !clip.product) throw new Error("it has no supplier or caption in videos/queue.json yet");
   for (const service of config.services) {
     const text = clip[service] || "";
     if (!text.includes(new URL(config.site).host)) throw new Error(`the ${service} caption does not link the website`);
@@ -252,12 +259,14 @@ export function checkCaption(clip) {
   }
 }
 
+const unposted = (state) => readJson("videos/queue.json").filter((c) => config.services.some((s) => !state.clips[c.id]?.done[s]));
+
 async function run() {
   if (!config.enabled) return console.log("::notice::Supplier videos are switched off (videos/config.json).");
   const state = readJson("videos/state.json");
   const save = () => writeJson("videos/state.json", state);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "videos-"));
-  const waiting = readJson("videos/queue.json").filter((c) => config.services.some((s) => !state.clips[c.id]?.done[s]));
+  const waiting = unposted(state);
   console.log(`${waiting.length} clip(s) to post.`);
   if (!waiting.length) return;
 
@@ -312,23 +321,31 @@ async function run() {
 
 const OUT = path.join(ROOT, "videos/out");
 
-async function preview(id) {
+async function preview(id, name = "preview") {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "videos-"));
   const outro = await download(config.outro, path.join(dir, "outro"));
   const clip = path.join(dir, "clip.mp4");
   if (id) await download(id, clip);
   else execFileSync("ffmpeg", ["-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=1280x720:d=4:r=24", "-f", "lavfi", "-i", "sine=d=4", "-pix_fmt", "yuv420p", clip]);
   fs.mkdirSync(OUT, { recursive: true });
-  const out = path.join(OUT, "preview.mp4");
-  console.log("Outro:", JSON.stringify(probe(outro)));
+  const out = path.join(OUT, `${name}.mp4`);
+  console.log(`${name}: clip ${JSON.stringify(probe(clip))}, outro ${JSON.stringify(probe(outro))}`);
   const made = render(clip, outro, out);
-  // Four stills: two from the clip, two from the outro.
-  const cut = probe(clip).seconds;
-  const times = [cut * 0.25, cut * 0.75, cut + (made.seconds - cut) * 0.4, made.seconds - 0.3];
-  times.forEach((t, i) => execFileSync("ffmpeg", ["-y", "-v", "error", "-ss", String(t), "-i", out, "-frames:v", "1", "-vf", "scale=540:-2", path.join(OUT, `still-${i}.jpg`)]));
-  execFileSync("ffmpeg", ["-y", "-v", "error", "-i", path.join(OUT, "still-%d.jpg"), "-vf", "tile=4x1:padding=12:color=white", "-frames:v", "1", path.join(OUT, "stills.jpg")]);
+  // Ten evenly spaced stills on one sheet, the last ones from the outro.
+  execFileSync("ffmpeg", ["-y", "-v", "error", "-i", out, "-vf", `fps=${10 / made.seconds},scale=480:-2,tile=5x2:padding=8:color=white`, "-frames:v", "1", path.join(OUT, `${name}.jpg`)]);
   console.log(`Rendered ${made.width}x${made.height}, ${made.seconds.toFixed(1)}s, ${(made.bytes / 1e6).toFixed(1)} MB, audio: ${made.audio}`);
   return out;
+}
+
+// Runs on pull requests: shows what each queued clip looks like, so captions can be written from
+// the video itself. Only the first clip keeps its full video; the others keep the sheet of stills.
+async function check() {
+  const waiting = unposted(readJson("videos/state.json"));
+  if (!waiting.length) return selftest();
+  for (const [i, c] of waiting.entries()) {
+    const file = await preview(c.id, c.id);
+    if (i) fs.rmSync(file);
+  }
 }
 
 async function selftest() {
@@ -341,7 +358,7 @@ async function selftest() {
 
 if (import.meta.url === pathToFileURL(process.argv[1] || "").href) {
   const [name, ...args] = process.argv.slice(2);
-  const command = { add, run, preview, selftest }[name];
-  if (!command) { console.error("usage: videos.mjs add | run | preview | selftest"); process.exit(2); }
+  const command = { add, run, check, preview, selftest }[name];
+  if (!command) { console.error("usage: videos.mjs add | run | check | preview | selftest"); process.exit(2); }
   await command(...args);
 }
