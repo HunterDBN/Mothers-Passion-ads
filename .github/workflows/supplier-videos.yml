@@ -52,12 +52,14 @@ jobs:
           if [ "$COMMAND" = preview ] && [ -n "$CLIP" ]; then node scripts/videos.mjs preview "$CLIP"
           else node scripts/videos.mjs "$COMMAND"; fi
       - name: Keep the preview
-        if: always() && env.COMMAND != 'run'
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview
-          path: videos/out
-          retention-days: 7
+        # One throwaway commit on the video-preview branch, replaced every time.
+        if: env.COMMAND != 'run'
+        run: |
+          cd videos/out
+          git init -q -b video-preview
+          git add preview.mp4 stills.jpg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Latest video preview"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" video-preview
       - name: Remember which clips are done
         if: always() && env.COMMAND == 'run'
         run: |
