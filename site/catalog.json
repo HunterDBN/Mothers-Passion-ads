@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T16:17:23.454Z",
+ "fetched": "2026-12-28T20:36:37.966Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 176,
+   "count": 178,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -366,7 +366,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 307,
+   "count": 306,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -21825,6 +21825,29 @@
    ]
   },
   {
+   "handle": "arabic-coffee-with-cardamom-authentic-saudi-blend-100-arabica",
+   "title": "Arabic Coffee with Cardamom - Authentic Saudi blend %100 Arabica",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "11.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/arabic-coffee2.jpg?v=1788236111",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/arabic-coffee2.jpg?v=1788236111",
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/arabic-coffee.jpg?v=1788236111"
+   ],
+   "blurb": "Experience the authentic taste of traditional Arabic coffee made with 100% Arabica beans blended with cardamom . Carefully sourced from Saudi Arabia, this coffee delivers a rich aroma and smooth flavor that reflects centuries of Arabian heritage. Perfect for gatherings, hospitality, or personal enjoyment, it brings the warmth of Arabian culture to every cup. Origin: Saudi Arabia Blend: 100% Arabica coffee with cardamom Premium quality, freshly packed in Canada by Rayhana Organics Ideal for traditional brewing in a dallah or modern coffee maker",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
    "handle": "sidr-leaves-100-natural-dried-leaves-ورق-السدر",
    "title": "Sidr Leaves – 100% Natural Dried Leaves ورق السدر",
    "type": "",
@@ -22845,6 +22868,28 @@
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Kasara-size-wipes-scented.jpg?v=1788236076"
    ],
    "blurb": "Experience everyday elegance with Kasara Atelier’s signature rose-pink box, featuring 60 premium wet wipes infused with 10 distinct and luxurious scents. Each fragrance is thoughtfully represented in six individual sachets, offering a curated sensory journey in every box. Designed to cleanse, sanitize, and subtly perfume the hands, these wipes combine practicality with a refined touch. Their compact format makes them ideal for daily use, travel, or adding a hint of sophistication to any occasion. Key Features: 10 Fragrances, 60 Wipes : Enjoy a variety of scents carefully crafted for balance and freshness. Elegant & Portable : Sleek, pocket-friendly sachets perfect for on-the-go refreshment. ",
+   "points": [],
+   "howto": null,
+   "collections": [
+    "herbs"
+   ]
+  },
+  {
+   "handle": "qust-al-hindi-powder-indian-costus-root",
+   "title": "Qust al Hindi Powder - Indian Costus Root",
+   "type": "",
+   "vendor": "Rayhana Organics",
+   "tags": [
+    "Rayhana Organics",
+    "Shopify Collective"
+   ],
+   "price": "11.99",
+   "compare_at": null,
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/qust-alhindi-rayhana.jpg?v=1788236076"
+   ],
+   "blurb": "Rayhana Qust al Hindi Powder, also known as Oud al Hindi or Indian Costus Root, is a natural herbal powder with a long history of traditional use. Finely ground from carefully selected roots, it carries a warm, earthy aroma and slightly bitter taste. This versatile powder can be incorporated into herbal blends, teas, or natural lifestyle preparations. With its distinctive flavor and aroma, Qust al Hindi remains a valued ingredient in many cultural traditions. Note: Authentic Rayhana product. Packaging and images may vary depending on production batches. Information provided is for general purposes only. مسحوق القسط الهندي من رايـحانة، ويُعرف أيضًا بالعود الهندي أو جذر الكستوس الهندي، هو عشب ",
    "points": [],
    "howto": null,
    "collections": [
@@ -37699,36 +37744,6 @@
     "Vert – Naturel et moderne",
     "Rose – Féminin et lumineux",
     "Rouge – Audacieux et élégant"
-   ],
-   "howto": null,
-   "collections": [
-    "fashion"
-   ]
-  },
-  {
-   "handle": "robe-fleurie-chic",
-   "title": "Robe fleurie chic",
-   "type": "Robes",
-   "vendor": "C'est Elle",
-   "tags": [
-    "C'est Elle",
-    "Shopify Collective"
-   ],
-   "price": "65.99",
-   "compare_at": "100.00",
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_fleurie_chic.jpg?v=1788166021",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_fleurie_chic.jpg?v=1788166021",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_fleurie_chic_femme.jpg?v=1788166021",
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Robe_fleurie.jpg?v=1788166021"
-   ],
-   "blurb": "Robe fleurie chic femme Apportez une touche de fraîcheur et d’élégance à votre garde-robe avec cette robe fleurie chic à étages pour femme. Son imprimé floral vibrant attire immédiatement le regard et ajoute une allure féminine et raffinée à chaque tenue. Grâce à sa coupe fluide et confortable, cette robe devient rapidement un essentiel pour la saison printemps-été. Confectionnée dans un tissu léger 100 % polyester, cette robe florale chic assure un confort agréable toute la journée. Sa silhouette ample flatte plusieurs morphologies tout en offrant une grande liberté de mouvement. Les manches 3/4 apportent une touche sophistiquée et permettent une transition parfaite entre les saisons. Les é",
-   "points": [
-    "Tissu léger et confortable",
-    "100 % polyester",
-    "Coupe ample et flatteuse",
-    "Imprimé floral élégant et tendance",
-    "Manches 3/4 féminines"
    ],
    "howto": null,
    "collections": [
