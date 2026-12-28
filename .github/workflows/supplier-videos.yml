@@ -7,6 +7,8 @@ on:
   push:
     branches: [main]
     paths: [videos/queue.json, videos/config.json]
+  pull_request: # changes to the video code are tested first; nothing is posted
+    paths: [scripts/videos.mjs, .github/workflows/supplier-videos.yml]
   schedule:
     - cron: "37 */2 * * *" # clips that were waiting for room in Buffer's queue
   workflow_dispatch:
@@ -30,11 +32,11 @@ concurrency:
 jobs:
   videos:
     # Posting only ever happens from main, so a side branch can't post a clip twice.
-    if: github.ref_name == 'main' || inputs.command != 'run'
+    if: github.ref_name == 'main' || github.event_name == 'pull_request' || inputs.command != 'run'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      COMMAND: ${{ inputs.command || 'run' }}
+      COMMAND: ${{ github.event_name == 'pull_request' && 'selftest' || inputs.command || 'run' }}
       CLIP: ${{ inputs.clip }}
     steps:
       - uses: actions/checkout@v4
