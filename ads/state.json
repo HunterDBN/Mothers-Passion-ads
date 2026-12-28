@@ -1,62 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-20 07:00": {
-      "ad": "g0185-xmas-legacy-solid-wood-dresser",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 09:00": {
-      "ad": "g0186-xmas-dog-gabana-dog-tee-casual-dog-shirt",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 11:00": {
-      "ad": "g0180-xone-harmony-solid-wood-bed-frame",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 13:00": {
-      "ad": "g0188-xmas-lilac-easter-bunny-dress-easter-dog-dres",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 15:00": {
-      "ad": "g0184-xcar-fur-baby-fits",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 17:00": {
-      "ad": "g0189-xmas-harmony-solid-wood-nightstand",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 19:00": {
-      "ad": "g0191-xmas-hairmes-bone-plush-toy-luxury-plush-dog-",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-20 21:00": {
-      "ad": "g0192-xmas-pochette-de-soir",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-21 07:00": {
       "ad": "g0193-xmas-easter-bunny-bandana-festive-luxury-dog-",
       "done": [
@@ -514,11 +458,16 @@
     },
     "2026-12-29 12:15": {
       "ad": "g0110-exp-energy-tea-citrus-rose-herbal-blend",
-      "done": []
+      "done": [
+        "tiktok"
+      ]
     },
     "2026-12-29 15:30": {
       "ad": "g0119-car-kitchen-1",
-      "done": []
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
     },
     "2026-12-29 17:30": {
       "ad": "g0124-cat-new-age-beauty-technology",
@@ -529,7 +478,9 @@
     },
     "2026-12-29 20:30": {
       "ad": "g0111-exp-jardin-italian-umbrella-br-210-cm-diamet",
-      "done": []
+      "done": [
+        "facebook"
+      ]
     },
     "2026-12-30 07:30": {
       "ad": "g0112-exp-wall-mounted-cat-hammock-felt-replacemen",
