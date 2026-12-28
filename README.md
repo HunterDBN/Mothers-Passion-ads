@@ -35,3 +35,14 @@ New posts are generated automatically from the live store instead of hand-made C
 - Buffer allows up to 10 images per post on Facebook and TikTok; a carousel counts as one of the 10 scheduled posts per channel on the free plan.
 - `scripts/buffer.mjs fill` posts generated ads first (`ads/generated.json`), falling back to the original Canva ads in `ads/ads.json`.
 - "Render sample ads" (ads-samples.yml) renders a preview batch into `ads/samples/` whenever the templates or wording change.
+
+## Supplier videos
+
+Clips go in the Drive folder "Supplier clips", named `Supplier - Product.mp4`. Once a day Claude lists the folder, adds new clips to
+`videos/queue.json` with a caption (`node scripts/videos.mjs add <drive id> "<file name>"`) and merges that change. The push starts
+`.github/workflows/supplier-videos.yml`, which downloads each clip, adds the outro, renders 1080x1920 under 100 MB, uploads the file to
+Buffer and schedules it on Facebook and TikTok. Every clip is posted (no daily cap), spread over the times in `videos/config.json`.
+
+- `videos/state.json` remembers posted clips by Drive id, so a clip left in the folder is never posted twice.
+- While videos are on, image ads fill at most 7 of Buffer's 10 places per channel (`image_queue_cap`), leaving room for videos.
+- `videos/config.json`: `enabled` turns it all on or off, `outro` is the Drive id of the outro.

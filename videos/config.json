@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "site": "https://amotherspassion.ca",
+  "outro": "1PWHcJ4CUBKyMFyFSmuwcu5FTII5iM_2Z",
+  "services": ["facebook", "tiktok"],
+  "slots": ["19:00", "10:00", "14:00", "21:30", "11:00", "16:30", "09:00", "13:15", "18:30", "22:15"],
+  "image_queue_cap": 7,
+  "buffer_queue_limit": 10,
+  "hashtags": "#AMothersPassion #MomLife #HealthyMomHappyHome"
+}

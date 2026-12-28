@@ -248,6 +248,11 @@ async function fill(daysArg) {
   const now = Date.now();
   let created = 0;
   let limitHit = null;
+  // While supplier videos are on (scripts/videos.mjs), leave them some of Buffer's 10 queue places per channel.
+  const videos = readJson("videos/config.json");
+  const cap = videos.enabled ? videos.image_queue_cap : Infinity;
+  const queued = {};
+  if (!DRY && videos.enabled) for (const p of await scheduledPosts(channels)) queued[p.channelId] = (queued[p.channelId] || 0) + 1;
   let lastCovered = null;
   const failures = [];
 
@@ -310,9 +315,14 @@ async function fill(daysArg) {
       for (const ch of pending) {
         const label = `${key} ${TZ} -> ${ch.service}:${ch.name} :: ${ad.id}`;
         if (DRY) { console.log(`[dry] ${label}`); entry.done.push(ch.service); continue; }
+        if ((queued[ch.id] || 0) >= cap) {
+          limitHit = `${ch.service}: keeping ${10 - cap} places free for supplier videos`;
+          break outer;
+        }
         try {
           const id = await createPost(ch, text, imageUrl, due);
           entry.done.push(ch.service);
+          queued[ch.id] = (queued[ch.id] || 0) + 1;
           created += 1;
           console.log(`Scheduled ${label} (post ${id})`);
         } catch (e) {
