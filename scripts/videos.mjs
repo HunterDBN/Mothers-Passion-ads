@@ -10,6 +10,7 @@
 // A clip named "Supplier - Product.mp4" gets a draft caption from site/catalog.json. For any other
 // name the supplier, product and captions are written into videos/queue.json after watching the clip. The Drive folder is shared by link, so files download by id with
 // no Google key. videos/queue.json holds the clips and captions, videos/state.json what was posted.
+// In queue.json, `skip` (a reason) keeps a clip from ever posting, and `end` cuts it at that second.
 // A clip is known by its Drive id, so it is never posted twice even if it stays in the folder.
 //
 // Env: BUFFER_ACCESS_TOKEN (run, selftest).
@@ -42,10 +43,12 @@ function probe(file) {
 }
 
 // Clip + outro as one 1080x1920 H.264 MP4. Anything not already 9:16 is fitted whole over a
-// blurred copy of itself, so nothing is cropped away. The outro has no website on it, so
+// blurred copy of itself, so nothing is cropped away. `end` cuts the clip
+// there, for clips that already carry another brand's outro. The outro has no website on it, so
 // config.outro_overlay (a transparent 1080x1920 PNG) adds it, inside the area the apps never cover. Silent inputs get a silent audio track.
-export function render(clip, outro, out) {
+export function render(clip, outro, out, end) {
   const inputs = [clip, outro].map(probe);
+  if (end) inputs[0].seconds = Math.min(inputs[0].seconds, end);
   const seconds = inputs[0].seconds + inputs[1].seconds;
   if (inputs[1].seconds > 10) throw new Error(`the outro is ${inputs[1].seconds.toFixed(1)}s long; it should be 3 to 5 seconds`);
   if (!(seconds <= MAX_SECONDS)) throw new Error(`the finished video would be ${Math.round(seconds)}s; the limit is ${MAX_SECONDS}s`);
@@ -61,7 +64,7 @@ export function render(clip, outro, out) {
       : `anullsrc=r=48000:cl=stereo,atrim=duration=${inputs[i].seconds}[s${i}]`;
   const graph = [video(0), video(1), audio(0), audio(1), "[v0][s0][v1][s1]concat=n=2:v=1:a=1[v][a]"].join(";");
   execFileSync("ffmpeg", [
-    "-y", "-v", "error", "-i", clip, "-i", outro, "-i", path.join(ROOT, config.outro_overlay), "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
+    "-y", "-v", "error", "-t", String(inputs[0].seconds), "-i", clip, "-i", outro, "-i", path.join(ROOT, config.outro_overlay), "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", `${kbps}k`, "-bufsize", `${kbps * 2}k`,
     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out,
   ], { stdio: ["ignore", "inherit", "inherit"] });
@@ -259,7 +262,7 @@ export function checkCaption(clip) {
   }
 }
 
-const unposted = (state) => readJson("videos/queue.json").filter((c) => config.services.some((s) => !state.clips[c.id]?.done[s]));
+const unposted = (state) => readJson("videos/queue.json").filter((c) => !c.skip && config.services.some((s) => !state.clips[c.id]?.done[s]));
 
 async function run() {
   if (!config.enabled) return console.log("::notice::Supplier videos are switched off (videos/config.json).");
@@ -289,7 +292,7 @@ async function run() {
       if (!clip.asset) {
         outro ||= await download(config.outro, path.join(dir, "outro"));
         const src = await download(id, path.join(dir, id)), out = path.join(dir, `${id}.mp4`);
-        const made = render(src, outro, out);
+        const made = render(src, outro, out, entry.end);
         clip.asset = await uploadToBuffer(out, `${id}.mp4`, channels[0].org);
         clip.seconds = Math.round(made.seconds);
         fs.rmSync(src); fs.rmSync(out);
@@ -321,7 +324,7 @@ async function run() {
 
 const OUT = path.join(ROOT, "videos/out");
 
-async function preview(id, name = "preview") {
+async function preview(id, name = "preview", end = undefined) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "videos-"));
   const outro = await download(config.outro, path.join(dir, "outro"));
   const clip = path.join(dir, "clip.mp4");
@@ -330,7 +333,7 @@ async function preview(id, name = "preview") {
   fs.mkdirSync(OUT, { recursive: true });
   const out = path.join(OUT, `${name}.mp4`);
   console.log(`${name}: clip ${JSON.stringify(probe(clip))}, outro ${JSON.stringify(probe(outro))}`);
-  const made = render(clip, outro, out);
+  const made = render(clip, outro, out, end);
   // Ten evenly spaced stills on one sheet, the last ones from the outro.
   execFileSync("ffmpeg", ["-y", "-v", "error", "-i", out, "-vf", `fps=${10 / made.seconds},scale=480:-2,tile=5x2:padding=8:color=white`, "-frames:v", "1", path.join(OUT, `${name}.jpg`)]);
   console.log(`Rendered ${made.width}x${made.height}, ${made.seconds.toFixed(1)}s, ${(made.bytes / 1e6).toFixed(1)} MB, audio: ${made.audio}`);
@@ -343,7 +346,7 @@ async function check() {
   const waiting = unposted(readJson("videos/state.json"));
   if (!waiting.length) return selftest();
   for (const [i, c] of waiting.entries()) {
-    const file = await preview(c.id, c.id);
+    const file = await preview(c.id, c.id, c.end);
     if (i) fs.rmSync(file);
   }
 }
