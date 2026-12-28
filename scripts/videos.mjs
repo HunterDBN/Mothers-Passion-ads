@@ -41,7 +41,8 @@ function probe(file) {
 }
 
 // Clip + outro as one 1080x1920 H.264 MP4. Anything not already 9:16 is fitted whole over a
-// blurred copy of itself, so nothing is cropped away. Silent inputs get a silent audio track.
+// blurred copy of itself, so nothing is cropped away. The outro has no website on it, so
+// config.outro_overlay (a transparent 1080x1920 PNG) adds it, inside the area the apps never cover. Silent inputs get a silent audio track.
 export function render(clip, outro, out) {
   const inputs = [clip, outro].map(probe);
   const seconds = inputs[0].seconds + inputs[1].seconds;
@@ -52,14 +53,14 @@ export function render(clip, outro, out) {
     `[${i}:v:0]split[a${i}][b${i}];` +
     `[a${i}]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,gblur=sigma=10,scale=1080:1920,setsar=1[bg${i}];` +
     `[b${i}]scale=1080:1920:force_original_aspect_ratio=decrease,setsar=1[fg${i}];` +
-    `[bg${i}][fg${i}]overlay=(W-w)/2:(H-h)/2,fps=30,format=yuv420p[v${i}]`;
+    `[bg${i}][fg${i}]overlay=(W-w)/2:(H-h)/2,fps=30${i === 1 ? "[card];[card][2:v]overlay=0:0" : ""},format=yuv420p[v${i}]`;
   const audio = (i) =>
     inputs[i].audio
       ? `[${i}:a:0]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=duration=${inputs[i].seconds}[s${i}]`
       : `anullsrc=r=48000:cl=stereo,atrim=duration=${inputs[i].seconds}[s${i}]`;
   const graph = [video(0), video(1), audio(0), audio(1), "[v0][s0][v1][s1]concat=n=2:v=1:a=1[v][a]"].join(";");
   execFileSync("ffmpeg", [
-    "-y", "-v", "error", "-i", clip, "-i", outro, "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
+    "-y", "-v", "error", "-i", clip, "-i", outro, "-i", path.join(ROOT, config.outro_overlay), "-filter_complex", graph, "-map", "[v]", "-map", "[a]",
     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", `${kbps}k`, "-bufsize", `${kbps * 2}k`,
     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out,
   ], { stdio: ["ignore", "inherit", "inherit"] });
