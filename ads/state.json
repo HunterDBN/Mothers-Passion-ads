@@ -465,7 +465,10 @@
     },
     "2026-12-31 07:30": {
       "ad": "g0115-exp-pro-3600",
-      "done": []
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
     },
     "2026-12-31 12:15": {
       "ad": "g0116-exp-kivo-mask-replacement-straps",
