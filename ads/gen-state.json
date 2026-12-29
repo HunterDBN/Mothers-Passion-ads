@@ -1,7 +1,7 @@
 {
-  "count": 284,
-  "col_i": 14,
-  "cat_i": 14,
+  "count": 301,
+  "col_i": 8,
+  "cat_i": 15,
   "used": [
     "birthday-cake-bath-bomb",
     "teepee-hideout-deluxe-2-level-cat-tree",
@@ -207,10 +207,23 @@
     "mizu-cutting-board",
     "snake-eyes-large",
     "orion-edge-2",
-    "digital-product-3"
+    "digital-product-3",
+    "blisspod-malmo-all-in-one-infrared-red-light-therapy-premium-sauna-low-emf-led-chromotherapy-2-person",
+    "books-bath-bomb",
+    "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear",
+    "pyjama-short-t-shirt",
+    "phase-09-top-tactical-beige",
+    "unicorn-poop-bath-dust",
+    "geometric-soy-pillar-candle-sculptural-home-decor",
+    "noba-zero-cat-litter-waste-management-system",
+    "merry-christmas-reindeer-dog-hoodie-cozy-red-white-holiday-sweater",
+    "day-of-the-dead-pot",
+    "bird-of-paradise",
+    "blackberry-citrus-herbal-tea-rayhana-organics-dried-fruit-blossoms",
+    "freds-armchair"
   ],
-  "prod_n": 419,
-  "car_i": 34,
+  "prod_n": 444,
+  "car_i": 37,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -366,19 +379,31 @@
       "womens-printed-3d-effect-knitted-cardigan-coat",
       "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
       "womens-lightweight-hooded-windbreaker",
-      "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear"
+      "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear",
+      "women-s-loose-button-front-cardigan-solid-color-casual-knit-sweater",
+      "men-s-outdoor-tactical-combat-boots-waterproof-hiking-work-boots-with-ankle-support",
+      "women-s-wool-blend-short-jacket-round-neck-solid-color-casual-lightweight-coat",
+      "women-s-printed-knit-cardigan-sweater-with-buttons-casual-long-sleeve-patterned-pullover"
     ],
     "fashion": [
       "breakfast-ball-snapback",
       "womens-printed-3d-effect-knitted-cardigan-coat",
       "robe-a-bretelles",
-      "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket"
+      "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
+      "robe-casual",
+      "womens-lightweight-hooded-windbreaker",
+      "robe-col-roule",
+      "women-s-long-cardigan-sweater-coat-solid-color-loose-fit-casual-knit-outerwear"
     ],
     "womens-fitness": [
       "apexmode-oversized-t-shirt-tactical-beige",
       "lockfem_05-hoodie-storm-rose",
       "silencer-09-oversize-tee-tactical-beige",
-      "ctrlform_01-full-zip-top-alpha-forest"
+      "ctrlform_01-full-zip-top-alpha-forest",
+      "rawline_00-vest-rouge-green",
+      "alpha-protocol-trouser-war-black",
+      "rawline_00-vest-tactical-beige",
+      "phase-09-top-iron-forest"
     ],
     "beauty-1": [
       "birthday-cake-bath-bomb",
@@ -388,9 +413,9 @@
     ]
   },
   "info_n": 10,
-  "tier": "low",
+  "tier": "high",
   "tip_i": 3,
-  "single_n": 13,
+  "single_n": 16,
   "xcar_i": 19,
   "xcar_used": {
     "herbs": [
