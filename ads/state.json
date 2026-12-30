@@ -444,17 +444,27 @@
     },
     "2027-01-01 07:30": {
       "ad": "g0263-car-partner-promo-check-out-digital-book-lib",
-      "done": []
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
     },
     "2027-01-01 12:15": {
       "ad": "g0264-xyon-nourish-perfecting-hair-oil-for-wom",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-01 15:30": {
+      "ad": "g0280-car-technology",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
     "single": 41,
-    "carousel": 19,
+    "carousel": 20,
     "info": 6,
     "explain": 18,
     "xmas": 96,
