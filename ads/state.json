@@ -423,15 +423,29 @@
     },
     "2027-01-02 07:30": {
       "ad": "g0277-exp-mizu-cutting-board",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-02 12:15": {
+      "ad": "g0278-exp-snake-eyes-large",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-02 15:30": {
+      "ad": "g0281-car-trending-deals-1",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
     "single": 42,
-    "carousel": 20,
+    "carousel": 21,
     "info": 6,
-    "explain": 20,
+    "explain": 21,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
