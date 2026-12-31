@@ -4049,6 +4049,25 @@
       "ref": "technology",
       "template": "grid",
       "style": 3
+    },
+    {
+      "id": "g0301-car-beauty-1",
+      "slot": "carousel",
+      "image": "gen/g0301-car-beauty-1-1.jpg",
+      "images": [
+        "gen/g0301-car-beauty-1-1.jpg",
+        "gen/g0301-car-beauty-1-2.jpg",
+        "gen/g0301-car-beauty-1-3.jpg",
+        "gen/g0301-car-beauty-1-4.jpg",
+        "gen/g0301-car-beauty-1-5.jpg",
+        "gen/g0301-car-beauty-1-6.jpg"
+      ],
+      "caption": "Beauty That Feels Like Self-Care 💗 Swipe through our picks, from $19.00 to $449.00 CAD:\n\n• Grapefruit+ Spearmint Magnesium Bath Soak: $19.00 CAD\n• AnteAGE MD Biosome Serum: $299.00 CAD\n• Eucalyptus + Peppermint Magnesium Bath Soak: $19.00 CAD\n• AnteAGE MD Biosome System Serum + Accelerator: $449.00 CAD\n\nShop them all at amotherspassion.ca/collections/beauty-1",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "carousel",
+      "ref": "beauty-1",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

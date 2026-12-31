@@ -1,5 +1,5 @@
 {
-  "count": 301,
+  "count": 302,
   "col_i": 8,
   "cat_i": 15,
   "used": [
@@ -222,8 +222,8 @@
     "blackberry-citrus-herbal-tea-rayhana-organics-dried-fruit-blossoms",
     "freds-armchair"
   ],
-  "prod_n": 444,
-  "car_i": 37,
+  "prod_n": 448,
+  "car_i": 38,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -409,7 +409,11 @@
       "birthday-cake-bath-bomb",
       "xyon-nourish-perfecting-hair-oil-for-women",
       "vanilla-eclipse-bath-bomb",
-      "xyon-revitalize-hair-boosting-serum-for-women"
+      "xyon-revitalize-hair-boosting-serum-for-women",
+      "grapefruit-spearmint-magnesium-bath-soak",
+      "anteage-md-biosome-serum",
+      "eucalyptus-peppermint-magnesium-bath-soak",
+      "anteage-md-biosome-system-serum-accelerator"
     ]
   },
   "info_n": 10,
