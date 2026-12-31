@@ -4068,6 +4068,35 @@
       "ref": "beauty-1",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0302-exp-la-ciato-argent",
+      "slot": "explain",
+      "image": "gen/g0302-exp-la-ciato-argent-1.jpg",
+      "images": [
+        "gen/g0302-exp-la-ciato-argent-1.jpg",
+        "gen/g0302-exp-la-ciato-argent-2.jpg",
+        "gen/g0302-exp-la-ciato-argent-3.jpg",
+        "gen/g0302-exp-la-ciato-argent-4.jpg",
+        "gen/g0302-exp-la-ciato-argent-5.jpg"
+      ],
+      "caption": "La Ciato Argent ✨\n\nWhat it does: Bague délicate et détaillée, entrecroisée. Légère et solide elle s'agencera bien à vos autres bagues ou se porte seule aussi.\n\nHow to use it:\n1. Pair it with a simple neckline or everyday outfit.\n2. Layer it with your favourites for a fuller look.\n3. Store it dry and away from perfume to keep it shining.\n\nWhy you'll love it:\n• Enlevez votre bijou lors d’activités qui pourraient le tirer ou l’accrocher.\n• Vous pouvez nettoyer votre bijou avec une lingette tous les quelques mois pour le garder brillant et neuf.\n• An easy everyday piece that feels special.\n\n$30.00 CAD at amotherspassion.ca/products/la-ciato-argent",
+      "tags": "#JewelryLover #GiftsForHer",
+      "kind": "explain",
+      "ref": "la-ciato-argent",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0303-hatsukokoro-hikari-sld-gyuto-210-mm",
+      "slot": "single",
+      "image": "gen/g0303-hatsukokoro-hikari-sld-gyuto-210-mm.jpg",
+      "caption": "Hatsukokoro Hikari SLD Gyuto 210 mm ✨\n\nBeautiful pieces for the heart of your home.\n\n$194.95 CAD\n\nShop now at amotherspassion.ca/products/hatsukokoro-hikari-sld-gyuto-210-mm",
+      "tags": "#KitchenEssentials #HomeCooking",
+      "kind": "product",
+      "ref": "hatsukokoro-hikari-sld-gyuto-210-mm",
+      "template": "hero",
+      "style": 3
     }
   ]
 }
