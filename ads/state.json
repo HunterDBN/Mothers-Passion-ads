@@ -458,15 +458,29 @@
     },
     "2027-01-01 15:30": {
       "ad": "g0280-car-technology",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-01 17:30": {
+      "ad": "g0282-cat-partner-promo-check-out-digital-book-lib",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-01 20:30": {
+      "ad": "g0276-exp-ocina",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 41,
+    "single": 42,
     "carousel": 20,
     "info": 6,
-    "explain": 18,
+    "explain": 19,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
