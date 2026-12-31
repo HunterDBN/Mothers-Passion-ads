@@ -1,62 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-23 07:00": {
-      "ad": "g0209-xmas-robe-frou-frou",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 09:00": {
-      "ad": "g0210-xmas-summer-walking-shoes-for-dogs-lightweigh",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 11:00": {
-      "ad": "g0203-xone-elara-solid-wood-tv-stand",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 13:00": {
-      "ad": "g0212-xmas-savana-single-drawer-solid-wood-nightsta",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 15:00": {
-      "ad": "g0205-xcar-home-furniture-bed-light",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 17:00": {
-      "ad": "g0213-xmas-robe-de-nuit-polaire",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 19:00": {
-      "ad": "g0215-xmas-valentine-hearts-dog-tee-cute-love-print",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-23 21:00": {
-      "ad": "g0216-xmas-baby-kids-natural-soap-gentle-olive-oil-",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-24 07:00": {
       "ad": "g0217-xmas-sierra-deluxe-solid-wood-bed-frame",
       "done": [
@@ -472,6 +416,13 @@
     },
     "2027-01-01 20:30": {
       "ad": "g0276-exp-ocina",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-02 07:30": {
+      "ad": "g0277-exp-mizu-cutting-board",
       "done": []
     }
   },
@@ -480,7 +431,7 @@
     "single": 42,
     "carousel": 20,
     "info": 6,
-    "explain": 19,
+    "explain": 20,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
