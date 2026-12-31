@@ -4097,6 +4097,24 @@
       "ref": "hatsukokoro-hikari-sld-gyuto-210-mm",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0304-exp-mully-snapback-white",
+      "slot": "explain",
+      "image": "gen/g0304-exp-mully-snapback-white-1.jpg",
+      "images": [
+        "gen/g0304-exp-mully-snapback-white-1.jpg",
+        "gen/g0304-exp-mully-snapback-white-2.jpg",
+        "gen/g0304-exp-mully-snapback-white-3.jpg",
+        "gen/g0304-exp-mully-snapback-white-4.jpg",
+        "gen/g0304-exp-mully-snapback-white-5.jpg"
+      ],
+      "caption": "Mully Snapback ✨\n\nWhat it does: The Mully White Snapback is designed for golfers who want clean style with personality. Lightweight and versatile, the Mully Snapback pairs easily with modern golf apparel while maintaining a timeless look on and off the course.\n\nHow to use it:\n1. Check the size chart for the best fit.\n2. Wear it on its own or layer it up.\n3. Wash cold and hang dry to keep its shape.\n\nWhy you'll love it:\n• Comfortable, well-made basics he'll reach for.\n• An easy gift for the guys in your life.\n• Quality fabrics that last.\n\n$34.99 CAD at amotherspassion.ca/products/mully-snapback-white",
+      "tags": "#MensStyle #GiftsForHim",
+      "kind": "explain",
+      "ref": "mully-snapback-white",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
