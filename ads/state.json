@@ -402,15 +402,29 @@
     },
     "2027-01-03 07:30": {
       "ad": "g0284-exp-blisspod-malmo-all-in-one-infrared-red-l",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-03 12:15": {
+      "ad": "g0285-exp-books-bath-bomb",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-03 15:30": {
+      "ad": "g0295-car-womens-fancy-dress",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
     "single": 43,
-    "carousel": 21,
+    "carousel": 22,
     "info": 6,
-    "explain": 23,
+    "explain": 24,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
