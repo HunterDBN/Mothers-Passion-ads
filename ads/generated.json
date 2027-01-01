@@ -4152,6 +4152,35 @@
       "ref": "candles-self-care",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0307-exp-kivo-black-out-eye-guards",
+      "slot": "explain",
+      "image": "gen/g0307-exp-kivo-black-out-eye-guards-1.jpg",
+      "images": [
+        "gen/g0307-exp-kivo-black-out-eye-guards-1.jpg",
+        "gen/g0307-exp-kivo-black-out-eye-guards-2.jpg",
+        "gen/g0307-exp-kivo-black-out-eye-guards-3.jpg",
+        "gen/g0307-exp-kivo-black-out-eye-guards-4.jpg",
+        "gen/g0307-exp-kivo-black-out-eye-guards-5.jpg"
+      ],
+      "caption": "Kivo Black-Out Eye Guards ✨\n\nWhat it does: Designed to replace our standard white eye guards, they ensure comfort and safety without compromising the effectiveness of your Kivo Elite Mask treatment.\n\nHow to use it:\n1. Charge it fully before first use.\n2. Follow the quick-start guide to set it up.\n3. Use it daily to make life a bit easier.\n\nWhy you'll love it:\n• Smart tech that simplifies busy days.\n• Easy to use, no tech skills needed.\n• A practical gift anyone will use.\n\n$17.95 CAD at amotherspassion.ca/products/kivo-black-out-eye-guards",
+      "tags": "#WellnessTech #Sauna #Recovery",
+      "kind": "explain",
+      "ref": "kivo-black-out-eye-guards",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0308-the-hammock-scratchable-cat-house",
+      "slot": "single",
+      "image": "gen/g0308-the-hammock-scratchable-cat-house.jpg",
+      "caption": "The Hammock Scratchable Cat House ✨\n\nOne of our most-loved finds right now.\n\n$139.99 CAD\n\nShop now at amotherspassion.ca/products/the-hammock-scratchable-cat-house",
+      "tags": "#TrendingNow #Deals",
+      "kind": "product",
+      "ref": "the-hammock-scratchable-cat-house",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

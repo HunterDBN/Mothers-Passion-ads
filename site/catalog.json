@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T12:08:43.556Z",
+ "fetched": "2027-01-01T12:34:10.598Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -366,7 +366,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 305,
+   "count": 306,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -34224,6 +34224,34 @@
     "Manches : Courtes, parfaitement adaptées aux saisons chaudes et agréables.",
     "Couleurs : Ton dominant sombre et clair, une alliance intemporelle à adopter sans hésitation.",
     "Détail pratique : Poches latérales discrètes intégrées, alliant fonctionnalité et esthétique."
+   ],
+   "howto": null,
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
+   "handle": "pyjama-detente-femme",
+   "title": "Pyjama détente femme",
+   "type": "Pyjamas",
+   "vendor": "C'est Elle",
+   "tags": [
+    "C'est Elle",
+    "Shopify Collective"
+   ],
+   "price": "14.99",
+   "compare_at": "45.00",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pyjama_detente_femme.jpg?v=1788166021",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pyjama_detente_femme.jpg?v=1788166021"
+   ],
+   "blurb": "Pyjama détente femme Wondering DREAMS Le pyjama détente femme Wondering DREAMS est conçu pour les femmes recherchant le confort absolu à la maison, au chalet ou en vacance. Il se compose de deux pièces : un haut ample et un pantalon style jogger . Idéal pour se relaxer et se détendre. Un vêtement pour dormir et se prélasser. Que ce soit devant la cheminée ou pour la détente en regardant un film en famille. Le pyjama détente femme combine 76 % rayonne, 20 % polyester et 4 % spandex , offrant douceur et légère extensibilité. Le tissu est léger, respirant et agréable sur la peau. Il permet de bouger librement tout en restant confortable. La coupe du haut est ample pour plus de liberté, tandis q",
+   "points": [
+    "Deux pièces : haut ample et pantalon jogger.",
+    "Tissu doux et extensible : 76 % rayonne, 20 % polyester, 4 % spandex.",
+    "Couleur grise classique et élégante.",
+    "Confort optimal pour cocooning et détente.",
+    "Fabriqué en Chine avec soin."
    ],
    "howto": null,
    "collections": [

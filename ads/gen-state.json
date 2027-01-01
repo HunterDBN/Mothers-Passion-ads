@@ -1,6 +1,6 @@
 {
-  "count": 307,
-  "col_i": 13,
+  "count": 309,
+  "col_i": 16,
   "cat_i": 15,
   "used": [
     "birthday-cake-bath-bomb",
@@ -221,9 +221,11 @@
     "la-ciato-argent",
     "hatsukokoro-hikari-sld-gyuto-210-mm",
     "mully-snapback-white",
-    "pro-600"
+    "pro-600",
+    "kivo-black-out-eye-guards",
+    "the-hammock-scratchable-cat-house"
   ],
-  "prod_n": 456,
+  "prod_n": 458,
   "car_i": 39,
   "car_used": {
     "candles-self-care": [
@@ -424,7 +426,7 @@
   "info_n": 10,
   "tier": "high",
   "tip_i": 3,
-  "single_n": 17,
+  "single_n": 18,
   "xcar_i": 19,
   "xcar_used": {
     "herbs": [
