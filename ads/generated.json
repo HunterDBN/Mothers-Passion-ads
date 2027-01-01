@@ -4181,6 +4181,24 @@
       "ref": "the-hammock-scratchable-cat-house",
       "template": "hero",
       "style": 3
+    },
+    {
+      "id": "g0309-exp-pyjama-detente-femme",
+      "slot": "explain",
+      "image": "gen/g0309-exp-pyjama-detente-femme-1.jpg",
+      "images": [
+        "gen/g0309-exp-pyjama-detente-femme-1.jpg",
+        "gen/g0309-exp-pyjama-detente-femme-2.jpg",
+        "gen/g0309-exp-pyjama-detente-femme-3.jpg",
+        "gen/g0309-exp-pyjama-detente-femme-4.jpg",
+        "gen/g0309-exp-pyjama-detente-femme-5.jpg"
+      ],
+      "caption": "Pyjama détente femme ✨\n\nWhat it does: Idéal pour se relaxer et se détendre. Un vêtement pour dormir et se prélasser. Que ce soit devant la cheminée ou pour la détente en regardant un film en famille.\n\nHow to use it:\n1. Check the size chart for your best fit.\n2. Style it with jeans or layer it up.\n3. Wash gently to keep it looking new.\n\nWhy you'll love it:\n• Deux pièces : haut ample et pantalon jogger.\n• Tissu doux et extensible : 76 % rayonne, 20 % polyester, 4 % spandex.\n• Comfortable style for real mom life.\n\n$14.99 CAD (was $45.00) at amotherspassion.ca/products/pyjama-detente-femme",
+      "tags": "#MomStyle #WomensFashion",
+      "kind": "explain",
+      "ref": "pyjama-detente-femme",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

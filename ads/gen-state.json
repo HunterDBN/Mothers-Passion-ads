@@ -1,6 +1,6 @@
 {
-  "count": 309,
-  "col_i": 16,
+  "count": 310,
+  "col_i": 18,
   "cat_i": 15,
   "used": [
     "birthday-cake-bath-bomb",
@@ -223,9 +223,10 @@
     "mully-snapback-white",
     "pro-600",
     "kivo-black-out-eye-guards",
-    "the-hammock-scratchable-cat-house"
+    "the-hammock-scratchable-cat-house",
+    "pyjama-detente-femme"
   ],
-  "prod_n": 458,
+  "prod_n": 459,
   "car_i": 39,
   "car_used": {
     "candles-self-care": [
@@ -424,7 +425,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "high",
+  "tier": "low",
   "tip_i": 3,
   "single_n": 18,
   "xcar_i": 19,
