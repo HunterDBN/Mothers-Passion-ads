@@ -437,15 +437,29 @@
     },
     "2027-01-02 15:30": {
       "ad": "g0281-car-trending-deals-1",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-02 17:30": {
+      "ad": "g0283-digital-product-3",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-02 20:30": {
+      "ad": "g0279-exp-orion-edge-2",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 42,
+    "single": 43,
     "carousel": 21,
     "info": 6,
-    "explain": 21,
+    "explain": 22,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
