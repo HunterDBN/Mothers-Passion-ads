@@ -4115,6 +4115,43 @@
       "ref": "mully-snapback-white",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0305-exp-pro-600",
+      "slot": "explain",
+      "image": "gen/g0305-exp-pro-600-1.jpg",
+      "images": [
+        "gen/g0305-exp-pro-600-1.jpg",
+        "gen/g0305-exp-pro-600-2.jpg",
+        "gen/g0305-exp-pro-600-3.jpg",
+        "gen/g0305-exp-pro-600-4.jpg",
+        "gen/g0305-exp-pro-600-5.jpg"
+      ],
+      "caption": "Pro 600 ✨\n\nWhat it does: Twice the reach of the Pro 300 — built for the shoulders, the lower back, the knees and hips after a long day. Flexible mounting — Two Way Stand, Floor Stand, or door — and expands into a 1200, 1500, 2400, or 3000.\n\nHow to use it:\n1. Start on clean, dry skin.\n2. Glide the device slowly over each area as directed.\n3. Use a few times a week for best results.\n\nWhy you'll love it:\n• 120 medical-grade LEDs — twice the output of the Pro 300.\n• 25-inch treatment field for targeted and moderate zones.\n• Spa-style results at home.\n\n$1,099.00 CAD at amotherspassion.ca/products/pro-600",
+      "tags": "#BeautyTech #RedLightTherapy #AtHomeSpa",
+      "kind": "explain",
+      "ref": "pro-600",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0306-car-candles-self-care",
+      "slot": "carousel",
+      "image": "gen/g0306-car-candles-self-care-1.jpg",
+      "images": [
+        "gen/g0306-car-candles-self-care-1.jpg",
+        "gen/g0306-car-candles-self-care-2.jpg",
+        "gen/g0306-car-candles-self-care-3.jpg",
+        "gen/g0306-car-candles-self-care-4.jpg",
+        "gen/g0306-car-candles-self-care-5.jpg",
+        "gen/g0306-car-candles-self-care-6.jpg"
+      ],
+      "caption": "Light a Candle. Take a Breath. 💗 Swipe through our picks, from $19.00 to $889.00 CAD:\n\n• Grapefruit+ Spearmint Magnesium Bath Soak: $19.00 CAD\n• Foreo FAQ™102 RF Radio Frequency EMS & LED: $889.00 CAD\n• Eucalyptus + Peppermint Magnesium Bath Soak: $19.00 CAD\n• Alastin HydraTint Pro Mineral Broad Spectrum: $97.00 CAD\n\nShop them all at amotherspassion.ca/collections/candles-self-care",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "carousel",
+      "ref": "candles-self-care",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }
