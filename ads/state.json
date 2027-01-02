@@ -1,62 +1,6 @@
 {
   "next_index": 11,
   "slots": {
-    "2026-12-25 07:00": {
-      "ad": "g0225-xmas-bioterra-organic-vitamin-c-serum-30-ml",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 09:00": {
-      "ad": "g0226-xmas-savana-2-drawer-solid-wood-nightstand",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 11:00": {
-      "ad": "g0219-xone-advanced-nutrition-programme-supersize-s",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 13:00": {
-      "ad": "g0228-xmas-robe-multicolore",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 15:00": {
-      "ad": "g0224-xcar-technology",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 17:00": {
-      "ad": "g0229-xmas-easter-egg-doggy-dress-festive-luxury-do",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 19:00": {
-      "ad": "g0230-xmas-frida-solid-wood-bed-frame",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
-    "2026-12-25 21:00": {
-      "ad": "g0232-xmas-robe-tee-shirt-long",
-      "done": [
-        "facebook",
-        "tiktok"
-      ]
-    },
     "2026-12-26 07:00": {
       "ad": "g0233-xmas-lucky-bloom-chinese-new-year-dog-dress-r",
       "done": [
@@ -430,6 +374,13 @@
     },
     "2027-01-03 20:30": {
       "ad": "g0286-exp-women-s-long-cardigan-sweater-coat-solid",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-04 07:30": {
+      "ad": "g0287-exp-pyjama-short-t-shirt",
       "done": []
     }
   },
@@ -438,7 +389,7 @@
     "single": 44,
     "carousel": 22,
     "info": 6,
-    "explain": 25,
+    "explain": 26,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
