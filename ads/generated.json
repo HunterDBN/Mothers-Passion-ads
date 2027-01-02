@@ -4236,6 +4236,35 @@
       "ref": "dogs-cats",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0312-exp-unicorn-farts-bubble-bath",
+      "slot": "explain",
+      "image": "gen/g0312-exp-unicorn-farts-bubble-bath-1.jpg",
+      "images": [
+        "gen/g0312-exp-unicorn-farts-bubble-bath-1.jpg",
+        "gen/g0312-exp-unicorn-farts-bubble-bath-2.jpg",
+        "gen/g0312-exp-unicorn-farts-bubble-bath-3.jpg",
+        "gen/g0312-exp-unicorn-farts-bubble-bath-4.jpg",
+        "gen/g0312-exp-unicorn-farts-bubble-bath-5.jpg"
+      ],
+      "caption": "Unicorn Farts Bubble Bath ✨\n\nWhat it does: Our Unicorn Farts Bubble Bath turns your tub into a magical, bubbly wonderland filled with sweet scent and fluffy foam. Just pour it in and watch the bubbles grow — the more you splash, the bigger they get.\n\nHow to use it:\n1. Start with clean skin, morning or night.\n2. Apply a small amount and press gently into skin.\n3. Follow with moisturizer, and SPF by day.\n\nWhy you'll love it:\n• Gentle on skin, made for everyday use.\n• Turns a busy morning into two minutes of self-care.\n• A little luxury that doesn't cost a spa day.\n\n$15.00 CAD at amotherspassion.ca/products/unicorn-farts-bubble-bath",
+      "tags": "#CleanBeauty #SelfCareRoutine",
+      "kind": "explain",
+      "ref": "unicorn-farts-bubble-bath",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0313-alastin-hydratint-pro-mineral-broad-spec",
+      "slot": "single",
+      "image": "gen/g0313-alastin-hydratint-pro-mineral-broad-spec.jpg",
+      "caption": "Alastin HydraTint Pro Mineral Broad Spectrum ✨\n\nSlow down, light a candle, take a breath.\n\n$97.00 CAD\n\nShop now at amotherspassion.ca/products/alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36",
+      "tags": "#SelfCareSunday #CandleLover",
+      "kind": "product",
+      "ref": "alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36",
+      "template": "hero",
+      "style": 3
     }
   ]
 }

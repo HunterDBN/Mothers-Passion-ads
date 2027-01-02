@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T12:34:10.598Z",
+ "fetched": "2027-01-02T11:17:42.916Z",
  "collections": [
   {
    "handle": "beauty-1",
@@ -132,7 +132,7 @@
    "title": "Herbs, Teas, Oils & More",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/herbs-cartoon-image-for-collection-thumbnail.png?v=1788169402",
    "description": "",
-   "count": 177,
+   "count": 176,
    "sample": [
     "herbal-toothpaste-with-lavender-thyme-wild-hyssop-90-ml",
     "aleppo-loofah-soap-natural-olive-laurel-oil-exfoliating-bar-صابونة-حلب",
@@ -366,7 +366,7 @@
    "title": "Womens Fashion",
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/collections/fashion-logo_86dbacc5-aef1-4368-a3e5-c280fdf588bd.png?v=1788233533",
    "description": "",
-   "count": 306,
+   "count": 307,
    "sample": [
     "womens-printed-3d-effect-knitted-cardigan-coat",
     "men-s-fleece-lined-hooded-cardigan-sweater-mid-length-zip-up-winter-jacket",
@@ -1018,7 +1018,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": "17.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05984FF1-1A9D-4810-9F0D-6B92CF873CDE.jpg?v=1788443486",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/05984FF1-1A9D-4810-9F0D-6B92CF873CDE.jpg?v=1788443486"
@@ -1130,7 +1130,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": "17.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_9eb3053a-536e-4906-acc7-068a0279b828.jpg?v=1788443485",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/rn-image_picker_lib_temp_9eb3053a-536e-4906-acc7-068a0279b828.jpg?v=1788443485"
@@ -1198,7 +1198,7 @@
     "Shopify Collective"
    ],
    "price": "16.00",
-   "compare_at": "17.00",
+   "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/44992B21-448F-4702-99D3-3A5D991A4F03.jpg?v=1788443484",
    "images": [
     "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/44992B21-448F-4702-99D3-3A5D991A4F03.jpg?v=1788443484"
@@ -19115,28 +19115,6 @@
    ]
   },
   {
-   "handle": "milk-thistle-seeds",
-   "title": "Milk Thistle Seeds",
-   "type": "",
-   "vendor": "Rayhana Organics",
-   "tags": [
-    "Rayhana Organics",
-    "Shopify Collective"
-   ],
-   "price": "7.99",
-   "compare_at": null,
-   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/milk-thistle-seeds.jpg?v=1788236081",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/milk-thistle-seeds.jpg?v=1788236081"
-   ],
-   "blurb": "Naturally dried milk thistle seeds with a mild, nutty flavor. Commonly used for brewing tea or adding to blends, these seeds offer a clean, earthy taste and can be lightly crushed before steeping for a stronger aroma.",
-   "points": [],
-   "howto": null,
-   "collections": [
-    "herbs"
-   ]
-  },
-  {
    "handle": "rayhana-natural-alum-stone-traditional-mineral-deodorant-and-skin-care-crystal",
    "title": "Rayhana Natural Alum Stone – Traditional Mineral Deodorant and Skin Care Crystal",
    "type": "",
@@ -33502,6 +33480,33 @@
    ]
   },
   {
+   "handle": "canuck-sleeveless",
+   "title": "Canuck - Sleeveless",
+   "type": "Women's Sleeveless Polo",
+   "vendor": "Shop Out Of Bounds",
+   "tags": [
+    "Shop Out Of Bounds",
+    "Shopify Collective"
+   ],
+   "price": "59.99",
+   "compare_at": "69.99",
+   "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Photoroom_20260514_065005.png?v=1788166193",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Photoroom_20260514_065005.png?v=1788166193"
+   ],
+   "blurb": "Repeating red maple leaves give Canuck a direct, graphic Canadian identity. The bold motif reads clearly from across the fairway without becoming overly busy. This sleeveless golf polo combines that individual design with lightweight performance for comfortable movement through every swing. Performance & Fit Athletic women’s sleeveless fit; consult the size guide before ordering Lightweight and breathable 4-way stretch for unrestricted movement Moisture-wicking and wrinkle-resistant Fabric & Care 90% polyester / 10% spandex. Machine wash cold on a gentle cycle. Do not use fabric softener. Hang to dry.",
+   "points": [
+    "Athletic women’s sleeveless fit; consult the size guide before ordering",
+    "Lightweight and breathable",
+    "4-way stretch for unrestricted movement",
+    "Moisture-wicking and wrinkle-resistant"
+   ],
+   "howto": null,
+   "collections": [
+    "fashion"
+   ]
+  },
+  {
    "handle": "oh-canada-sleeveless",
    "title": "Oh Canada - Sleeveless",
    "type": "Women's Sleeveless Polo",
@@ -43386,7 +43391,7 @@
     "Mygreenscape | Buy Plants Online",
     "Shopify Collective"
    ],
-   "price": "29.95",
+   "price": "30.00",
    "compare_at": null,
    "image": "https://cdn.shopify.com/s/files/1/0632/9175/2531/files/Pothos_Golden_Small_ef5de61c-daaf-4769-9926-434541f5cd6e.jpg?v=1788162525",
    "images": [

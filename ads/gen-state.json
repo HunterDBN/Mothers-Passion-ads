@@ -1,6 +1,6 @@
 {
-  "count": 312,
-  "col_i": 0,
+  "count": 314,
+  "col_i": 2,
   "cat_i": 15,
   "used": [
     "birthday-cake-bath-bomb",
@@ -225,9 +225,11 @@
     "kivo-black-out-eye-guards",
     "the-hammock-scratchable-cat-house",
     "pyjama-detente-femme",
-    "velocity-ops-03-top-tactical-beige"
+    "velocity-ops-03-top-tactical-beige",
+    "unicorn-farts-bubble-bath",
+    "alastin-hydratint-pro-mineral-broad-spectrum-sunscreen-spf-36"
   ],
-  "prod_n": 464,
+  "prod_n": 466,
   "car_i": 40,
   "car_used": {
     "candles-self-care": [
@@ -432,7 +434,7 @@
   "info_n": 10,
   "tier": "high",
   "tip_i": 3,
-  "single_n": 18,
+  "single_n": 19,
   "xcar_i": 19,
   "xcar_used": {
     "herbs": [
