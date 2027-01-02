@@ -4199,6 +4199,43 @@
       "ref": "pyjama-detente-femme",
       "template": "carousel",
       "style": 3
+    },
+    {
+      "id": "g0310-exp-velocity-ops-03-top-tactical-beige",
+      "slot": "explain",
+      "image": "gen/g0310-exp-velocity-ops-03-top-tactical-beige-1.jpg",
+      "images": [
+        "gen/g0310-exp-velocity-ops-03-top-tactical-beige-1.jpg",
+        "gen/g0310-exp-velocity-ops-03-top-tactical-beige-2.jpg",
+        "gen/g0310-exp-velocity-ops-03-top-tactical-beige-3.jpg",
+        "gen/g0310-exp-velocity-ops-03-top-tactical-beige-4.jpg",
+        "gen/g0310-exp-velocity-ops-03-top-tactical-beige-5.jpg"
+      ],
+      "caption": "Velocity OPS 03 TOP ✨\n\nWhat it does: UNIT STRIKE // SPEED — DAMAGE — UNTRACEABLE The Velocity Ops 03 Top channels raw momentum and precision control.\n\nHow to use it:\n1. Start with a short warm-up.\n2. Use it for a few minutes a day, at your pace.\n3. Stretch afterwards and stay hydrated.\n\nWhy you'll love it:\n• Fits into a busy mom schedule.\n• Helps you feel strong and energized.\n• Comfortable, supportive and easy to use.\n\n$46.99 CAD at amotherspassion.ca/products/velocity-ops-03-top-tactical-beige",
+      "tags": "#FitMom #Activewear",
+      "kind": "explain",
+      "ref": "velocity-ops-03-top-tactical-beige",
+      "template": "carousel",
+      "style": 3
+    },
+    {
+      "id": "g0311-car-dogs-cats",
+      "slot": "carousel",
+      "image": "gen/g0311-car-dogs-cats-1.jpg",
+      "images": [
+        "gen/g0311-car-dogs-cats-1.jpg",
+        "gen/g0311-car-dogs-cats-2.jpg",
+        "gen/g0311-car-dogs-cats-3.jpg",
+        "gen/g0311-car-dogs-cats-4.jpg",
+        "gen/g0311-car-dogs-cats-5.jpg",
+        "gen/g0311-car-dogs-cats-6.jpg"
+      ],
+      "caption": "For the Fur Babies You Love 💗 Swipe through our picks, from $28.99 to $299.99 CAD:\n\n• Fique Rope Replacement Post with screw: $28.99 CAD\n• Hut Hideout 2-Level Deluxe Cat Tree: $299.99 CAD\n• Loona Allergens Neutralizer: $29.99 CAD\n• The Hammock Scratchable Cat House: $139.99 CAD\n\nShop them all at amotherspassion.ca/collections/dogs-cats",
+      "tags": "#DogsAndCats #FurBabies #PetLovers",
+      "kind": "carousel",
+      "ref": "dogs-cats",
+      "template": "carousel",
+      "style": 3
     }
   ]
 }

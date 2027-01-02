@@ -1,6 +1,6 @@
 {
-  "count": 310,
-  "col_i": 18,
+  "count": 312,
+  "col_i": 0,
   "cat_i": 15,
   "used": [
     "birthday-cake-bath-bomb",
@@ -224,10 +224,11 @@
     "pro-600",
     "kivo-black-out-eye-guards",
     "the-hammock-scratchable-cat-house",
-    "pyjama-detente-femme"
+    "pyjama-detente-femme",
+    "velocity-ops-03-top-tactical-beige"
   ],
-  "prod_n": 459,
-  "car_i": 39,
+  "prod_n": 464,
+  "car_i": 40,
   "car_used": {
     "candles-self-care": [
       "birthday-cake-bath-bomb",
@@ -251,7 +252,11 @@
       "wall-mounted-cat-hammock-felt-replacement",
       "the-noba-cottage-scratchable-cat-house",
       "noba-zero-cat-litter-waste-management-system",
-      "noba-modern-plywood-3-level-cat-tree"
+      "noba-modern-plywood-3-level-cat-tree",
+      "fique-rope-replacement-post-with-screw-15-inch",
+      "hut-hideout-2-level-deluxe-cat-tree",
+      "loona-allergens-neutralizer-500-ml",
+      "the-hammock-scratchable-cat-house"
     ],
     "fur-baby-fits": [
       "easter-egg-dress-festive-luxury-dog-dress",
@@ -425,7 +430,7 @@
     ]
   },
   "info_n": 10,
-  "tier": "low",
+  "tier": "high",
   "tip_i": 3,
   "single_n": 18,
   "xcar_i": 19,
