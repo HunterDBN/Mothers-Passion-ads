@@ -416,15 +416,29 @@
     },
     "2027-01-03 15:30": {
       "ad": "g0295-car-womens-fancy-dress",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-03 17:30": {
+      "ad": "g0298-blackberry-citrus-herbal-tea-rayhana-org",
+      "done": [
+        "facebook",
+        "tiktok"
+      ]
+    },
+    "2027-01-03 20:30": {
+      "ad": "g0286-exp-women-s-long-cardigan-sweater-coat-solid",
       "done": []
     }
   },
   "gen_next": 22,
   "gen_next_by_kind": {
-    "single": 43,
+    "single": 44,
     "carousel": 22,
     "info": 6,
-    "explain": 24,
+    "explain": 25,
     "xmas": 96,
     "xmas-car": 16,
     "xmas-single": 16
